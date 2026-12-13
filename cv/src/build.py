@@ -77,4 +77,7 @@ head('Certifications')
 for a, b in CERTS:
     p = doc.add_paragraph(); r = p.add_run(a); r.bold = True; r = p.add_run('  ·  ' + b); r.font.color.rgb = GREY
 head('Learning & Languages'); para(LEARNING); para(LANGUAGES)
-doc.save('../Sameer-Memon-CV.docx')
+import os
+out = '../private' if os.environ.get('CV_PRIVATE') else '..'
+os.makedirs(out, exist_ok=True)
+doc.save(out + '/Sameer-Memon-CV.docx')

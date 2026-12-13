@@ -1,7 +1,10 @@
 NAME = "Sameer Memon"
 TITLE = "Web & IT Specialist  |  WordPress Developer  |  SEO"
-CONTACT = ["Karachi, Pakistan (Remote — USA & Canada)", "[your email]", "[your phone / WhatsApp]",
-           "linkedin.com/in/sameer-memon-seo"]
+import json, os
+_local = os.path.join(os.path.dirname(__file__), "contact.local.json")
+# Real contact details live in a git-ignored file so they never reach the public repo.
+CONTACT = json.load(open(_local)) if os.environ.get("CV_PRIVATE") and os.path.exists(_local) else \
+    ["Karachi, Pakistan · Remote", "[email]", "[phone]", "linkedin.com/in/sameer-memon-seo"]
 
 SUMMARY = ("Web & IT Specialist at Darul Uloom Al Madania, Buffalo, NY, with 3 years building and running websites for "
            "Islamic institutions in the USA and Canada. I develop custom WordPress themes, improve search visibility with "
