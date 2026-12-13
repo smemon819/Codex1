@@ -41,7 +41,7 @@ I also bring something most web developers do not have:
 • [X] years in accounting and bookkeeping — so I understand budgets, reports, and sales tax, not just code
 • Dars-e-Nizami graduate (Jamia Binori Town, Karachi), Hafiz of the Quran, and a Quran teacher with Tajweed — so I understand the needs and values of the institutions I serve
 
-Other projects I support: Seminary of Sacred Knowledge (Ontario, Canada), eAlim online program, Islamic Book Center, and masjid websites.
+Other projects I support: Seminary of Sacred Knowledge (Ontario, Canada), eAlim online program, Noor Almadinah Academy (Ontario, Canada), and Islamic Book Center.
 
 Open to connecting with masjids, Islamic schools, and Muslim organizations in the USA and Canada who need reliable web and IT help.
 ```

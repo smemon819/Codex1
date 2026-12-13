@@ -53,8 +53,6 @@ PROJECTS = [
   "Catalog SEO and transliteration corrections at scale using bulk CSV workflows; NY sales tax reconciliation (TaxJar) and ST-100 filing support."),
  ("eAlim — ealim.org", "Online Alimiyyah program",
   "Course landing page for a two-year online Islamic studies program affiliated with Darul Uloom Al Madania."),
- ("masjidds.org — Technical & Design Audit", "Masjid website",
-  "Full technical and design audit with prioritized fixes for speed, SEO, and usability."),
 ]
 
 EDUCATION = [
