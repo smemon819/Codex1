@@ -7,7 +7,7 @@ All files below are final. Use them exactly as named.
 | File | Size | Where to use it |
 |---|---|---|
 | `linkedin-cover.png` | 1584 × 396 | **LinkedIn** → Profile → camera icon on the background → Upload. |
-| `facebook-cover.png` | 1640 × 624 | **Facebook** → Profile → Edit cover photo → Upload. Text stays visible on phones. |
+| `facebook-cover.png` | 1640 × 624 | **Facebook** → Profile → Edit cover photo → Upload. Text sits top-centre, so the phone app does not cut it and the round profile photo does not cover it. Do NOT use `banner-16x9.png` here. |
 | `profile-pic-800.png` | 800 × 800 | **Facebook profile picture**, WhatsApp, Gmail. Fits inside the round crop. |
 | `banner-16x9.png` | 1920 × 1080 | First slide of presentations, YouTube channel art, website hero, WhatsApp status. |
 | `logo-2000.png` | 2000 × 2000 | Big uses: flyers, posters, letterheads, business cards, video intros. |
