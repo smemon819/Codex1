@@ -19,14 +19,14 @@ SKILLS = [
 ]
 
 EXPERIENCE = [
- ("Web & IT Specialist", "Darul Uloom Al Madania — Buffalo, NY (Remote)", "Dec 2026 – Present", "Full-time", [
+ ("Web & IT Specialist", "Darul Uloom Al Madania — Buffalo, NY (Remote)", "Oct 2025 – Present", "Full-time", [
    "Lead all web, design, and IT work for an Islamic seminary serving families in Buffalo and Ontario",
    "Manage and improve madania.org and the seminary's learning platform pages",
    "Grow search visibility with technical SEO, Schema markup, and local SEO",
    "Design flyers, posters, event banners, and social media graphics for programs and events",
    "Provide IT support to staff: email, accounts, software, and devices",
  ]),
- ("WordPress Developer", "Darul Uloom Al Madania — Buffalo, NY (Remote)", "Dec 2023 – Dec 2026", "Part-time", [
+ ("WordPress Developer", "Darul Uloom Al Madania — Buffalo, NY (Remote)", "Dec 2023 – Oct 2025", "Part-time", [
    "Built and maintained madania.org on a custom Hello Elementor child theme (madania-theme) in PHP",
    "Set up Yoast SEO and Schema.org structured data; added Content Security Policy and WebP images",
    "Built 20+ pages on the Madania learning platform (campuses, admissions, admission form, Darul Ifta, Ifta course) "
@@ -57,8 +57,16 @@ PROJECTS = [
 ]
 
 EDUCATION = [
- ("Dars-e-Nizami (Alimiyyah)", "Jamia Uloom-ul-Islamia, Binori Town, Karachi"),
+ ("Dars-e-Nizami — Shahadat al-Alamiyyah", "Jamia Uloom-ul-Islamia, Binori Town, Karachi · 2012"),
+ ("Master's in Arabic & Islamiyat (HEC Pakistan), Grade A", "Higher Education Commission of Pakistan · 2010 – 2012"),
+ ("Specialization in Fiqh", "Maryam Masjid, Karachi · 2012 – 2013"),
  ("Hifz-ul-Quran", "Full Quran memorization; qualified Quran teacher with Tajweed"),
 ]
-LEARNING = "Digital Marketing — NITSEP (in progress)  ·  Coursera certifications (in progress)"
+CERTS = [
+ ("Generative AI Application Developer", "ASPIRE Pakistan"),
+ ("Advanced Search Engine Optimization", "Coursera · Dec 2024"),
+ ("Google SEO Fundamentals", "Oct 2024"),
+ ("Graphic Design · Search Engine Optimization · Digital Marketing · Freelancing", "DigiSkills.pk · 2019"),
+]
+LEARNING = "Digital Marketing — NITSEP (in progress)"
 LANGUAGES = "Urdu (native)  ·  Arabic (advanced, classical)  ·  English (professional)"

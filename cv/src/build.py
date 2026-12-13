@@ -30,6 +30,7 @@ ul{{margin:3px 0 8px 16px;padding:0}}li{{margin:1px 0}}
     for n, w, d in PROJECTS:
         o.append(f'<div class="p"><b>{e(n)}</b> <i>— {e(w)}</i><br>{e(d)}</div>')
     o.append('<h2>Education</h2>' + ''.join(f'<div class="row"><span><b>{e(a)}</b> <span class="org">· {e(b)}</span></span></div>' for a,b in EDUCATION))
+    o.append('<h2>Certifications</h2>' + ''.join(f'<div><b>{e(a)}</b> <span class="org">· {e(b)}</span></div>' for a,b in CERTS))
     o.append(f'<h2>Learning & Languages</h2><div>{e(LEARNING)}</div><div>{e(LANGUAGES)}</div></body></html>')
     return ''.join(o)
 open('cv.html','w').write(h())
@@ -71,6 +72,9 @@ for n, w, d in PROJECTS:
     r = p.add_run(f'  —  {w}\n'); r.font.color.rgb = GREY; p.add_run(d)
 head('Education')
 for a, b in EDUCATION:
+    p = doc.add_paragraph(); r = p.add_run(a); r.bold = True; r = p.add_run('  ·  ' + b); r.font.color.rgb = GREY
+head('Certifications')
+for a, b in CERTS:
     p = doc.add_paragraph(); r = p.add_run(a); r.bold = True; r = p.add_run('  ·  ' + b); r.font.color.rgb = GREY
 head('Learning & Languages'); para(LEARNING); para(LANGUAGES)
 doc.save('../Sameer-Memon-CV.docx')
