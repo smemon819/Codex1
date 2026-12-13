@@ -24,6 +24,7 @@ SKILLS = [
 EXPERIENCE = [
  ("Web & IT Specialist", "Darul Uloom Al Madania — Buffalo, NY (Remote)", "Oct 2025 – Present", "Full-time", [
    "Lead all web, design, and IT work for an Islamic seminary serving families in Buffalo and Ontario",
+   "Deliver websites for partner institutions: Seminary of Sacred Knowledge and Noor Almadinah Academy (Ontario, Canada)",
    "Manage and improve madania.org and the seminary's learning platform pages",
    "Grow search visibility with technical SEO, Schema markup, and local SEO",
    "Design flyers, posters, event banners, and social media graphics for programs and events",
@@ -48,9 +49,9 @@ PROJECTS = [
   "Custom Hello Elementor child theme; Yoast SEO; Schema.org JSON-LD; Content Security Policy; WebP images; structured release process with versioned fixes."),
  ("Madania Learning Platform Pages", "madania.ad-din.site",
   "20+ responsive pages for campuses, admissions, Darul Ifta, and courses, built as body-only HTML with scoped CSS in the seminary's teal, gold, navy, and cream palette."),
- ("Seminary of Sacred Knowledge — seminaryofsk.com", "Amherstburg, Ontario, Canada",
+ ("Seminary of Sacred Knowledge — seminaryofsk.com", "Amherstburg, Ontario, Canada · via Darul Uloom Al Madania",
   "Live WordPress site on a modular Hello Elementor child theme (template partials, JS modules), newsletter system, CSP nonce, Schema.org JSON-LD, Yoast SEO, and WebP <picture> images."),
- ("Noor Almadinah Academy — nooralmadinah.com", "Ontario, Canada",
+ ("Noor Almadinah Academy — nooralmadinah.com", "Ontario, Canada · via Darul Uloom Al Madania",
   "Live, fully responsive website for an Islamic evening academy, with clear enrollment and donation calls to action, programs, and prayer times pages."),
  ("Islamic Book Center — islamicbookcenter.org", "BigCommerce store, 5,100+ products",
   "Catalog SEO and transliteration corrections at scale using bulk CSV workflows; NY sales tax reconciliation (TaxJar) and ST-100 filing support."),
