@@ -36,6 +36,7 @@ EXPERIENCE = [
  ("Accountant", "A.R.E Builders and Developers — Karachi, Pakistan", "Mar 2021 – Dec 2026", "Full-time", [
    "Managed bookkeeping, account reconciliation, vendor payments, and site expense tracking for a construction company",
    "Prepared monthly financial reports for management",
+   "Held this role alongside the full-time remote Madania role from Oct 2025 until Dec 2026",
  ]),
 ]
 
