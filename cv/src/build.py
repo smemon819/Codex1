@@ -20,7 +20,7 @@ ul{{margin:3px 0 8px 16px;padding:0}}li{{margin:1px 0}}
 .p{{margin-bottom:5px;break-inside:avoid}}.p b{{color:#0b1a30}}.p i{{color:#4a5866;font-style:normal}}
 .job{{break-inside:avoid}}
 </style></head><body><header><h1>{e(NAME)}</h1><div class="t">{e(TITLE)}</div>
-<div class="c">{' &nbsp;·&nbsp; '.join(e(x) for x in CONTACT)}</div></header>
+<div class="c">{' &nbsp;·&nbsp; '.join(f'<span style="white-space:nowrap">{e(x)}</span>' for x in CONTACT)}</div></header>
 <h2>Profile</h2><p style="margin:0">{e(SUMMARY)}</p>
 <h2>Core Skills</h2><div class="sk">{''.join(f'<b>{e(a)}</b><span>{e(b)}</span>' for a,b in SKILLS)}</div>
 <h2>Experience</h2>"""]
