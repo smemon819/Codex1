@@ -13,7 +13,7 @@ SKILLS = [
  ("Web Development", "WordPress, Elementor, Hello Elementor child themes, PHP 8.3, HTML5, CSS3, JavaScript, WP-CLI, BigCommerce"),
  ("SEO", "Technical SEO, Schema.org (JSON-LD), Yoast SEO, Local SEO, Google Business Profile, catalog SEO at scale"),
  ("Performance & Security", "WebP / <picture> images, Content Security Policy (CSP nonce), responsive design, page speed"),
- ("Design", "Flyers, posters, event banners, social media graphics, website mockups"),
+ ("Design", "Adobe Photoshop, Adobe Illustrator, InPage (Urdu) — flyers, posters, banners, social media graphics, mockups"),
  ("IT Support", "Email and account setup, software, devices, staff help desk"),
  ("Finance", "Bookkeeping, account reconciliation, NY sales tax (TaxJar, ST-100), bulk CSV data work"),
 ]
@@ -60,7 +60,7 @@ EDUCATION = [
  ("Dars-e-Nizami — Shahadat al-Alamiyyah", "Jamia Uloom-ul-Islamia, Binori Town, Karachi · 2012"),
  ("Master's in Arabic & Islamiyat (HEC Pakistan), Grade A", "Higher Education Commission of Pakistan · 2010 – 2012"),
  ("Specialization in Fiqh", "Maryam Masjid, Karachi · 2012 – 2013"),
- ("Hifz-ul-Quran", "Full Quran memorization; qualified Quran teacher with Tajweed"),
+ ("Hifz-ul-Quran", "Wifaq ul Madaris Al-Arabia Pakistan · qualified Quran teacher with Tajweed"),
 ]
 CERTS = [
  ("Generative AI Application Developer", "ASPIRE Pakistan"),
