@@ -31,8 +31,10 @@ final class Finder
         foreach ($phones as $phone) {
             if (self::fits($phone, $wants, $today)) {
                 $fit[$phone->id] = $phone;
-                $match[$phone->id] = self::match($scores[$phone->id], $wants['need']);
-                $long[$phone->id] = ($scores[$phone->id]['longevity'] + $scores[$phone->id]['durability']) / 2;
+                // A phone we know little about ranks after the others, whatever its score.
+                $known = $scores[$phone->id]['confidence'] !== 'low';
+                $match[$phone->id] = [$known, self::match($scores[$phone->id], $wants['need'])];
+                $long[$phone->id] = [$known, ($scores[$phone->id]['longevity'] + $scores[$phone->id]['durability']) / 2];
             }
         }
 
@@ -54,7 +56,7 @@ final class Finder
      * Keeps the variant that suits the need best, so one phone never fills several places.
      *
      * @param array<string, Phone> $phones
-     * @param array<string, float> $rank
+     * @param array<string, array{bool, float}> $rank
      * @return array<string, Phone>
      */
     private static function onePerModel(array $phones, array $rank): array
@@ -96,7 +98,7 @@ final class Finder
      * Highest rank first; the cheaper phone wins a tie. A phone with an active issue never leads a group.
      *
      * @param array<string, Phone> $phones
-     * @param array<string, float> $rank
+     * @param array<string, array{bool, float}> $rank
      * @return list<string>
      */
     private static function pick(array $phones, array $rank): array

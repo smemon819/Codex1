@@ -9,7 +9,7 @@ use PhoneAdvisor\Phone;
 use PhoneAdvisor\Scorer;
 use PHPUnit\Framework\TestCase;
 
-/** Runs the engine on the 10 phones the owner checked by hand. */
+/** Runs the engine on the 30 collected phones. */
 final class PilotTest extends TestCase
 {
     /** @return list<Phone> */
@@ -21,16 +21,16 @@ final class PilotTest extends TestCase
 
     public function testNoPilotRecordIsRejected(): void
     {
-        self::assertCount(18, self::phones());
+        self::assertCount(49, self::phones());
         foreach (self::phones() as $phone) {
             self::assertSame('hold', Checker::check(null, $phone)['decision'], $phone->id);
         }
     }
 
-    public function testOnlyTheTwoLargeGapsAreHeldOnASecondRun(): void
+    public function testOnlyLargeGapsAreHeldOnASecondRun(): void
     {
         $held = array_filter(self::phones(), fn (Phone $p) => Checker::check($p, $p)['decision'] === 'hold');
-        self::assertSame(['galaxy-a07-4-128', 'infinix-note-60-pro-8-256'], array_column($held, 'id'));
+        self::assertSame(['galaxy-a07-4-128', 'galaxy-a17-8-256', 'galaxy-a37-8-256'], array_column($held, 'id'));
     }
 
     public function testUnknownUpdatesNeverBeatSixConfirmedYears(): void
@@ -45,7 +45,7 @@ final class PilotTest extends TestCase
             foreach ([40000, 60000, 100000, 200000] as $budget) {
                 $groups = Finder::find(self::phones(), ['budget' => $budget, 'need' => $need], new \DateTimeImmutable('2026-12-24'));
                 $all = array_map(fn (string $id) => preg_replace('/-\d+-\d+$/', '', $id), array_merge(...array_values($groups)));
-                self::assertSame([], array_intersect($all, ['redmi-14c', 'spark-40', 'galaxy-a26', 'infinix-note-60-pro']));
+                self::assertSame([], array_intersect($all, ['redmi-14c', 'spark-40', 'galaxy-a26', 'redmi-note-15-pro-plus']));
                 self::assertSame(count($all), count(array_unique($all)));
                 foreach ($groups as $ids) {
                     self::assertStringStartsNotWith('galaxy-a07', $ids[0] ?? '');

@@ -10,7 +10,7 @@ e = html.escape
 
 TEXT = {
     "en": {
-        "title": "10-phone AI test", "other": "اردو میں دیکھیں", "sizes": "Sizes and prices",
+        "title": f"{len(data['phones'])}-phone AI test", "other": "اردو میں دیکھیں", "sizes": "Sizes and prices",
         "size": "RAM + storage", "list": "List price", "shop": "PriceOye price", "stock": "Stock", "brand": "Samsung store",
         "facts": "Quick facts", "budget": "Budget", "camera": "Camera", "battery_time": "Battery time", "heat": "Heat",
         "five": "5G in Pakistan", "glass": "Screen glass", "ip": "Water and dust (IP)", "screen": "Screen type",
@@ -24,7 +24,7 @@ TEXT = {
         "how": 'Compare the prices, quick facts and issues with what you know. "Lab" means Notebookcheck, which tests every phone the same way. Do not compare battery hours from different testers.',
     },
     "ur": {
-        "title": "10 فونز کا AI ٹیسٹ", "other": "View in English", "sizes": "سائز اور قیمتیں",
+        "title": f"{len(data['phones'])} فونز کا AI ٹیسٹ", "other": "View in English", "sizes": "سائز اور قیمتیں",
         "size": "ریم + اسٹوریج", "list": "لسٹ قیمت", "shop": "PriceOye قیمت", "stock": "اسٹاک", "brand": "سام سنگ اسٹور",
         "facts": "اہم باتیں", "budget": "بجٹ", "camera": "کیمرا", "battery_time": "بیٹری ٹائم", "heat": "گرم ہونا",
         "five": "پاکستان میں 5G", "glass": "اسکرین کا شیشہ", "ip": "پانی اور گرد (IP)", "screen": "اسکرین کی قسم",
@@ -49,9 +49,14 @@ URDU = {
     "IP54 (light splashes)": "IP54 (ہلکے چھینٹے)", "IP64 (dust and splashes)": "IP64 (گرد اور چھینٹے)",
     "IP65 (dust and water jets)": "IP65 (گرد اور پانی کی دھار)", "IP67 (short time under water)": "IP67 (تھوڑی دیر پانی کے اندر)",
     "IP68 (under water)": "IP68 (پانی کے اندر)", "IP68/IP69 (under water and strong jets)": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+    "IP69 (strong water jets)": "IP69 (پانی کی تیز دھار)",
+    "3 Android upgrades, 6 years security": "3 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی",
+    "3 Android upgrades, security until 2031 (Notebookcheck)": "3 اینڈرائیڈ اپ گریڈ، سیکیورٹی 2031 تک (Notebookcheck)",
+    "Security until April 2029 (Notebookcheck)": "سیکیورٹی اپریل 2029 تک (Notebookcheck)",
+    "Reinforced glass": "مضبوط کیا ہوا شیشہ", "Panda Glass": "Panda Glass", "Aluminosilicate glass": "ایلومینو سلیکیٹ شیشہ",
     "Gorilla Glass 3 (older type)": "Gorilla Glass 3 (پرانی قسم)",
 }
-LATIN_OK = ("Gorilla Glass", "AMOLED", "IPS LCD", "PLS LCD")
+LATIN_OK = ("Gorilla Glass", "AMOLED", "IPS LCD", "PLS LCD", "LCD")
 
 
 def value(text, lang):

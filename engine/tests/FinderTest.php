@@ -44,6 +44,14 @@ final class FinderTest extends TestCase
         self::assertSame(['over'], $result['longest']);
     }
 
+    public function testALittleKnownPhoneNeverBeatsAWellKnownOne(): void
+    {
+        $known = ['sensor_size' => 0.3, 'ois' => false, 'ultrawide' => false, 'video_lines' => 1080, 'camera_review' => 4, 'ram_gb' => 8, 'storage_speed' => 'ufs2.2',
+            'battery_mah' => 5000, 'charge_watts' => 25, 'wifi_hours' => 13, 'max_temp_c' => 45, 'glass' => 'gorilla3', 'water_rating' => 54, 'updates_until' => 2031];
+        $result = self::find([Make::phone('unknown', ['shop_price' => 50000]), Make::phone('known', $known)], ['need' => 'camera']);
+        self::assertSame(['known', 'unknown'], $result['best']);
+    }
+
     #[DataProvider('hidden')]
     public function testHiddenPhones(array $facts, string $checked, array $wants): void
     {

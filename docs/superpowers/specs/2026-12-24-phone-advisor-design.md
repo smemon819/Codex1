@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. 20 more phones were collected the same day and wait for the owner's check.
 
 ## Goal
 
@@ -22,8 +22,17 @@ User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, 
    - Each phone is shown once, in the size that suits the need best within budget. Other sizes are on its page.
    - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
 3. **Phone page.** Quick facts first, in this order: budget, camera, battery time, heat, 5G in Pakistan, screen glass, water and dust rating (IP), screen type (IPS or AMOLED). Then a table of every size (RAM and storage) with its own list price, shop price, stock and date, and a note when a bigger size costs at most 5% more. Then scores, 5G and PTA notes, pros, cons, common issues, user reports with counts, "buy if" and "don't buy if", and sources.
-4. **Compare.** 2 or 3 phones side by side.
-5. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
+4. **Phone list with filters.** Every phone on one page, in each language. Filters work together and show how many phones match:
+   - Brand.
+   - Budget: ready-made ranges (under 40,000; 40,000 to 60,000; 60,000 to 100,000; 100,000 to 150,000; above 150,000) and an own minimum and maximum.
+   - Memory: RAM and storage. A phone matches only if one single size meets the memory, budget and stock filters together.
+   - Features: 5G, 5G bands confirmed, AMOLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), IP rating, 6 years of updates, in stock.
+   - Sort by price, newest, or any score.
+   - A fact we have not confirmed never matches a feature filter. The page says how many phones were left out for this reason.
+   - Memory card, NFC, zoom and screen type must be stored as facts before these filters are built.
+5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. They come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
+6. **Compare.** 2 or 3 phones side by side.
+7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
 
 Each language has its own separate page, never both on one page. A link at the top switches to the same phone in the other language. English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
 
@@ -54,7 +63,7 @@ Each score is 0 to 10. Value is worked out against the phones people can buy now
 | 5G | Confirmed bands: n78 and n41 first, then n40 and n28 |
 | Value | Total of the other scores compared with shop price |
 
-A missing input counts as average and lowers the confidence label, and every finder result shows that label. An unknown fact can still rank above a known weak one, so gaps must be filled before launch. A phone with a confirmed common issue loses 3 longevity points and cannot be the top phone in any group until the issue is marked fixed.
+A missing input counts as average and lowers the confidence label, and every finder result shows that label. A phone with a low confidence label ranks after all better-known phones. With a medium label, an unknown fact can still rank above a known weak one, so gaps must be filled before launch. A phone with a confirmed common issue loses 3 longevity points and cannot be the top phone in any group until the issue is marked fixed.
 
 For the chosen need, the matching score counts for 50%. The other scores share the rest equally. "Parents" uses battery and longevity at 25% each. "Student or work" uses value at 50%. "Gaming" uses performance.
 
@@ -90,7 +99,7 @@ No ads for gambling, dating, alcohol or interest-based loans. No promotion of in
 
 ## Testing
 
-- Scorer and checker: automatic tests for each rule above, using the 10 test phones as data.
+- Scorer and checker: automatic tests for each rule above, using the 30 collected phones as data.
 - Finder: tests for empty results, one result, and the no-duplicates rule.
 - Pages: checked in both languages on a small phone screen with slow internet.
 - Before launch: 10 real people try the finder.
