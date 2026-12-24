@@ -1,0 +1,839 @@
+{
+ "checked": "2026-12-24",
+ "offers": {
+  "redmi-14c": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 25999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-14c-4gb-128gb/"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 29999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-14c-6gb-128gb/"
+    }
+   ]
+  },
+  "galaxy-a07": {
+   "4GB + 64GB": [
+    {
+     "shop": "mega",
+     "price": 39499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26994/Samsung-Galaxy-A07-4GB-RAM-64GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 38999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a07-4gb-64gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 38500,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a07-price-in-pakistan/"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 46499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26995/Samsung-Galaxy-A07-4GB-RAM-128GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 44998,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a07-2/"
+    },
+    {
+     "shop": "techroid",
+     "price": 45500,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a07-price-in-pakistan/"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 54999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26852/Samsung-Galaxy-A07-6GB-RAM-128GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 54498,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a07-1/"
+    },
+    {
+     "shop": "techroid",
+     "price": 54500,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a07-price-in-pakistan/"
+    }
+   ]
+  },
+  "spark-40": {
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 41999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-40/"
+    }
+   ]
+  },
+  "itel-city-300i": {
+   "6GB + 128GB": [
+    {
+     "shop": "advance",
+     "price": 47999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://advancetelecom.com.pk/product/itel-city-300i-5g/"
+    }
+   ]
+  },
+  "galaxy-a18": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 91999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a18-8gb-128gb/"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 112499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a18-8gb-256gb/"
+    }
+   ]
+  },
+  "galaxy-a26": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 78500,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a26-price-in-pakistan/"
+    }
+   ]
+  },
+  "redmi-note-15-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 94999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27059/Xiaomi-Redmi-Note-15-Pro-8GB-RAM-256GB-Storage-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 92499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-note-15-pro-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 97999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-15-pro-price-in-pakistan/"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "mega",
+     "price": 115999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27060/Xiaomi-Redmi-Note-15-Pro-12GB-RAM-512GB-Storage-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 112999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-note-15-pro-12gb-512gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 117999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-15-pro-price-in-pakistan/"
+    }
+   ]
+  },
+  "vivo-v80-lite": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 114999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-lite-5g-8gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 110999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-v80-lite-price-in-pakistan/"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 135499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-lite-5g-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 132999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-v80-lite-price-in-pakistan/"
+    }
+   ]
+  },
+  "infinix-note-60-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 123999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27015/Infinix-Note-60-Pro-8GB-Ram-256GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 131999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-note-60-pro-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 129499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-note-60-pro-price-in-pakistan/"
+    }
+   ]
+  },
+  "galaxy-a57": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 159999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27057/Samsung-Galaxy-A57-8GB-RAM-256GB-Storage-5G-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 156999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a57-5g-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 149999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a57-price-in-pakistan/"
+    }
+   ],
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 174999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27137/Samsung-Galaxy-A57-12GB-RAM-256GB-Storage-5G-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 174999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a57-5g-12gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 163000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a57-price-in-pakistan/"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "mega",
+     "price": 211999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27138/Samsung-Galaxy-A57-12GB-RAM-512GB-Storage-5G-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 204999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a57-5g-12gb-512gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 201999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a57-price-in-pakistan/"
+    }
+   ]
+  },
+  "redmi-a7-pro": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 36499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-a7-pro-4gb-64gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 38999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-a7-pro-price-in-pakistan/"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 43499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-a7-pro-4gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 44999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-a7-pro-price-in-pakistan/"
+    }
+   ]
+  },
+  "infinix-smart-20": {
+   "4GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 35999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-smart-20-price-in-pakistan/"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 44499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-smart-20-4gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 42599,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-smart-20-price-in-pakistan/"
+    }
+   ]
+  },
+  "redmi-15c": {
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 46499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-15c-4gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 42999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-15c/"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 51499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26855/Xiaomi-Redmi-15c-6GB-RAM-128GB-RAM-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 54499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-15c-6gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 46999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-15c/"
+    }
+   ]
+  },
+  "honor-x6c": {
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 46499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x6c-6gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 45795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x6c/"
+    }
+   ],
+   "6GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 50499,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x6c/"
+    }
+   ]
+  },
+  "realme-note-70": {
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 47999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-note-70-6gb-128gb-1/"
+    },
+    {
+     "shop": "techroid",
+     "price": 45799,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-note-70/"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 53999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-note-70-6gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 49999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-note-70/"
+    }
+   ]
+  },
+  "vivo-y05": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 42999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y05-4gb-64gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 41699,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y05-price-in-pakistan/"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 47999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y05-4gb-64gb-1/"
+    },
+    {
+     "shop": "techroid",
+     "price": 47999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y05-price-in-pakistan/"
+    }
+   ]
+  },
+  "moto-g37": {
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 58999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/motorola-moto-g37-5g-4gb-128gb/"
+    }
+   ]
+  },
+  "galaxy-a17": {
+   "6GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 69999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26820/Samsung-Galaxy-A17-6GB-RAM-128GB-Storage--PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 74999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a17-6gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 68000,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a17-price-in-pakistan/"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 81999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26993/Samsung-Galaxy-A17-8GB-RAM-256GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 81499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a17-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 79999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a17-price-in-pakistan/"
+    }
+   ]
+  },
+  "redmi-note-15": {
+   "8GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 69999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27061/Xiaomi-Redmi-Note-15-8GB-RAM-128GB-Storage-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 70999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-note-15-8gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 72999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-15-price-in-pakistan/"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 74999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-note-15-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 77999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-15-price-in-pakistan/"
+    }
+   ]
+  },
+  "infinix-hot-60-pro": {
+   "8GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 73999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26737/Infinix-Hot-60-Pro-8GB-RAM-128GB-Storage-PTA-Approved.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 76499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-hot-60-pro-8gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 72499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-hot-60-pro-price-in-pakistan/"
+    }
+   ]
+  },
+  "oppo-a6": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 71999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6-8gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 70499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6-price-in-pakistan/"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 84499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 81245,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6-price-in-pakistan/"
+    }
+   ]
+  },
+  "galaxy-a37": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 139999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27056/Samsung-Galaxy-A37-8GB-RAM-256GB-Storage-5G-PTA-APPROVED.html"
+    },
+    {
+     "shop": "shophive",
+     "price": 124999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a37-5g-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 133500,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a37-price-in-pakistan/"
+    }
+   ]
+  },
+  "vivo-v70-fe": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 134999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v70-fe-8gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 121999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-v70-fe-price-in-pakistan/"
+    }
+   ],
+   "12GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 143499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v70-fe-12gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 136999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-v70-fe-price-in-pakistan/"
+    }
+   ]
+  },
+  "honor-x9d": {
+   "12GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 141999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x9d-12gb-256gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 152999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x9d-price-in-pakistan/"
+    }
+   ]
+  },
+  "oppo-reno15": {
+   "12GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 159999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-reno-15-price-in-pakistan/"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "techroid",
+     "price": 179999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-reno-15-price-in-pakistan/"
+    }
+   ]
+  },
+  "redmi-note-15-pro-plus": {
+   "12GB + 512GB": [
+    {
+     "shop": "techroid",
+     "price": 184999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-15-pro-plus-price-in-pakistan/"
+    }
+   ]
+  },
+  "spark-50": {
+   "6GB + 128GB": [
+    {
+     "shop": "advance",
+     "price": 58599,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://advancetelecom.com.pk/product/tecno-spark-50/"
+    },
+    {
+     "shop": "shophive",
+     "price": 58999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-50-6gb-128gb/"
+    },
+    {
+     "shop": "techroid",
+     "price": 57195,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-50/"
+    }
+   ]
+  },
+  "edge-70-fusion": {
+   "12GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 139999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/motorola-edge-70-fusion-5g-12gb-256gb/"
+    }
+   ]
+  }
+ },
+ "held": [
+  {
+   "phone": "infinix-smart-20",
+   "size": "4GB + 64GB",
+   "shop": "shophive",
+   "price": 7999,
+   "stock": "in_stock",
+   "pta": null,
+   "url": "https://www.shophive.com/infinix-smart-20-4gb-64gb/",
+   "reason": "more than 25% cheaper than every other shop"
+  }
+ ]
+}

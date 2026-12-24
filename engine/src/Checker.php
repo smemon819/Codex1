@@ -67,6 +67,9 @@ final class Checker
                 $errors[] = "$name must come from " . self::LAB_SITE;
             }
         }
+        foreach ($phone->offers as $offer) {
+            array_push($errors, ...Offers::errors($offer));
+        }
         foreach ($phone->issues as $issue) {
             if (!isset($issue['key'], $issue['status'], $issue['owners'], $issue['sources']) || !is_int($issue['owners']) || !is_array($issue['sources'])) {
                 $errors[] = 'a common issue is incomplete';
@@ -92,7 +95,8 @@ final class Checker
         } elseif ($old->variant !== $new->variant) {
             $holds[] = 'variant changed';
         } else {
-            foreach (['list_price', 'shop_price'] as $name) {
+            // With offers, the cheapest shop may change from week to week. Offers::holds() compares each shop with itself.
+            foreach ($new->offers ? ['list_price'] : ['list_price', 'shop_price'] as $name) {
                 $before = $old->get($name);
                 $sameSource = self::host($old->facts[$name]['source']) === self::host($new->facts[$name]['source']);
                 if (!$sameSource) {
@@ -110,6 +114,7 @@ final class Checker
                 }
             }
         }
+        array_push($holds, ...Offers::holds($old->offers ?? [], $new->offers));
         $list = $new->get('list_price');
         if (abs($list - $new->get('shop_price')) * 4 > $list) {
             $holds[] = 'list and shop price differ by more than 25%';
@@ -138,7 +143,8 @@ final class Checker
         } else {
             $ok = match ($name) {
                 'list_price', 'shop_price', 'stock', 'network' => true,
-                'ois', 'ultrawide' => is_bool($value),
+                'ois', 'ultrawide', 'zoom', 'memory_card', 'nfc' => is_bool($value),
+                'screen_type' => in_array($value, ['amoled', 'lcd'], true),
                 'glass' => is_string($value) && isset(Scorer::GLASS[$value]),
                 'storage_speed' => is_string($value) && isset(Scorer::STORAGE[$value]),
                 'bands_5g' => is_array($value) && $value !== [] && array_filter($value, fn ($b) => !is_string($b) || !preg_match('/^n\d{1,3}$/', $b)) === [],

@@ -19,11 +19,17 @@
 | PriceOye | New | Collector reads it (plan 3) | `robots.txt` allows product pages |
 | Mega.pk | New | Collector reads it (plan 3) | `robots.txt` allows product pages. Each size has its own page with price, stock and "PTA Approved" |
 | Samsung Store | New, Samsung only | Collector reads it (plan 3) | `robots.txt` allows it |
+| Techroid | New | Collector reads it (plan 3) | `robots.txt` allows everything. Pages say "PTA Approved" and "1 year". Its terms bar copying "content" without permission and do not name prices, so copy no text or photos |
+| Shophive | New | Collector reads it (plan 3) | `robots.txt` has no rules. Its product pages do not say if a phone is PTA approved, so its price is shown with a note and never sets the finder's price |
+| Advance Telecom | New, only itel and Tecno from our list | Collector reads it (plan 3) | `robots.txt` allows product pages. Its terms do not limit price use |
+| Mistore | New, Xiaomi only | Button only | The site asks every visitor to pass a robot check. We do not go around it |
+| Telemart | New | Button only | Same robot check. Trustpilot also has many refund complaints |
+| Bawany Mobile | New | Button only | Its site shows no prices. Orders go through phone or WhatsApp |
 | Daraz | New | "See price on Daraz" button only | Its terms, read on 2026-12-24, ban "any collection and use of any product listings, descriptions, or prices" without permission. This covers typing prices by hand too |
 | OLX | Used | "See used prices on OLX" button. A range typed by a person only after the owner has read OLX's terms and they allow it | On 2026-12-24 OLX refused our automated visit (error 401), so we could not read its terms. It has taken legal action over automated access |
 | Facebook Marketplace | Used | "Search on Facebook" button only | Meta limits automated collection, and we found no official listing API |
 
-Robots rules are not the same as a site's terms. Read the terms of PriceOye, Mega.pk and the Samsung Store before plan 3 runs on a schedule.
+Robots rules are not the same as a site's terms. Read the terms of PriceOye, Mega.pk, Shophive and the Samsung Store before plan 3 runs on a schedule.
 
 ## Global Constraints
 
@@ -32,7 +38,7 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 - Admin actions need `manage_options` and a nonce.
 - English and Urdu are never on the same page. Urdu pages use `dir="rtl"`. Prices, sizes and model names sit in `<bdi dir="ltr">`.
 - Every price shows its shop and date. Prices older than 14 days and used ranges older than 30 days are hidden.
-- Only PTA-approved offers are shown.
+- Offers marked non-PTA are never shown. When a shop does not say, show a note and never use its price in the finder or as the lowest price.
 - No phone photos, no people images, no gambling, dating, alcohol or interest-loan ads. Affiliate links say so beside the link and use `rel="sponsored nofollow"`.
 - No visitor accounts, cookies or personal data.
 - Pages must work at 360 px width with no sideways scroll.
@@ -67,11 +73,11 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 **Files:** create `engine/src/{Offers,Used,Filter,Labels}.php` and `engine/tests/{Offers,Used,Filter,Labels}Test.php`; modify `engine/src/Phone.php`, `engine/src/Checker.php`.
 
 **Interfaces:**
-- Produces: `Offers::visible(array $offers, DateTimeImmutable $today): array`, `Offers::errors(array $offer): array`, `Offers::holds(array $old, array $new): array`, `Used::errors(array $used, int $newPrice): array`, `Used::isFresh(array $used, DateTimeImmutable $today): bool`, `Filter::apply(array $phones, array $wants, DateTimeImmutable $today): array{sizes, unknown}`, `Labels::pick(Phone $phone, array $scores): array{best, strongest, weak}`, `Phone::fromModel(array $row, ?DateTimeImmutable $today = null): array`.
+- Produces: `Offers::visible(array $offers, DateTimeImmutable $today): array`, `Offers::errors(array $offer): array`, `Offers::holds(array $old, array $new): array`, `Used::errors(array $used, int $newPrice): array`, `Used::isFresh(array $used, DateTimeImmutable $today): bool`, `Filter::apply(array $phones, array $wants, DateTimeImmutable $today): array{sizes, unknown}`, `Offers::best(array $offers, DateTimeImmutable $today): ?array`, `Offers::linksFor(string $brand): array`, `Labels::pick(Phone $phone, array $scores): array{best, strongest, weak}`, `Phone::fromModel(array $row, ?DateTimeImmutable $today = null): array`.
 - An offer is `{shop, price, stock, pta, url, checked}`. With `$today`, the best shop's price becomes `shop_price`, so the scorer and finder need no change.
 - New facts: `screen_type` (`amoled` or `lcd`), `zoom`, `memory_card`, `nfc` (true or false).
 
-- [ ] **Step 1: Write the failing tests**
+- [x] **Step 1: Write the failing tests**
 
 `engine/tests/OffersTest.php`
 
@@ -113,6 +119,22 @@ final class OffersTest extends TestCase
         ]));
     }
 
+    public function testAShopThatDoesNotStatePtaIsShownButNeverSetsThePrice(): void
+    {
+        $offers = [self::offer('shophive', 80000, ['pta' => null]), self::offer('priceoye', 90000)];
+        self::assertSame([], Offers::errors($offers[0]));
+        self::assertSame(['shophive', 'priceoye'], self::shops($offers));
+        self::assertSame('priceoye', Offers::best($offers, new \DateTimeImmutable('2026-12-24'))['shop']);
+        self::assertNull(Offers::best([$offers[0]], new \DateTimeImmutable('2026-12-24')));
+    }
+
+    public function testLinkOnlyShopsFollowTheBrand(): void
+    {
+        self::assertSame(['daraz', 'mistore', 'telemart'], array_keys(Offers::linksFor('Xiaomi')));
+        self::assertSame(['daraz', 'telemart', 'bawany'], array_keys(Offers::linksFor('OPPO')));
+        self::assertSame([], array_intersect_key(Offers::LINKS, Offers::SHOPS));
+    }
+
     #[DataProvider('broken')]
     public function testBrokenOfferIsReported(array $change): void
     {
@@ -126,7 +148,7 @@ final class OffersTest extends TestCase
             'link to another site' => [['url' => 'https://evil.example/mega.pk']],
             'not https' => [['url' => 'http://www.mega.pk/x']],
             'price as text' => [['price' => '93000']],
-            'no PTA status' => [['pta' => null]],
+            'PTA status as text' => [['pta' => 'yes']],
             'impossible date' => [['checked' => '2026-02-30']],
         ];
     }
@@ -299,8 +321,8 @@ final class LabelsTest extends TestCase
 }
 ```
 
-- [ ] **Step 2: Run them.** `cd engine && vendor/bin/phpunit tests`. Expected: errors such as `Class "PhoneAdvisor\Offers" not found`.
-- [ ] **Step 3: Add the four classes**
+- [x] **Step 2: Run them.** `cd engine && vendor/bin/phpunit tests`. Expected: errors such as `Class "PhoneAdvisor\Offers" not found`.
+- [x] **Step 3: Add the four classes**
 
 `engine/src/Offers.php`
 
@@ -320,6 +342,17 @@ final class Offers
         'priceoye' => ['name' => 'PriceOye', 'site' => 'priceoye.pk'],
         'mega' => ['name' => 'Mega.pk', 'site' => 'mega.pk'],
         'samsung' => ['name' => 'Samsung Store', 'site' => 'samsung.com'],
+        'techroid' => ['name' => 'Techroid', 'site' => 'techroid.com'],
+        'shophive' => ['name' => 'Shophive', 'site' => 'shophive.com'],
+        'advance' => ['name' => 'Advance Telecom', 'site' => 'advancetelecom.com.pk'],
+    ];
+
+    /** Shops we link to without a price: their terms or their site stop us reading prices, or they show none. Empty brands means all. */
+    public const LINKS = [
+        'daraz' => ['name' => 'Daraz', 'url' => 'https://www.daraz.pk/', 'brands' => []],
+        'mistore' => ['name' => 'Mistore', 'url' => 'https://mistore.pk/', 'brands' => ['Xiaomi']],
+        'telemart' => ['name' => 'Telemart', 'url' => 'https://telemart.pk/', 'brands' => []],
+        'bawany' => ['name' => 'Bawany Mobile', 'url' => 'https://www.bawanymobile.com/shop', 'brands' => ['Infinix', 'Oppo', 'Realme', 'Samsung', 'Tecno', 'Vivo']],
     ];
 
     /** @return list<string> problems that make an offer unusable */
@@ -340,7 +373,8 @@ final class Offers
         if (!in_array($offer['stock'] ?? null, Phone::STOCK, true)) {
             $errors[] = "{$shop['name']} stock is not a known value";
         }
-        if (!is_bool($offer['pta'] ?? null)) {
+        // null means the shop does not say. A missing key means nobody looked.
+        if (!array_key_exists('pta', $offer) || !in_array($offer['pta'], [true, false, null], true)) {
             $errors[] = "{$shop['name']} PTA status is missing";
         }
         if (!preg_match('/^(\d{4})-(\d\d)-(\d\d)$/', (string) ($offer['checked'] ?? ''), $d) || !checkdate((int) $d[2], (int) $d[3], (int) $d[1])) {
@@ -350,7 +384,7 @@ final class Offers
     }
 
     /**
-     * Offers to show: fresh and PTA approved, in stock first, then cheapest.
+     * Offers to show: fresh and not marked non-PTA, in stock first, then cheapest.
      *
      * @param list<array<string, mixed>> $offers
      * @return list<array<string, mixed>>
@@ -359,10 +393,27 @@ final class Offers
     {
         $offers = array_filter($offers, function (array $o) use ($today): bool {
             $age = (new \DateTimeImmutable($o['checked']))->diff($today);
-            return $o['pta'] && !$age->invert && $age->days <= self::FRESH_DAYS;
+            return $o['pta'] !== false && !$age->invert && $age->days <= self::FRESH_DAYS;
         });
         usort($offers, fn (array $a, array $b) => [$a['stock'] !== 'in_stock', $a['price'], $a['shop']] <=> [$b['stock'] !== 'in_stock', $b['price'], $b['shop']]);
         return $offers;
+    }
+
+    /**
+     * The offer that sets the phone's price. It must come from a shop that says the phone is PTA approved.
+     *
+     * @param list<array<string, mixed>> $offers
+     * @return ?array<string, mixed>
+     */
+    public static function best(array $offers, \DateTimeImmutable $today): ?array
+    {
+        return array_values(array_filter(self::visible($offers, $today), fn (array $o) => $o['pta'] === true))[0] ?? null;
+    }
+
+    /** @return array<string, array{name: string, url: string, brands: list<string>}> */
+    public static function linksFor(string $brand): array
+    {
+        return array_filter(self::LINKS, fn (array $l) => !$l['brands'] || in_array(strtolower($brand), array_map(strtolower(...), $l['brands']), true));
     }
 
     /**
@@ -561,7 +612,7 @@ final class Labels
 }
 ```
 
-- [ ] **Step 4: Change `Phone` and `Checker`**
+- [x] **Step 4: Change `Phone` and `Checker`**
 
 ```diff
 --- engine/src/Phone.php
@@ -599,7 +650,7 @@ final class Labels
 @@ -55,8 +59,13 @@
                  throw new \InvalidArgumentException('Variant must look like "8GB + 256GB" in ' . $row['id']);
              }
-+            $offer = $today ? Offers::visible($variant['offers'] ?? [], $today)[0] ?? null : null;
++            $offer = $today ? Offers::best($variant['offers'] ?? [], $today) : null;
 +            foreach ($offer ? ['shop_price' => 'price', 'stock' => 'stock'] : [] as $fact => $key) {
 +                $variant['facts'][$fact] = ['value' => $offer[$key], 'source' => $offer['url'], 'checked' => $offer['checked']];
 +            }
@@ -649,8 +700,8 @@ final class Labels
 
 `array_map(Phone::fromModel(...), $rows)` still works, because the second argument is optional.
 
-- [ ] **Step 5: Run all tests.** Expected: `OK (90 tests, ...)`.
-- [ ] **Step 6: Commit** `Add shop prices, used prices, filters and labels to the engine`
+- [x] **Step 5: Run all tests.** Expected: `OK (93 tests, ...)`.
+- [x] **Step 6: Commit** `Add shop prices, used prices, filters and labels to the engine`
 
 ### Task 2: Data: second shop and the missing filter facts
 
@@ -662,7 +713,7 @@ final class Labels
 - [ ] **Step 1: Write `SiteDataTest`.** It loads `site.json` and checks: 30 phones and 49 sizes; every offer gives `[]` from `Offers::errors()`; every text key is filled in both languages; `screen_type` is known for all 30; `Checker::check(null, $size)` never returns `reject`.
 - [ ] **Step 2: Run it.** Expected: fails, because `site.json` does not exist.
 - [ ] **Step 3: Collect the facts.** `screen_type` comes from the `quick.screen` text. Read `memory_card`, `nfc` and `zoom` from the saved spec pages. When WhatMobile says NFC is "market/region dependent", leave `nfc` out: it is not confirmed for Pakistan.
-- [ ] **Step 4: Collect Mega.pk prices** for sizes it sells. Match model, RAM and storage exactly, and use only pages marked "PTA Approved". Prices seen on 2026-12-24:
+- [x] **Step 4: Collect prices from the other shops** into `pilot/offers.json`: Mega.pk, Techroid, Shophive and Advance Telecom, 96 offers for 28 phones. Match model, RAM and storage exactly. `import-pilot.php` already adds them to `engine/data/phones.json`. First Mega.pk check on 2026-12-24:
 
 | Size | PriceOye | Mega.pk |
 |---|---|---|
@@ -676,7 +727,7 @@ final class Labels
 | Galaxy A57 12/256 | 158,995 | 174,999 |
 | Galaxy A57 12/512 | 199,995, out of stock | 211,999 |
 
-- [ ] **Step 5: Write `export-site.php`.** It joins the engine rows with the texts from `pilot/phones.json`. PriceOye's current `shop_price` and `stock` become its offer with `pta: true` only when the PriceOye page says PTA approved; check this on the page and do not assume it.
+- [ ] **Step 5: Write `export-site.php`.** It joins the engine rows, which already hold the offers, with the texts from `pilot/phones.json`.
 - [ ] **Step 6: Run all tests, then commit** `Add Mega.pk prices and filter facts`
 
 ### Task 3: Plugin start file, tables, checked saves, undo and import
@@ -1072,7 +1123,7 @@ final class Router
   - The Urdu page has no English sentence, and the English page has no Urdu letters except the language link.
 - [ ] **Step 2: Run them and see them fail.**
 - [ ] **Step 3: Build the template.** Reuse the design and wording of `pilot/build_report.py`, including the table that turns into rows on small screens. Add a note under prices: "Prices change. Check the shop before you pay."
-- [ ] **Step 4: Add a "See price on Daraz" button** with no price beside it. Check the address in a normal browser first; Daraz blocks robots from `/catalog/`, so if no plain search address works, link to its front page. Use the affiliate link when the owner has an account.
+- [ ] **Step 4: Add the link-only shops** from `Offers::linksFor()`, with no price beside them and the line "Check that the phone is PTA approved. Pay on delivery if you can." Check each address in a normal browser first. Daraz blocks robots from `/catalog/`, so if no plain search address works, link to its front page. Use the affiliate link when the owner has an account.
 - [ ] **Step 5: Add schema.org data:** `Product` with one `AggregateOffer` per size, using only visible offers. No `aggregateRating`, because we have no ratings of our own.
 - [ ] **Step 6: Look at screenshots** at 360 px and 900 px in both languages, run the tests, and commit `Add the phone page with shop prices`
 

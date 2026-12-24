@@ -6,12 +6,14 @@ from urllib.parse import urlparse
 
 here = pathlib.Path(__file__).parent
 data = json.loads((here / "phones.json").read_text(encoding="utf-8"))
+offers = json.loads((here / "offers.json").read_text(encoding="utf-8"))
 e = html.escape
 
 TEXT = {
     "en": {
         "title": f"{len(data['phones'])}-phone AI test", "other": "اردو میں دیکھیں", "sizes": "Sizes and prices",
-        "size": "RAM + storage", "list": "List price", "shop": "PriceOye price", "stock": "Stock", "brand": "Samsung store",
+        "size": "RAM + storage", "list": "List price", "shop": "PriceOye price", "stock": "Stock", "s_title": "Compare shops", "s_shop": "Shop", "s_price": "Price", "s_low": "Lowest, PTA approved",
+        "s_star": "* This shop does not say on its page if the phone is PTA approved. Ask before you buy.", "s_links": "Also check these shops (we do not have their prices)", "brand": "Samsung store",
         "facts": "Quick facts", "budget": "Budget", "camera": "Camera", "battery_time": "Battery time", "heat": "Heat",
         "five": "5G in Pakistan", "glass": "Screen glass", "ip": "Water and dust (IP)", "screen": "Screen type",
         "battery": "Battery size", "updates": "Updates", "pros": "Pros", "cons": "Cons", "issues": "Common issues",
@@ -25,7 +27,8 @@ TEXT = {
     },
     "ur": {
         "title": f"{len(data['phones'])} فونز کا AI ٹیسٹ", "other": "View in English", "sizes": "سائز اور قیمتیں",
-        "size": "ریم + اسٹوریج", "list": "لسٹ قیمت", "shop": "PriceOye قیمت", "stock": "اسٹاک", "brand": "سام سنگ اسٹور",
+        "size": "ریم + اسٹوریج", "list": "لسٹ قیمت", "shop": "PriceOye قیمت", "stock": "اسٹاک", "s_title": "دکانوں کا موازنہ", "s_shop": "دکان", "s_price": "قیمت", "s_low": "سب سے کم، PTA سے منظور شدہ",
+        "s_star": "* اس دکان کے صفحے پر نہیں لکھا کہ فون PTA سے منظور شدہ ہے۔ خریدنے سے پہلے پوچھ لیں۔", "s_links": "یہ دکانیں بھی دیکھیں (ان کی قیمتیں ہمارے پاس نہیں ہیں)", "brand": "سام سنگ اسٹور",
         "facts": "اہم باتیں", "budget": "بجٹ", "camera": "کیمرا", "battery_time": "بیٹری ٹائم", "heat": "گرم ہونا",
         "five": "پاکستان میں 5G", "glass": "اسکرین کا شیشہ", "ip": "پانی اور گرد (IP)", "screen": "اسکرین کی قسم",
         "battery": "بیٹری کا سائز", "updates": "اپ ڈیٹس", "pros": "خوبیاں", "cons": "خامیاں", "issues": "عام مسائل",
@@ -112,6 +115,37 @@ def sizes(p, t, lang):
     return f'<div class="scroll"><table class="sizes"><tr>{"".join(f"<th>{e(h)}</th>" for h in head)}</tr>{rows}</table></div>'
 
 
+SHOPS = {"priceoye": "PriceOye", "mega": "Mega.pk", "techroid": "Techroid", "shophive": "Shophive", "advance": "Advance Telecom"}
+# Same list as Offers::LINKS in the engine. An empty brand list means every brand.
+LINKS = [("Daraz", "https://www.daraz.pk/", ()), ("Mistore", "https://mistore.pk/", ("xiaomi",)), ("Telemart", "https://telemart.pk/", ()),
+         ("Bawany Mobile", "https://www.bawanymobile.com/shop", ("infinix", "oppo", "realme", "samsung", "tecno", "vivo"))]
+
+
+def shops(p, t, lang):
+    """Every shop's price for each size, in stock first, then cheapest."""
+    head = [t["s_shop"], t["s_price"], t["stock"]]
+    out = f'<h3>{t["s_title"]}</h3>'
+    unstated = False
+    for v in p["variants"]:
+        rows = [{"shop": "priceoye", "price": v["shop_price"], "stock": v["stock"], "pta": True, "url": next(u for u in p["sources"] if "priceoye" in u)}]
+        rows += [{**o, "stock": o["stock"].replace("_", " ")} for o in offers["offers"].get(p["id"], {}).get(v["size"], [])]
+        rows.sort(key=lambda o: (o["stock"] != "in stock", o["price"], o["shop"]))
+        live = [o["price"] for o in rows if o["stock"] == "in stock" and o["pta"]]
+        body = ""
+        for o in rows:
+            low = len(rows) > 1 and o["pta"] and o["stock"] == "in stock" and o["price"] == min(live)
+            star = "" if o["pta"] else " *"
+            unstated |= not o["pta"]
+            tag = f' <span class="low">{t["s_low"]}</span>' if low else ""
+            cells = [f'<a href="{e(o["url"])}"><bdi dir="ltr">{SHOPS[o["shop"]]}{star}</bdi></a>', f'<span>{o["price"]:,}{tag}</span>', value(o["stock"], lang)]
+            body += "<tr>" + "".join(f'<td data-label="{e(h)}">{c}</td>' for h, c in zip(head, cells)) + "</tr>"
+        out += f'<p><b><bdi dir="ltr" class="keep">{e(v["size"])}</bdi></b></p><table class="sizes"><tr>{"".join(f"<th>{e(h)}</th>" for h in head)}</tr>{body}</table>'
+    if unstated:
+        out += f'<p class="src">{t["s_star"]}</p>'
+    links = " · ".join(f'<a href="{u}">{n}</a>' for n, u, brands in LINKS if not brands or p["brand"].lower() in brands)
+    return out + f'<p class="src">{t["s_links"]}: {links}</p>'
+
+
 def facts(p, t, lang):
     q = p["quick"]
     five = t["4g"] if p["net"] == "4G" else t["5g_yes"] if "confirmed" in p["bands5g"] else t["5g_unknown"]
@@ -126,7 +160,7 @@ CSS = """*{box-sizing:border-box}body{margin:0;background:#f6f7f7;color:#1c2526;
 h1{font-size:1.7rem;margin:0 0 8px}h2{font-size:1.3rem;margin:0 0 8px}h3{font-size:1rem;margin:18px 0 4px;color:#0b5c5c}article{background:#fff;border:1px solid #d9dfdf;border-radius:8px;padding:18px;margin:18px 0}
 .src{color:#566364;font-size:.88rem;margin-top:16px}.hold,.ok{padding:8px 12px;border-radius:6px;margin:8px 0}.hold{background:#fdf0d5;color:#5f3d00}.ok{background:#dff3e6;color:#0f4a27}
 ul{margin:0;padding-inline-start:20px}p{margin:4px 0}a{color:#0b5c5c}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:start;vertical-align:top;padding:6px 0;padding-inline-end:12px;border-bottom:1px solid #e3e8e8}
-.facts th{width:34%;font-weight:600}.sizes th{font-size:.85rem;color:#566364;font-weight:600}.keep{white-space:nowrap}
+.facts th{width:34%;font-weight:600}.sizes th{font-size:.85rem;color:#566364;font-weight:600}.keep{white-space:nowrap}.low{background:#dff3e6;color:#0f4a27;border-radius:4px;padding:2px 6px;font-size:.8rem}
 @media(max-width:560px){.sizes tr:first-child{display:none}.sizes tr{display:block;border-bottom:1px solid #cfd8d8;padding:8px 0}.sizes td{display:flex;justify-content:space-between;gap:12px;border:0;padding:2px 0}.sizes td::before{content:attr(data-label);color:#566364}.sizes td:first-child{font-weight:700}.sizes td:first-child::before{content:none}}
 [lang=ur] body{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.1}bdi[lang=en],.src a{font-family:system-ui,sans-serif;font-size:.9rem}"""
 
@@ -138,7 +172,7 @@ for lang, t in TEXT.items():
         status = f'<p class="hold">{t["hold"]}: {e(sep.join(r))}</p>' if r else f'<p class="ok">{t["ok"]}</p>'
         links = " · ".join(f'<a href="{e(s)}">{e(urlparse(s).netloc.removeprefix("www."))}</a>' for s in p["sources"])
         cards.append(f"""<article id="{p['id']}"><h2>{n}. <bdi>{e(p['name'])}</bdi></h2>{status}
-<h3>{t['sizes']}</h3>{sizes(p, t, lang)}{deal(p, t)}<h3>{t['facts']}</h3>{facts(p, t, lang)}
+<h3>{t['sizes']}</h3>{sizes(p, t, lang)}{deal(p, t)}{shops(p, t, lang)}<h3>{t['facts']}</h3>{facts(p, t, lang)}
 <h3>{t['pros']}</h3>{ul(p[f'pros_{lang}'])}<h3>{t['cons']}</h3>{ul(p[f'cons_{lang}'])}
 <h3>{t['issues']}</h3><p>{e(p[f'issues_{lang}'])}</p><h3>{t['reports']}</h3>{ul(p[f'reports_{lang}'])}
 <h3>{t['buy']}</h3><p>{e(p[f'buy_{lang}'])}</p><h3>{t['avoid']}</h3><p>{e(p[f'avoid_{lang}'])}</p>
