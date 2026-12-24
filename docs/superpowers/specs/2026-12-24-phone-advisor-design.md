@@ -19,18 +19,19 @@ User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, 
    - Best match: highest score for the chosen need, within budget.
    - Cheaper choice: costs at least 15% less than the top match.
    - Longest lasting: highest average of longevity and durability, within budget. The update end year must be known.
+   - Each phone is shown once, in the size that suits the need best within budget. Other sizes are on its page.
    - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
-3. **Phone page.** Quick facts first, in this order: budget, camera, battery time, heat, 5G in Pakistan, screen glass, water and dust rating (IP), screen type (IPS or AMOLED). Then prices with date, scores, 5G and PTA notes, pros, cons, common issues, user reports with counts, "buy if" and "don't buy if", and sources.
+3. **Phone page.** Quick facts first, in this order: budget, camera, battery time, heat, 5G in Pakistan, screen glass, water and dust rating (IP), screen type (IPS or AMOLED). Then a table of every size (RAM and storage) with its own list price, shop price, stock and date, and a note when a bigger size costs at most 5% more. Then scores, 5G and PTA notes, pros, cons, common issues, user reports with counts, "buy if" and "don't buy if", and sources.
 4. **Compare.** 2 or 3 phones side by side.
 5. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
 
-English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
+Each language has its own separate page, never both on one page. A link at the top switches to the same phone in the other language. English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
 
 ## Parts
 
 | Part | Job | Depends on |
 |---|---|---|
-| Phone record | One record per phone holding facts, both languages, sources and dates | Nothing |
+| Phone record | One record per phone: shared facts and issues in both languages, plus price, stock, RAM and storage for each size | Nothing |
 | Collector | Scheduled AI job that reads allowed sites and proposes changes | Phone record format |
 | Checker | Plain code that applies the rules below: publish or hold | Collector output |
 | Scorer | Plain code that calculates scores | Phone record |

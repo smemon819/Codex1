@@ -6,6 +6,9 @@ namespace PhoneAdvisor;
 /** One phone in one exact variant. Every fact carries its own source and date. */
 final class Phone
 {
+    /** The phone this variant belongs to. Variants of one phone share it. */
+    public readonly string $model;
+
     public const STOCK = ['in_stock', 'out_of_stock', 'discontinued'];
 
     /**
@@ -19,7 +22,9 @@ final class Phone
         public readonly string $variant,
         public readonly array $facts,
         public readonly array $issues = [],
+        ?string $model = null,
     ) {
+        $this->model = $model ?? $id;
     }
 
     /** @param array<string, mixed> $row */
@@ -30,7 +35,33 @@ final class Phone
                 throw new \InvalidArgumentException("Phone record is missing: $key");
             }
         }
-        return new self($row['id'], $row['name'], $row['brand'], $row['variant'], $row['facts'], $row['issues'] ?? []);
+        return new self($row['id'], $row['name'], $row['brand'], $row['variant'], $row['facts'], $row['issues'] ?? [], $row['model'] ?? null);
+    }
+
+    /**
+     * Turns one phone with several sizes into one record per size. Facts and issues at the top are shared.
+     *
+     * @param array<string, mixed> $row
+     * @return list<self>
+     */
+    public static function fromModel(array $row): array
+    {
+        if (empty($row['variants'])) {
+            throw new \InvalidArgumentException('Phone has no variants: ' . ($row['id'] ?? '?'));
+        }
+        $phones = [];
+        foreach ($row['variants'] as $variant) {
+            if (!preg_match('/^(\d+)GB \+ (\d+)GB$/', $variant['variant'] ?? '', $size)) {
+                throw new \InvalidArgumentException('Variant must look like "8GB + 256GB" in ' . $row['id']);
+            }
+            $phones[] = self::fromArray([
+                'id' => "{$row['id']}-{$size[1]}-{$size[2]}",
+                'model' => $row['id'],
+                'variant' => $variant['variant'],
+                'facts' => $variant['facts'] + $row['facts'],
+            ] + $row);
+        }
+        return $phones;
     }
 
     public function get(string $fact): mixed

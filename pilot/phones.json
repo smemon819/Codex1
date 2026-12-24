@@ -4,10 +4,6 @@
   {
    "id": "redmi-14c",
    "name": "Xiaomi Redmi 14C",
-   "variant": "4GB + 128GB",
-   "list_price": 26999,
-   "shop_price": 29999,
-   "stock": "discontinued",
    "net": "4G",
    "bands5g": null,
    "updates": "Until 2028 (Notebookcheck)",
@@ -61,15 +57,27 @@
    "reports_ur": [
     "سست چلنا یا ہینگ ہونا: واٹ موبائل پر 4 خریدار۔ لیب ریویو بھی پروسیسر اور اسٹوریج کو سست کہتا ہے۔ کسی دوسری ویب سائٹ پر ایک اور شکایت ملنے پر یہ عام مسئلہ مانا جائے گا۔",
     "بیٹری جلد ختم: 1 خریدار"
+   ],
+   "variants": [
+    {
+     "size": "4GB + 128GB",
+     "list_price": 26999,
+     "list_source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+     "shop_price": 29999,
+     "stock": "discontinued"
+    },
+    {
+     "size": "6GB + 128GB",
+     "list_price": 44999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+     "shop_price": 42999,
+     "stock": "discontinued"
+    }
    ]
   },
   {
    "id": "galaxy-a07",
    "name": "Samsung Galaxy A07",
-   "variant": "4GB + 64GB",
-   "list_price": 47999,
-   "shop_price": 37495,
-   "stock": "in stock",
    "net": "4G",
    "bands5g": null,
    "updates": "6 Android upgrades, 6 years security",
@@ -81,7 +89,7 @@
    ],
    "cons_en": [
     "No 5G",
-    "Only 64GB storage, about 45GB free"
+    "The cheapest size has 64GB storage, about 45GB free"
    ],
    "issues_en": "COMMON: the touch screen freezes. 26 of 62 separate buyer reviews on Samsung Pakistan's site report it, and 14 of those 26 mention a software update. 7 more owners report hanging or touch problems on WhatMobile. Android Authority and SammyFans also reported it. Some owners say it continued after One UI 9.",
    "buy_en": "Wait until Samsung confirms a fix.",
@@ -92,7 +100,7 @@
    ],
    "cons_ur": [
     "5G نہیں ہے",
-    "صرف 64GB اسٹوریج، جس میں تقریباً 45GB خالی ملتی ہے"
+    "سب سے سستے ماڈل میں 64GB اسٹوریج ہے، جس میں تقریباً 45GB خالی ملتی ہے"
    ],
    "issues_ur": "عام مسئلہ: ٹچ اسکرین جام ہو جاتی ہے۔ سام سنگ پاکستان کی ویب سائٹ پر 62 الگ خریداروں میں سے 26 نے یہ شکایت کی، اور ان میں سے 14 نے سافٹ ویئر اپ ڈیٹ کا ذکر کیا۔ واٹ موبائل پر 7 اور خریداروں نے بھی ہینگ یا ٹچ کی شکایت کی۔ کچھ لوگوں کے مطابق One UI 9 کے بعد بھی مسئلہ باقی ہے۔",
    "buy_ur": "ابھی انتظار کریں، جب تک سام سنگ اس کا حل نہ بتائے۔",
@@ -128,15 +136,34 @@
     "بیٹری جلد ختم: واٹ موبائل پر 2 خریدار",
     "وائی فائی کمزور یا بار بار بند: واٹ موبائل پر 2 خریدار"
    ],
-   "issue_approved": "2026-12-24"
+   "issue_approved": "2026-12-24",
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 47999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+     "shop_price": 37495,
+     "stock": "in stock"
+    },
+    {
+     "size": "4GB + 128GB",
+     "list_price": 58999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+     "shop_price": 42995,
+     "stock": "out of stock"
+    },
+    {
+     "size": "6GB + 128GB",
+     "list_price": 69999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+     "shop_price": 53495,
+     "stock": "in stock"
+    }
+   ]
   },
   {
    "id": "spark-40",
    "name": "Tecno Spark 40",
-   "variant": "6GB + 128GB",
-   "list_price": 43999,
-   "shop_price": 49999,
-   "stock": "out of stock",
    "net": "4G",
    "bands5g": null,
    "updates": "Not found",
@@ -191,15 +218,20 @@
     "گرم ہونا: واٹ موبائل پر 1، GSMArena پر 1 خریدار",
     "بیٹری جلد ختم: واٹ موبائل پر 1، GSMArena پر 1 خریدار۔ 2 اور لوگ بیٹری کو اچھا کہتے ہیں",
     "ایئرفون میں آواز کم: 1 خریدار"
+   ],
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 43999,
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+     "shop_price": 49999,
+     "stock": "out of stock"
+    }
    ]
   },
   {
    "id": "itel-city-300i",
    "name": "itel City 300i 5G",
-   "variant": "6GB + 128GB",
-   "list_price": 47999,
-   "shop_price": 49995,
-   "stock": "in stock",
    "net": "5G",
    "bands5g": "Not found",
    "updates": "Not found",
@@ -252,15 +284,20 @@
    "reports_ur": [
     "سست چارجنگ: واٹ موبائل پر 3 خریدار۔ ان میں سے 2 کے مطابق تقریباً ساڑھے 3 گھنٹے",
     "انٹرنیٹ اور ایپس سست: 2 خریدار"
+   ],
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 47999,
+     "list_source": "https://www.whatmobile.com.pk/itel_City-300i",
+     "shop_price": 49995,
+     "stock": "in stock"
+    }
    ]
   },
   {
    "id": "galaxy-a18",
    "name": "Samsung Galaxy A18",
-   "variant": "8GB + 128GB",
-   "list_price": 99999,
-   "shop_price": 93495,
-   "stock": "1 left",
    "net": "4G",
    "bands5g": null,
    "updates": "6 years",
@@ -311,15 +348,27 @@
    ],
    "reports_ur": [
     "قیمت زیادہ: واٹ موبائل پر 7 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 99999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+     "shop_price": 93495,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 122499,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18-256GB",
+     "shop_price": 114595,
+     "stock": "in stock"
+    }
    ]
   },
   {
    "id": "galaxy-a26",
    "name": "Samsung Galaxy A26 5G",
-   "variant": "8GB + 256GB",
-   "list_price": 94999,
-   "shop_price": 87999,
-   "stock": "discontinued",
    "net": "5G",
    "bands5g": "n40, n41, n78 confirmed",
    "updates": "6 Android upgrades, 6 years security",
@@ -380,15 +429,20 @@
     "سست چلنا: سام سنگ پاکستان پر 3 خریدار",
     "خود بخود ری اسٹارٹ: واٹ موبائل پر 1 خریدار۔ وہاں 4 اور لوگ خوش ہیں"
    ],
-   "issue_approved": "2026-12-24"
+   "issue_approved": "2026-12-24",
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 94999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+     "shop_price": 87999,
+     "stock": "discontinued"
+    }
+   ]
   },
   {
    "id": "redmi-note-15-pro",
    "name": "Xiaomi Redmi Note 15 Pro",
-   "variant": "8GB + 256GB",
-   "list_price": 100999,
-   "shop_price": 90995,
-   "stock": "in stock",
    "net": "4G",
    "bands5g": null,
    "updates": "Until 2032 (Notebookcheck)",
@@ -442,15 +496,27 @@
    "reports_ur": [
     "بیٹری جلد ختم، گرم ہونا اور ری اسٹارٹ: واٹ موبائل پر 1 خریدار۔ لیب ٹیسٹ میں بیٹری اور گرمی کا نتیجہ اس کے برعکس تھا",
     "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 100999,
+     "list_source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+     "shop_price": 90995,
+     "stock": "in stock"
+    },
+    {
+     "size": "12GB + 512GB",
+     "list_price": 120999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+     "shop_price": 109995,
+     "stock": "in stock"
+    }
    ]
   },
   {
    "id": "vivo-v80-lite",
    "name": "vivo V80 Lite 5G",
-   "variant": "8GB + 128GB",
-   "list_price": 124999,
-   "shop_price": 111495,
-   "stock": "in stock",
    "net": "5G",
    "bands5g": "n40, n41, n78 confirmed",
    "updates": "3 Android upgrades, 5 years security",
@@ -502,15 +568,27 @@
    ],
    "reports_ur": [
     "قیمت زیادہ: واٹ موبائل پر کم از کم 15 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 124999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+     "shop_price": 111495,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 149999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-Lite-256GB",
+     "shop_price": 133495,
+     "stock": "in stock"
+    }
    ]
   },
   {
    "id": "infinix-note-60-pro",
    "name": "Infinix Note 60 Pro",
-   "variant": "8GB + 256GB",
-   "list_price": 140999,
-   "shop_price": 80999,
-   "stock": "discontinued",
    "net": "5G",
    "bands5g": "Not found",
    "updates": "3 Android upgrades, 5 years security",
@@ -566,16 +644,20 @@
    ],
    "reports_ur": [
     "بیٹری تیزی سے گرتی ہے: واٹ موبائل پر 1 خریدار۔ وہاں 3 اور لوگ خوش ہیں"
+   ],
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 140999,
+     "list_source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+     "shop_price": 80999,
+     "stock": "discontinued"
+    }
    ]
   },
   {
    "id": "galaxy-a57",
    "name": "Samsung Galaxy A57 5G",
-   "variant": "8GB + 256GB",
-   "list_price": 179999,
-   "shop_price": 155995,
-   "brand_store_price": 153999,
-   "stock": "in stock",
    "net": "5G",
    "bands5g": "n40, n41, n78 confirmed",
    "updates": "6 Android upgrades, 6 years security",
@@ -633,6 +715,30 @@
     "قیمت زیادہ: سام سنگ پاکستان پر تقریباً 5 خریدار",
     "بینک ایپ چہرے کی تصدیق پر رک جاتی ہے: 1 خریدار",
     "بیٹری A56 سے کم: 1 خریدار۔ واٹ موبائل پر 1 خریدار بیٹری کو بہت اچھا کہتا ہے"
+   ],
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 179999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+     "shop_price": 155995,
+     "stock": "in stock",
+     "brand_store_price": 153999
+    },
+    {
+     "size": "12GB + 256GB",
+     "list_price": 199999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57-12GB",
+     "shop_price": 158995,
+     "stock": "in stock"
+    },
+    {
+     "size": "12GB + 512GB",
+     "list_price": 239999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57-512GB",
+     "shop_price": 199995,
+     "stock": "out of stock"
+    }
    ]
   }
  ]

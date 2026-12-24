@@ -8,7 +8,7 @@
 
 **Tech Stack:** PHP 8.3, Composer, PHPUnit 11.5.
 
-**Status:** Built on 2026-12-24. After the plan was finished, `Checker` also got value checks (bad types, impossible numbers, unknown facts, incomplete issues), so the code in `engine/` is newer than the code shown here.
+**Status:** Built on 2026-12-24. After the plan was finished, `Checker` also got value checks (bad types, impossible numbers, unknown facts, incomplete issues), and `Phone::fromModel()` plus one-size-per-phone results in `Finder` were added for phones sold in several sizes, so the code in `engine/` is newer than the code shown here.
 
 **Spec:** `docs/superpowers/specs/2026-12-24-phone-advisor-design.md`
 

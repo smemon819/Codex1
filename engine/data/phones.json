@@ -3,35 +3,9 @@
         "id": "redmi-14c",
         "name": "Xiaomi Redmi 14C",
         "brand": "Xiaomi",
-        "variant": "4GB + 128GB",
         "facts": {
-            "list_price": {
-                "value": 26999,
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 29999,
-                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "discontinued",
-                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "4G",
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 4,
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 128,
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
                 "checked": "2026-12-24"
             },
@@ -81,41 +55,77 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 26999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 29999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "discontinued",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 44999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 42999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "discontinued",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "galaxy-a07",
         "name": "Samsung Galaxy A07",
         "brand": "Samsung",
-        "variant": "4GB + 64GB",
         "facts": {
-            "list_price": {
-                "value": 47999,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 37495,
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "4G",
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 4,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 64,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
                 "checked": "2026-12-24"
             },
@@ -175,41 +185,107 @@
                     "https://www.whatmobile.com.pk/Samsung_Galaxy-A07"
                 ]
             }
+        ],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 47999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 37495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 58999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 42995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 69999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 53495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
         ]
     },
     {
         "id": "spark-40",
         "name": "Tecno Spark 40",
         "brand": "Tecno",
-        "variant": "6GB + 128GB",
         "facts": {
-            "list_price": {
-                "value": 43999,
-                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 49999,
-                "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "out_of_stock",
-                "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "4G",
-                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 6,
-                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 128,
                 "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
                 "checked": "2026-12-24"
             },
@@ -239,41 +315,47 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 43999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 49999,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "itel-city-300i",
         "name": "itel City 300i 5G",
         "brand": "itel",
-        "variant": "6GB + 128GB",
         "facts": {
-            "list_price": {
-                "value": 47999,
-                "source": "https://www.whatmobile.com.pk/itel_City-300i",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 49995,
-                "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "5G",
-                "source": "https://www.whatmobile.com.pk/itel_City-300i",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 6,
-                "source": "https://www.whatmobile.com.pk/itel_City-300i",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 128,
                 "source": "https://www.whatmobile.com.pk/itel_City-300i",
                 "checked": "2026-12-24"
             },
@@ -293,41 +375,47 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 47999,
+                        "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 49995,
+                        "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "galaxy-a18",
         "name": "Samsung Galaxy A18",
         "brand": "Samsung",
-        "variant": "8GB + 128GB",
         "facts": {
-            "list_price": {
-                "value": 99999,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 93495,
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "4G",
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 128,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
                 "checked": "2026-12-24"
             },
@@ -397,41 +485,77 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 93495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 122499,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18-256GB",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 114595,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "galaxy-a26",
         "name": "Samsung Galaxy A26 5G",
         "brand": "Samsung",
-        "variant": "8GB + 256GB",
         "facts": {
-            "list_price": {
-                "value": 94999,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 87999,
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "discontinued",
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "5G",
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 256,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
                 "checked": "2026-12-24"
             },
@@ -501,41 +625,47 @@
                     "https://r2.community.samsung.com/t5/Galaxy-A/Battery-draining-on-Samsung-a26-5G/td-p/21012015"
                 ]
             }
+        ],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 94999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 87999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "discontinued",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
         ]
     },
     {
         "id": "redmi-note-15-pro",
         "name": "Xiaomi Redmi Note 15 Pro",
         "brand": "Xiaomi",
-        "variant": "8GB + 256GB",
         "facts": {
-            "list_price": {
-                "value": 100999,
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 90995,
-                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "4G",
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 256,
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
                 "checked": "2026-12-24"
             },
@@ -605,41 +735,77 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 100999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 90995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 120999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 109995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "vivo-v80-lite",
         "name": "vivo V80 Lite 5G",
         "brand": "vivo",
-        "variant": "8GB + 128GB",
         "facts": {
-            "list_price": {
-                "value": 124999,
-                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 111495,
-                "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "5G",
-                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 128,
                 "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
                 "checked": "2026-12-24"
             },
@@ -699,41 +865,77 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 124999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 111495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 149999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite-256GB",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 133495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "infinix-note-60-pro",
         "name": "Infinix Note 60 Pro",
         "brand": "Infinix",
-        "variant": "8GB + 256GB",
         "facts": {
-            "list_price": {
-                "value": 140999,
-                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 80999,
-                "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "discontinued",
-                "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "5G",
-                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 256,
                 "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
                 "checked": "2026-12-24"
             },
@@ -783,41 +985,47 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 140999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 80999,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "discontinued",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     },
     {
         "id": "galaxy-a57",
         "name": "Samsung Galaxy A57 5G",
         "brand": "Samsung",
-        "variant": "8GB + 256GB",
         "facts": {
-            "list_price": {
-                "value": 179999,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
-                "checked": "2026-12-24"
-            },
-            "shop_price": {
-                "value": 155995,
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
-                "checked": "2026-12-24"
-            },
-            "stock": {
-                "value": "in_stock",
-                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
-                "checked": "2026-12-24"
-            },
             "network": {
                 "value": "5G",
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
-                "checked": "2026-12-24"
-            },
-            "ram_gb": {
-                "value": 8,
-                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
-                "checked": "2026-12-24"
-            },
-            "storage_gb": {
-                "value": 256,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
                 "checked": "2026-12-24"
             },
@@ -897,6 +1105,98 @@
                 "checked": "2026-12-24"
             }
         },
-        "issues": []
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 179999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 155995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 199999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57-12GB",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 158995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 239999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57-512GB",
+                        "checked": "2026-12-24"
+                    },
+                    "shop_price": {
+                        "value": 199995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                        "checked": "2026-12-24"
+                    }
+                }
+            }
+        ]
     }
 ]

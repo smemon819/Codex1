@@ -2,7 +2,7 @@
 // Turns the checked pilot data into engine records: php bin/import-pilot.php <pilot/phones.json> <output.json>
 declare(strict_types=1);
 
-$stock = ['in stock' => 'in_stock', '1 left' => 'in_stock', 'out of stock' => 'out_of_stock', 'discontinued' => 'discontinued'];
+$stock = ['in stock' => 'in_stock', 'out of stock' => 'out_of_stock', 'discontinued' => 'discontinued'];
 $brands = ['redmi-14c' => 'Xiaomi', 'spark-40' => 'Tecno', 'itel-city-300i' => 'itel', 'redmi-note-15-pro' => 'Xiaomi', 'vivo-v80-lite' => 'vivo', 'infinix-note-60-pro' => 'Infinix'];
 
 // Facts read from the saved pages, grouped by the site that states them. A fact nobody found is left out.
@@ -55,14 +55,19 @@ foreach ($pilot['phones'] as $p) {
         throw new RuntimeException("{$p['id']} has no source on $site");
     };
     $fact = fn (mixed $value, string $site): array => ['value' => $value, 'source' => $from($site), 'checked' => $pilot['checked']];
-    preg_match('/^(\d+)GB \+ (\d+)GB$/', $p['variant'], $size);
+    $variants = [];
+    foreach ($p['variants'] as $v) {
+        sscanf($v['size'], '%dGB + %dGB', $ram, $storage);
+        $variants[] = ['variant' => $v['size'], 'facts' => [
+            'list_price' => ['value' => $v['list_price'], 'source' => $v['list_source'], 'checked' => $pilot['checked']],
+            'shop_price' => $fact($v['shop_price'], 'priceoye'),
+            'stock' => $fact($stock[$v['stock']], 'priceoye'),
+            'ram_gb' => $fact($ram, 'priceoye'),
+            'storage_gb' => $fact($storage, 'priceoye'),
+        ]];
+    }
     $facts = [
-        'list_price' => $fact($p['list_price'], 'whatmobile'),
-        'shop_price' => $fact($p['shop_price'], 'priceoye'),
-        'stock' => $fact($stock[$p['stock']], 'priceoye'),
         'network' => $fact($p['net'], 'whatmobile'),
-        'ram_gb' => $fact((int) $size[1], 'whatmobile'),
-        'storage_gb' => $fact((int) $size[2], 'whatmobile'),
         'battery_mah' => $fact((int) $p['battery'], 'whatmobile'),
     ];
     foreach ($extra[$p['id']] as $site => $values) {
@@ -76,7 +81,7 @@ foreach ($pilot['phones'] as $p) {
         'galaxy-a26' => [['key' => 'battery-drain', 'status' => 'active', 'owners' => 6, 'sources' => [$from('www.samsung.com'), $from('community.samsung.com')]]],
         default => [],
     };
-    $records[] = ['id' => $p['id'], 'name' => $p['name'], 'brand' => $brands[$p['id']] ?? 'Samsung', 'variant' => $p['variant'], 'facts' => $facts, 'issues' => $issues];
+    $records[] = ['id' => $p['id'], 'name' => $p['name'], 'brand' => $brands[$p['id']] ?? 'Samsung', 'facts' => $facts, 'issues' => $issues, 'variants' => $variants];
 }
 file_put_contents($argv[2], json_encode($records, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n");
 echo count($records), " phones written\n";

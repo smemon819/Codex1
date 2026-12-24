@@ -62,6 +62,22 @@ final class FinderTest extends TestCase
         ];
     }
 
+    public function testShowsOneVariantPerModelAndPicksTheBestThatFits(): void
+    {
+        $variant = fn (string $id, int $price, int $ram, string $stock = 'in_stock') => Make::phone($id, ['shop_price' => $price, 'ram_gb' => $ram, 'updates_until' => 2031, 'stock' => $stock], model: 'a57');
+        $all = [$variant('small', 155000, 8), $variant('big', 158000, 12), Make::phone('other', ['ram_gb' => 4])];
+
+        $rich = self::find($all, ['need' => 'gaming']);
+        self::assertContains('big', $rich['best']);
+        self::assertNotContains('small', array_merge(...array_values($rich)));
+
+        $tight = self::find($all, ['need' => 'gaming', 'budget' => 156000]);
+        self::assertContains('small', $tight['best']);
+
+        $soldOut = self::find([$variant('small', 155000, 8), $variant('big', 158000, 12, 'out_of_stock')], ['need' => 'gaming']);
+        self::assertSame(['small'], $soldOut['best']);
+    }
+
     public function testPhoneWithIssueNeverLeads(): void
     {
         $bad = Make::phone('bad', ['battery_mah' => 9000], [Make::issue()]);

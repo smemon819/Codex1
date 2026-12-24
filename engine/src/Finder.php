@@ -36,6 +36,7 @@ final class Finder
             }
         }
 
+        $fit = self::onePerModel($fit, $match);
         $best = self::pick($fit, $match);
         $left = array_diff_key($fit, array_flip($best));
         $cheaper = [];
@@ -47,6 +48,25 @@ final class Finder
         // Never call a phone long lasting when nobody has confirmed its updates.
         $left = array_filter($left, fn (Phone $p) => $p->get('updates_until') !== null);
         return ['best' => $best, 'cheaper' => $cheaper, 'longest' => self::pick($left, $long)];
+    }
+
+    /**
+     * Keeps the variant that suits the need best, so one phone never fills several places.
+     *
+     * @param array<string, Phone> $phones
+     * @param array<string, float> $rank
+     * @return array<string, Phone>
+     */
+    private static function onePerModel(array $phones, array $rank): array
+    {
+        $kept = [];
+        foreach ($phones as $phone) {
+            $other = $kept[$phone->model] ?? null;
+            if ($other === null || [$rank[$phone->id], $other->get('shop_price')] > [$rank[$other->id], $phone->get('shop_price')]) {
+                $kept[$phone->model] = $phone;
+            }
+        }
+        return array_combine(array_column($kept, 'id'), $kept);
     }
 
     /** @param array<string, float|string> $scores */
