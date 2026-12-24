@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: waiting for owner review.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct.
 
 ## Goal
 
@@ -18,7 +18,7 @@ User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, 
 2. **Results.** Three groups with up to 3 phones each. The top phone in each group is open; a button shows the others.
    - Best match: highest score for the chosen need, within budget.
    - Cheaper choice: costs at least 15% less than the top match.
-   - Longest lasting: highest longevity score, within budget.
+   - Longest lasting: highest longevity score, within budget. The update end year must be known.
    - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
 3. **Phone page.** Prices with date, scores, 5G and PTA notes, pros, cons, common issues, "buy if" and "don't buy if", and sources.
 4. **Compare.** 2 or 3 phones side by side.
@@ -40,7 +40,7 @@ The AI never writes a score and never publishes directly. It proposes a change, 
 
 ## Scores
 
-Each score is 0 to 10, worked out against the other phones on the site.
+Each score is 0 to 10. Value is worked out against the phones people can buy now. The others use fixed scales, so adding a phone does not change another phone's score.
 
 | Score | Inputs |
 |---|---|
@@ -49,9 +49,9 @@ Each score is 0 to 10, worked out against the other phones on the site.
 | Battery | Capacity, charging speed, independent battery test |
 | Longevity | Years of updates left, water protection, common issues |
 | 5G | Confirmed bands: n78 and n41 first, then n40 and n28 |
-| Value | Total score compared with shop price |
+| Value | Total of the other scores compared with shop price |
 
-A missing input lowers the confidence label, not the score. A phone with a confirmed common issue loses 3 longevity points and cannot be the top phone in any group until the issue is marked fixed.
+A missing input counts as average and lowers the confidence label, and every finder result shows that label. An unknown fact can still rank above a known weak one, so gaps must be filled before launch. A phone with a confirmed common issue loses 3 longevity points and cannot be the top phone in any group until the issue is marked fixed.
 
 For the chosen need, the matching score counts for 50%. The other scores share the rest equally. "Parents" uses battery and longevity at 25% each. "Student or work" uses value at 50%. "Gaming" uses performance.
 
