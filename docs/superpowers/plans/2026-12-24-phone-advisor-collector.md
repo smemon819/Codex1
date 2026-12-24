@@ -86,7 +86,7 @@ Checked on 2026-12-24.
 | Samsung Store | Allowed | Not readable from here. The main Samsung site bans unauthorised reproduction | Not in the automatic job. The owner reads its terms first |
 | Daraz, OLX, Facebook, GSMArena, Reddit | | Banned or restricted | Never read |
 
-This is a reading of the pages, not legal advice. Before launch the owner sends one short email to PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and WhatMobile. If one says no, its line is switched off in settings and its prices vanish.
+This is a reading of the pages, not legal advice. Before launch the owner sends one short email to PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and WhatMobile. If one says no, it is switched off on the Collector screen. Its prices vanish within 14 days, or at once when the owner marks them out of stock.
 
 ## Global Constraints
 
@@ -137,136 +137,14 @@ Three traps found while testing, which the tests must keep:
 2. PriceOye marked one Galaxy A57 colour "In Stock" with 0 units. The count must be above zero.
 3. Advance Telecom writes storage before RAM (`128gb6gb`), and for one phone gives no size at all.
 
-- [ ] **Step 1: Write the tests** with small made-up pages, not copies of real ones: one normal page for each shop, the three traps, two colours where one is sold out, a "Non PTA" Mega.pk page, a price of 0, an empty page and a "Just a moment" page.
-- [ ] **Step 2: Run** `cd engine && vendor/bin/phpunit --filter ShopPageTest`. Expected: errors, class not found.
-- [ ] **Step 3: Write the reader.**
+- [x] **Step 1: Write the tests** with small made-up pages, not copies of real ones: one normal page for each shop, the three traps, two colours where one is sold out, a "Non PTA" Mega.pk page, a price of 0, an empty page and a "Just a moment" page.
+- [x] **Step 2: Run** `cd engine && vendor/bin/phpunit --filter ShopPageTest`. Expected: errors, class not found.
+- [x] **Step 3: Write the reader.**
 
-```php
-<?php
-declare(strict_types=1);
+The finished code is in `engine/src/ShopPage.php`.
 
-namespace PhoneAdvisor;
-
-/** Reads price, stock and PTA status from one saved shop page. It never guesses: a page it cannot read is an error. */
-final class ShopPage
-{
-    /**
-     * @param ?string $onlySize the size we already know for this address, for a shop that does not name it
-     * @return array<string, array{price: int, stock: string, pta: ?bool}> offers by size, such as "8GB + 256GB"
-     */
-    public static function read(string $shop, string $html, ?string $onlySize = null): array
-    {
-        $offers = match ($shop) {
-            'priceoye' => self::priceoye($html),
-            'techroid', 'advance' => self::woocommerce($html, $onlySize),
-            'mega' => self::mega($html),
-            'shophive' => self::shophive($html),
-            default => throw new \InvalidArgumentException("No reader for $shop"),
-        };
-        if (!$offers) {
-            throw new \UnexpectedValueException("$shop: no size found on the page");
-        }
-        return $offers;
-    }
-
-    private static function priceoye(string $html): array
-    {
-        // Some colours say "In Stock" with no units left, so the count decides too.
-        // The public product tag says "InStock" even for sold-out phones, so only the page's own data is used.
-        $start = strpos($html, 'window.product_data = ');
-        $end = $start === false ? false : strpos($html, '</script>', $start);
-        if ($end === false) {
-            throw new \UnexpectedValueException('priceoye: product data is missing');
-        }
-        $json = rtrim(trim(substr($html, $start + 22, $end - $start - 22)), ';');
-        // Other statements may follow the data in the same script.
-        $data = json_decode($json, true) ?? json_decode(strstr($json, "};\n", true) . '}', true);
-        $found = [];
-        foreach ($data['product_config']['dataPrices'] ?? [] as $sizes) {
-            foreach ($sizes as $size => $sellers) {
-                foreach ($sellers as $seller) {
-                    // "128gb - 4gb ram"
-                    if (!preg_match('/^(\d+)(gb|tb) - (\d+)gb ram$/i', trim((string) $size), $m)) {
-                        throw new \UnexpectedValueException("priceoye: unknown size $size");
-                    }
-                    $found[self::size((int) $m[3], (int) $m[1] * (strtolower($m[2]) === 'tb' ? 1024 : 1))][] = [self::rupees($seller['product_price']), $seller['product_availability'] === 'In Stock' && $seller['stock_qty'] > 0];
-                }
-            }
-        }
-        return self::join('priceoye', $found, str_contains($html, 'PTA Approved') ? true : null);
-    }
-
-    private static function woocommerce(string $html, ?string $onlySize): array
-    {
-        if (!preg_match('/data-product_variations="([^"]*)"/', $html, $m)) {
-            throw new \UnexpectedValueException('product data is missing');
-        }
-        $found = [];
-        foreach (json_decode(html_entity_decode($m[1], ENT_QUOTES | ENT_HTML5), true) ?: [] as $v) {
-            $size = $onlySize;
-            foreach ($v['attributes'] as $value) {
-                // "8gb-256gb" at Techroid, "128gb6gb-12gb-extended-ram" at Advance. Storage is always the larger one.
-                if (preg_match('/^(\d+)\s*(gb|tb)\D*(\d+)\s*(gb|tb)/i', $value, $s)) {
-                    $parts = [(int) $s[1] * (strtolower($s[2]) === 'tb' ? 1024 : 1), (int) $s[3] * (strtolower($s[4]) === 'tb' ? 1024 : 1)];
-                    $size = self::size(min($parts), max($parts));
-                }
-            }
-            if ($size !== null) {
-                $found[$size][] = [self::rupees($v['display_price']), $v['is_in_stock'] === true];
-            }
-        }
-        return self::join('shop', $found, stripos($html, 'PTA approved') !== false ? true : null);
-    }
-
-    private static function mega(string $html): array
-    {
-        if (!preg_match('#"url": ?"https://www\.mega\.pk/mobiles_products/\d+/([^"]+)"#', $html, $u)
-            || !preg_match('/(\d+)GB-RAM-(\d+)(GB|TB)/i', $u[1], $s) || !preg_match('/"price": ?"(\d+)"/', $html, $p)) {
-            throw new \UnexpectedValueException('mega: product data is missing');
-        }
-        $size = self::size((int) $s[1], (int) $s[2] * (strtoupper($s[3]) === 'TB' ? 1024 : 1));
-        return self::join('mega', [$size => [[self::rupees($p[1]), str_contains($html, 'schema.org/InStock')]]], stripos($u[1], 'non-pta') !== false ? false : (stripos($u[1], 'pta-approved') !== false ? true : null));
-    }
-
-    private static function shophive(string $html): array
-    {
-        if (!preg_match('#<h1[^>]*>(.*?)</h1>#s', $html, $h) || !preg_match('/data-price-amount="([\d.]+)"[^>]*data-price-type="finalPrice"/s', $html, $p)
-            || preg_match_all('/(\d+) ?(GB|TB)/i', strip_tags($h[1]), $s) !== 2) {
-            throw new \UnexpectedValueException('shophive: product data is missing');
-        }
-        $size = self::size((int) $s[1][0], (int) $s[1][1] * (strtoupper($s[2][1]) === 'TB' ? 1024 : 1));
-        return self::join('shophive', [$size => [[self::rupees($p[1]), str_contains($html, 'class="stock available"')]]], null);
-    }
-
-    /** Colours of one size become one offer. It is in stock when any colour is, at the lowest price of those. */
-    private static function join(string $shop, array $found, ?bool $pta): array
-    {
-        $offers = [];
-        foreach ($found as $size => $colours) {
-            $inStock = array_filter($colours, fn (array $c) => $c[1]);
-            $offers[$size] = ['price' => min(array_column($inStock ?: $colours, 0)), 'stock' => $inStock ? 'in_stock' : 'out_of_stock', 'pta' => $pta];
-        }
-        return $offers;
-    }
-
-    private static function size(int $ram, int $storage): string
-    {
-        return "{$ram}GB + {$storage}GB";
-    }
-
-    private static function rupees(int|float|string $price): int
-    {
-        $value = (int) round((float) str_replace(',', '', (string) $price));
-        if ($value < 5000 || $value > 2000000) {
-            throw new \UnexpectedValueException("$price is not a believable phone price");
-        }
-        return $value;
-    }
-}
-```
-
-- [ ] **Step 4: Run the tests.** Expected: PASS.
-- [ ] **Step 5: Commit** `Read price and stock from five shops`
+- [x] **Step 4: Run the tests.** Expected: PASS.
+- [x] **Step 5: Commit** `Read price and stock from five shops`
 
 ### Task 2: Make the approval list safe for a nightly job
 
@@ -287,17 +165,17 @@ Today's `Store` was made for changes by hand. A nightly job would break it in fo
 - `pa_changes` gets `kind varchar(10) NOT NULL DEFAULT 'content'`.
 - `fits()` compares only the change's own part, without `checked` dates. `approve()` and `undo()` put that part into the phone as it is now, so a waiting text change does not bring back an old price.
 
-- [ ] **Step 1: Write the tests:**
+- [x] **Step 1: Write the tests:**
   - The same prices with tomorrow's date for all 30 phones: 30 published, 0 held, 0 new history rows.
   - One shop drops 12% and another moves 1%: the second is live, the first waits.
   - A text change waits, prices run twice, and the text change can still be approved. The newest price stays.
   - Undo of a price change does not touch text approved after it.
   - The 25% gap is held the first time and not after the owner approved it. A bigger gap is held again.
   - A shop that failed tonight keeps yesterday's date.
-- [ ] **Step 2: Run them and see them fail** for the reasons in the table.
-- [ ] **Step 3: Build it.** In `Checker::holds()`, the gap warning compares with `$old`: hold when the old record had no gap over 25%, or when the gap grew by 5 points or more. `Offers::holds()` does the same for "cheaper than every other shop". Increase the plugin version so the new column is added.
-- [ ] **Step 4: Run every existing test** with `plugin/tests/`. Expected: all pass.
-- [ ] **Step 5: Commit** `Prepare the approval list for a nightly job`
+- [x] **Step 2: Run them and see them fail** for the reasons in the table.
+- [x] **Step 3: Build it.** In `Checker::holds()`, the gap warning compares with `$old`: hold when the old record had no gap over 25%, or when the gap grew by 5 points or more. `Offers::holds()` does the same for "cheaper than every other shop". Increase the plugin version so the new column is added.
+- [x] **Step 4: Run every existing test** with `plugin/tests/`. Expected: all pass.
+- [x] **Step 5: Commit** `Prepare the approval list for a nightly job`
 
 ### Task 3: Fetch pages politely
 
@@ -305,10 +183,10 @@ Today's `Store` was made for changes by hand. A nightly job would break it in fo
 
 **Interfaces:** `Fetcher::get(string $url): string` throws `FetchStopped` (leave this site for tonight) or `FetchFailed` (skip this page).
 
-- [ ] **Step 1: Write the tests** with WordPress's `pre_http_request` filter, so no test touches a real site: robots.txt denies the path; robots.txt gives an error (stop the site); redirect to another host; 404; 403; 429; a page over 3 MB; a robot-check page; an `http://` address; a host that is not on our list; two pages of one site are 5 seconds apart (with a replaced clock).
-- [ ] **Step 2: Run and see them fail.**
-- [ ] **Step 3: Build it** on `wp_remote_get()` with `redirection => 0`, `timeout => 20`, `limit_response_size`, and `User-Agent: PhoneAdvisorBot/1.0 (+<site address>/about-our-bot/)`. Read robots.txt once a night for each site: longest matching rule wins, `*` and `$` work, and rules for `PhoneAdvisorBot` come before `*`.
-- [ ] **Step 4: Run the tests. Commit** `Fetch shop pages politely`
+- [x] **Step 1: Write the tests** with WordPress's `pre_http_request` filter, so no test touches a real site: robots.txt denies the path; robots.txt gives an error (stop the site); redirect to another host; 404; 403; 429; a page over 3 MB; a robot-check page; an `http://` address; a host that is not on our list; two pages of one site are 5 seconds apart (with a replaced clock).
+- [x] **Step 2: Run and see them fail.**
+- [x] **Step 3: Build it** on `wp_remote_get()` with `redirection => 0`, `timeout => 20`, `limit_response_size`, and `User-Agent: PhoneAdvisorBot/1.0 (+<site address>/about-our-bot/)`. Read robots.txt once a night for each site: longest matching rule wins, `*` and `$` work, and rules for `PhoneAdvisorBot` come before `*`.
+- [x] **Step 4: Run the tests. Commit** `Fetch shop pages politely`
 
 ### Task 4: The nightly price job
 
@@ -316,13 +194,23 @@ Today's `Store` was made for changes by hand. A nightly job would break it in fo
 
 **Interfaces:** `Collector::prices(int $seconds): array{read: int, failed: int, left: int}` and `wp phone-advisor collect prices [--seconds=<n>] [--dry-run]`.
 
-- [ ] **Step 1: Write the tests:** the job stops at its time limit and continues where it stopped; two jobs cannot run together; one broken page does not stop the rest; a changed page is reported, not guessed; `--dry-run` changes nothing; after 3 failed nights one email goes out, not three; a 404 does not delete an offer, it expires after 14 days.
-- [ ] **Step 2: Run and see them fail.**
-- [ ] **Step 3: Build it.** The list of pages comes from the offers in the live phones. Shops take turns, so the 5-second wait for one shop is used to read another. Lock with `add_option()`, which only one process can win, and free a lock older than 1 hour.
-- [ ] **Step 4: Add a "Collector" screen:** last run, pages read and failed for each shop, next run, an on/off switch for each shop, "Run now".
-- [ ] **Step 5: Write the timer line in the README:** `*/10 21-23 * * * wp phone-advisor collect prices --seconds=240 --path=/path/to/site` (21:00 UTC is 2:00 in Pakistan). Hosting without WP-CLI: WordPress's own timer runs 20 seconds at a time, which is slower.
-- [ ] **Step 6: Real check with the owner's yes:** `--dry-run` on 10 real pages, then compare with the shops by eye.
-- [ ] **Step 7: Run all tests. Commit** `Update prices every night`
+- [x] **Step 1: Write the tests:** the job stops at its time limit and continues where it stopped; two jobs cannot run together; one broken page does not stop the rest; a changed page is reported, not guessed; `--dry-run` changes nothing; after 3 failed nights one email goes out, not three; a 404 does not delete an offer, it expires after 14 days.
+- [x] **Step 2: Run and see them fail.**
+- [x] **Step 3: Build it.** The list of pages comes from the offers in the live phones. Shops take turns, so the 5-second wait for one shop is used to read another. Lock with `add_option()`, which only one process can win, and free a lock older than 1 hour.
+- [x] **Step 4: Add a "Collector" screen:** last run, pages read and failed for each shop, next run, an on/off switch for each shop, "Run now".
+- [x] **Step 5: Write the timer line in the README:** `*/10 21-23 * * * wp phone-advisor collect prices --path=/path/to/site` (21:00 UTC is 2:00 in Pakistan). Hosting without WP-CLI: WordPress's own timer runs 20 seconds at a time, which is slower.
+- [x] **Step 6: Real check with the owner's yes:** `--dry-run` on 10 real pages, then compare with the shops by eye.
+- [x] **Step 7: Run all tests. Commit** `Update prices every night`
+
+**Result (2026-12-24):** built and tested in version 0.4.0. A trial run read 10 real pages in 4 shops, and all matched the site. A real night on a live site has not run yet, because there is no hosting.
+
+**Changed while building**
+- `Store::proposePrices()` returns `changed`, `held` and `rejected`. Merging two changes is in `engine/src/Merge.php`, judging one offer in `Refresh.php`, robots rules in `Robots.php`.
+- No shop is read until the owner ticks it on the Collector screen.
+- Sold out always goes live at once, even when the page shows no price.
+- A refused price is not asked again. A different odd price is a new change, so an open page cannot approve it unseen.
+- Every redirect is refused, because a moved page may show another phone.
+- Switching a shop off hides its prices after 14 days, not at once.
 
 **After Stage A** prices stay fresh with no AI bill. It is useful alone.
 

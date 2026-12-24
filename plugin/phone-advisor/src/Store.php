@@ -4,7 +4,10 @@ declare(strict_types=1);
 namespace PhoneAdvisor\Wp;
 
 use PhoneAdvisor\Checker;
+use PhoneAdvisor\Merge;
+use PhoneAdvisor\Offers;
 use PhoneAdvisor\Phone;
+use PhoneAdvisor\Refresh;
 
 /** Live phones and the history of every change. Nothing reaches the live table without the checker or a person. */
 final class Store
@@ -29,6 +32,7 @@ final class Store
         dbDelta("CREATE TABLE {$wpdb->prefix}pa_changes (
             id bigint(20) unsigned NOT NULL AUTO_INCREMENT,
             phone_id varchar(60) NOT NULL,
+            kind varchar(10) NOT NULL DEFAULT 'content',
             old_data longtext NULL,
             new_data longtext NOT NULL,
             reasons text NOT NULL,
@@ -66,7 +70,7 @@ final class Store
     public static function propose(array $row, \DateTimeImmutable $today): array
     {
         try {
-            $sizes = Phone::fromModel($row, $today);
+            Phone::fromModel($row, $today);
         } catch (\Throwable $e) {
             return ['decision' => 'reject', 'reasons' => [$e->getMessage()]];
         }
@@ -75,6 +79,7 @@ final class Store
             return ['decision' => 'reject', 'reasons' => ['id may use only small letters, numbers and dashes']];
         }
         $live = self::live($id);
+        $row = $live ? Merge::keepNewer($live, $row) : $row;
         $before = [];
         foreach ($live ? Phone::fromModel($live, $today) : [] as $phone) {
             $before[$phone->id] = $phone;
@@ -87,6 +92,7 @@ final class Store
                 }
             }
         }
+        $sizes = Phone::fromModel($row, $today);
         foreach ($sizes as $size) {
             $result = Checker::check($before[$size->id] ?? null, $size);
             foreach ($result['reasons'] as $reason) {
@@ -102,11 +108,80 @@ final class Store
         if ($live && $live['text'] !== $row['text']) {
             $holds[] = 'text changed';
         }
-        if ($live === $row) {
+        if ($live && Merge::same($live, $row)) {
+            $live === $row || self::write($id, $live, $row);
             return ['decision' => 'publish', 'reasons' => []];
         }
-        self::record($id, $live, $row, $holds);
+        if (!$holds) {
+            self::write($id, $live, $row);
+        }
+        self::record($id, 'content', $live, $row, $holds);
         return ['decision' => $holds ? 'hold' : 'publish', 'reasons' => $holds];
+    }
+
+    /**
+     * Saves shop offers that were just checked. Safe ones go live at once. An odd one waits alone, so it never blocks the others.
+     *
+     * @param array<string, list<array<string, mixed>>> $offers by size
+     * @param bool $typed true when a person typed the offer, false for the nightly job
+     * @return array{changed: bool, held: list<string>, rejected: list<string>}
+     */
+    public static function proposePrices(string $id, array $offers, \DateTimeImmutable $today, bool $typed = false): array
+    {
+        $live = self::live($id);
+        $waiting = self::waiting($id, 'prices');
+        // Odd offers that wait already are judged again, because another shop's new price can explain them.
+        $was = $waiting ? self::offersIn($waiting) : [];
+        $sent = [];
+        foreach ($offers as $size => $list) {
+            foreach ($list as $offer) {
+                $sent["$size|{$offer['shop']}"] = $offer;
+            }
+        }
+        $open = $sent + $was;
+        $row = $live;
+        $rejected = $reasons = [];
+        do {
+            $progress = false;
+            foreach ($open as $key => $offer) {
+                $size = strstr($key, '|', true);
+                if ($live === null || !in_array($size, array_column($row['variants'], 'variant'), true)) {
+                    $rejected[] = 'This phone or size does not exist.';
+                    unset($open[$key], $reasons[$key]);
+                    continue;
+                }
+                ['row' => $new, 'reasons' => $why] = Refresh::offer($row, $size, $offer, $today);
+                if (!$why) {
+                    [$row, $progress] = [$new, true];
+                    unset($open[$key], $reasons[$key]);
+                } elseif (Offers::errors($offer)) {
+                    array_push($rejected, ...$why);
+                    unset($open[$key], $reasons[$key]);
+                } else {
+                    $reasons[$key] = array_map(fn (string $reason): string => "$size: $reason", $why);
+                }
+            }
+        } while ($progress && $open);
+        if ($live === null) {
+            return ['changed' => false, 'held' => [], 'rejected' => $rejected];
+        }
+        if (!$typed) {
+            foreach (array_intersect_key(self::refused($id), $open) as $key => $no) {
+                // The owner said no to exactly this price. Asking every night would only teach them to stop reading.
+                if (!isset($was[$key]) && Merge::sameOffer($no, $open[$key])) {
+                    unset($open[$key], $reasons[$key]);
+                }
+            }
+        }
+        $changed = !Merge::same($live, $row);
+        if ($row !== $live) {
+            self::write($id, $live, $row);
+        }
+        if ($changed) {
+            self::record($id, 'prices', $live, $row, []);
+        }
+        self::wait($id, $waiting, $was, $row, $open, array_merge(...array_values($reasons)));
+        return ['changed' => $changed, 'held' => array_merge(...array_values(array_intersect_key($reasons, $sent))), 'rejected' => $rejected];
     }
 
     /**
@@ -117,21 +192,16 @@ final class Store
      */
     public static function setOffer(string $phoneId, string $size, array $offer, \DateTimeImmutable $today): array
     {
-        global $wpdb;
-        $row = self::live($phoneId);
-        $index = $row ? array_search($size, array_column($row['variants'], 'variant'), true) : false;
-        if ($index === false) {
-            return ['decision' => 'reject', 'reasons' => ['This phone or size does not exist.']];
+        try {
+            $result = self::proposePrices($phoneId, [$size => [$offer + ['checked' => $today->format('Y-m-d')]]], $today, true);
+        } catch (\RuntimeException $e) {
+            return ['decision' => 'reject', 'reasons' => [$e->getMessage()]];
         }
-        // A new proposal would replace the waiting one, and that work would be lost without a word.
-        if ($wpdb->get_var($wpdb->prepare("SELECT id FROM {$wpdb->prefix}pa_changes WHERE phone_id = %s AND status = 'held'", $phoneId))) {
-            return ['decision' => 'reject', 'reasons' => ['This phone has a change waiting. Approve or refuse it first.']];
-        }
-        $offers = $row['variants'][$index]['offers'] ?? [];
-        $place = array_search($offer['shop'], array_column($offers, 'shop'), true);
-        $offers[$place === false ? count($offers) : $place] = $offer + ['checked' => $today->format('Y-m-d')];
-        $row['variants'][$index]['offers'] = $offers;
-        return self::propose($row, $today);
+        return match (true) {
+            $result['rejected'] !== [] => ['decision' => 'reject', 'reasons' => $result['rejected']],
+            $result['held'] !== [] => ['decision' => 'hold', 'reasons' => $result['held']],
+            default => ['decision' => 'publish', 'reasons' => []],
+        };
     }
 
     public static function countHeld(): int
@@ -140,10 +210,15 @@ final class Store
         return (int) $wpdb->get_var("SELECT COUNT(*) FROM {$wpdb->prefix}pa_changes WHERE status = 'held'");
     }
 
-    /** True when the live phone is still what the change needs: its old data to approve, its new data to undo. */
+    /** True when the part that this change touches is still as it was, so it can be approved or undone. */
     public static function fits(object $change): bool
     {
-        return self::encode(self::live($change->phone_id)) === ($change->status === 'held' ? $change->old_data : $change->new_data);
+        [$old, $new] = [self::decode($change->old_data), self::decode($change->new_data)];
+        $live = self::live($change->phone_id);
+        if ($change->status === 'held') {
+            return Merge::apply($live, $old, $new) !== null;
+        }
+        return $live !== null && ($old === null ? Merge::same($live, $new) : Merge::apply($live, $new, $old) !== null);
     }
 
     /** @return list<object> */
@@ -153,26 +228,27 @@ final class Store
         return $wpdb->get_results($wpdb->prepare("SELECT * FROM {$wpdb->prefix}pa_changes WHERE status = %s ORDER BY id DESC LIMIT %d", $status, $limit));
     }
 
-    /** Publishes a held change. Refuses when the live phone has changed since it was proposed. */
+    /** Publishes a held change. Refuses when the same part of the live phone has changed since it was proposed. */
     public static function approve(int $id): bool
     {
         $change = self::change($id, 'held');
         if (!$change || !self::fits($change)) {
             return false;
         }
-        self::write($change->phone_id, $change->new_data);
+        $live = self::live($change->phone_id);
+        try {
+            self::write($change->phone_id, $live, Merge::apply($live, self::decode($change->old_data), self::decode($change->new_data)));
+        } catch (\RuntimeException) {
+            return false;
+        }
         return self::decide($id, 'published');
     }
 
-    /** Publishes the change that is waiting for this phone. There is never more than one. */
+    /** Publishes the imported change that is waiting for this phone. There is never more than one. */
     public static function approveLatest(string $phoneId): bool
     {
-        foreach (self::changes('held', 500) as $change) {
-            if ($change->phone_id === $phoneId) {
-                return self::approve((int) $change->id);
-            }
-        }
-        return false;
+        $change = self::waiting($phoneId, 'content');
+        return $change && self::approve((int) $change->id);
     }
 
     public static function refuse(int $id): bool
@@ -180,7 +256,7 @@ final class Store
         return self::change($id, 'held') && self::decide($id, 'refused');
     }
 
-    /** Puts back what was live before a published change, only while that change is still the newest. */
+    /** Puts back what this published change replaced, only while nothing newer has touched the same part. */
     public static function undo(int $id): bool
     {
         global $wpdb;
@@ -188,11 +264,16 @@ final class Store
         if (!$change || !self::fits($change)) {
             return false;
         }
-        self::$rows = null;
         if ($change->old_data === null) {
+            self::$rows = null;
             $wpdb->delete("{$wpdb->prefix}pa_phones", ['id' => $change->phone_id]);
         } else {
-            self::write($change->phone_id, $change->old_data);
+            $live = self::live($change->phone_id);
+            try {
+                self::write($change->phone_id, $live, Merge::apply($live, self::decode($change->new_data), self::decode($change->old_data)));
+            } catch (\RuntimeException) {
+                return false;
+            }
         }
         return self::decide($id, 'undone');
     }
@@ -201,32 +282,107 @@ final class Store
     {
         global $wpdb;
         $data = $wpdb->get_var($wpdb->prepare("SELECT data FROM {$wpdb->prefix}pa_phones WHERE id = %s", $id));
-        return $data === null ? null : json_decode($data, true, flags: JSON_THROW_ON_ERROR);
+        return self::decode($data);
     }
 
-    /** @param list<string> $holds */
-    private static function record(string $id, ?array $old, array $new, array $holds): void
+    /** Keeps the list of odd prices that wait for the owner in step with what the shops say now. */
+    private static function wait(string $id, ?object $waiting, array $was, array $row, array $open, array $reasons): void
     {
         global $wpdb;
-        // A newer proposal replaces the one still waiting, so the approval list never holds two for one phone.
-        $wpdb->update("{$wpdb->prefix}pa_changes", ['status' => 'replaced'], ['phone_id' => $id, 'status' => 'held']);
-        $now = current_time('mysql', true);
-        $wpdb->insert("{$wpdb->prefix}pa_changes", [
-            'phone_id' => $id, 'old_data' => self::encode($old), 'new_data' => self::encode($new), 'reasons' => implode("\n", $holds),
-            'status' => $holds ? 'held' : 'published', 'created' => $now, 'decided' => $holds ? null : $now,
-        ]);
-        if (!$holds) {
-            self::write($id, self::encode($new));
+        if (!$open) {
+            $waiting && self::decide((int) $waiting->id, 'replaced');
+            return;
         }
+        $new = $row;
+        foreach ($new['variants'] as $i => $size) {
+            $offers = array_column($size['offers'] ?? [], null, 'shop');
+            foreach ($open as $key => $offer) {
+                if (strstr($key, '|', true) === $size['variant']) {
+                    $offers[$offer['shop']] = $offer;
+                }
+            }
+            $new['variants'][$i]['offers'] = array_values($offers);
+        }
+        $same = array_keys($was) === array_keys($open) && !array_filter($open, fn (array $offer, string $key) => !Merge::sameOffer($offer, $was[$key]), ARRAY_FILTER_USE_BOTH);
+        if ($waiting && $same) {
+            // The owner may have this change open in a tab. It keeps its number only while it still means the same prices.
+            $wpdb->update("{$wpdb->prefix}pa_changes", ['old_data' => self::encode($row), 'new_data' => self::encode($new), 'reasons' => implode("\n", $reasons)], ['id' => $waiting->id, 'status' => 'held']);
+            return;
+        }
+        self::record($id, 'prices', $row, $new, $reasons);
     }
 
-    private static function write(string $id, string $json): void
+    /** @return array<string, array<string, mixed>> the offers that this change puts in, by "size|shop" */
+    private static function offersIn(object $change): array
+    {
+        $old = array_column(self::decode($change->old_data)['variants'], null, 'variant');
+        $found = [];
+        foreach (self::decode($change->new_data)['variants'] as $size) {
+            $before = array_column($old[$size['variant']]['offers'] ?? [], null, 'shop');
+            foreach ($size['offers'] ?? [] as $offer) {
+                if (!Merge::sameOffer($offer, $before[$offer['shop']] ?? null)) {
+                    $found["{$size['variant']}|{$offer['shop']}"] = $offer;
+                }
+            }
+        }
+        return $found;
+    }
+
+    /** @return array<string, array<string, mixed>> the last price the owner refused, by "size|shop" */
+    private static function refused(string $phoneId): array
+    {
+        global $wpdb;
+        $found = [];
+        foreach ($wpdb->get_results($wpdb->prepare("SELECT old_data, new_data FROM {$wpdb->prefix}pa_changes WHERE phone_id = %s AND kind = 'prices' AND status = 'refused' ORDER BY id DESC LIMIT 20", $phoneId)) as $change) {
+            $found += self::offersIn($change);
+        }
+        return $found;
+    }
+
+    private static function waiting(string $phoneId, string $kind): ?object
+    {
+        global $wpdb;
+        return $wpdb->get_row($wpdb->prepare("SELECT * FROM {$wpdb->prefix}pa_changes WHERE phone_id = %s AND kind = %s AND status = 'held' ORDER BY id DESC LIMIT 1", $phoneId, $kind));
+    }
+
+    /**
+     * Writes one line of history, or one change that waits when there are reasons.
+     *
+     * @param 'content'|'prices' $kind
+     * @param list<string> $holds
+     */
+    private static function record(string $id, string $kind, ?array $old, array $new, array $holds): void
+    {
+        global $wpdb;
+        // A newer proposal replaces the one still waiting. Waiting prices are handled in wait().
+        if ($holds || $kind === 'content') {
+            $wpdb->update("{$wpdb->prefix}pa_changes", ['status' => 'replaced'], ['phone_id' => $id, 'kind' => $kind, 'status' => 'held']);
+        }
+        $now = current_time('mysql', true);
+        $wpdb->insert("{$wpdb->prefix}pa_changes", [
+            'phone_id' => $id, 'kind' => $kind, 'old_data' => self::encode($old), 'new_data' => self::encode($new), 'reasons' => implode("\n", $holds),
+            'status' => $holds ? 'held' : 'published', 'created' => $now, 'decided' => $holds ? null : $now,
+        ]);
+    }
+
+    /** Saves a phone only while it is still what we read, so the owner and the nightly job cannot erase each other's work. */
+    private static function write(string $id, ?array $read, array $row): void
     {
         global $wpdb;
         self::$rows = null;
-        if ($wpdb->replace("{$wpdb->prefix}pa_phones", ['id' => $id, 'data' => $json, 'updated' => current_time('mysql', true)]) === false) {
-            throw new \RuntimeException("Could not save $id");
+        $table = "{$wpdb->prefix}pa_phones";
+        $now = current_time('mysql', true);
+        $saved = $read === $row || ($read === null
+            ? $wpdb->insert($table, ['id' => $id, 'data' => self::encode($row), 'updated' => $now])
+            : $wpdb->query($wpdb->prepare("UPDATE $table SET data = %s, updated = %s WHERE id = %s AND MD5(data) = %s", self::encode($row), $now, $id, md5(self::encode($read)))));
+        if (!$saved) {
+            throw new \RuntimeException('This phone changed at the same moment. Please try again.');
         }
+    }
+
+    private static function decode(?string $json): ?array
+    {
+        return $json === null ? null : json_decode($json, true, flags: JSON_THROW_ON_ERROR);
     }
 
     private static function change(int $id, string $status): ?object

@@ -37,7 +37,16 @@ final class CheckerTest extends TestCase
         $at = Make::phone('a', ['shop_price' => 75000]);
         $over = Make::phone('a', ['shop_price' => 74999]);
         self::assertSame('publish', Checker::check($at, $at)['decision']);
-        self::assertSame(['list and shop price differ by more than 25%'], Checker::check($over, $over)['reasons']);
+        self::assertSame(['list and shop price differ by more than 25%'], Checker::check($at, $over)['reasons']);
+        self::assertContains('list and shop price differ by more than 25%', Checker::check(null, $over)['reasons']);
+    }
+
+    public function testAKnownGapIsNotHeldAgainUntilItGrows(): void
+    {
+        $gap = fn (int $price) => Make::phone('a', ['shop_price' => $price]);
+        self::assertSame('publish', Checker::check($gap(74000), $gap(74000))['decision']);
+        self::assertSame('publish', Checker::check($gap(74000), $gap(69001))['decision']);
+        self::assertSame(['list and shop price differ by more than 25%'], Checker::check($gap(74000), $gap(69000))['reasons']);
     }
 
     public function testVariantChangeIsHeld(): void

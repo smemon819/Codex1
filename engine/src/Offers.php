@@ -90,11 +90,36 @@ final class Offers
             if ($was !== null && abs($offer['price'] - $was) * 10 >= $was) {
                 $holds[] = "$name price changed by 10% or more";
             }
-            $others = array_column(array_filter($new, fn (array $o) => $o['shop'] !== $offer['shop'] && $o['stock'] === 'in_stock'), 'price');
-            if ($others && $offer['stock'] === 'in_stock' && $offer['price'] * 4 < min($others) * 3) {
+            $gap = self::below($offer['shop'], $new);
+            if ($gap && self::warns($gap, self::below($offer['shop'], $old))) {
                 $holds[] = "$name is more than 25% cheaper than every other shop";
             }
         }
         return $holds;
+    }
+
+    /**
+     * A gap above 25% needs a person once. After that it warns again only when it grows by 5 points or more.
+     *
+     * @param array{int, int} $gap the difference and the price it is compared with
+     * @param ?array{int, int} $before
+     */
+    public static function warns(array $gap, ?array $before): bool
+    {
+        [$difference, $base] = $gap;
+        if ($difference * 4 <= $base) {
+            return false;
+        }
+        [$oldDifference, $oldBase] = $before ?? [0, 1];
+        return $oldDifference * 4 <= $oldBase || ($difference * $oldBase - $oldDifference * $base) * 20 >= $base * $oldBase;
+    }
+
+    /** @return ?array{int, int} how far this shop is below the cheapest other shop with stock */
+    private static function below(string $shop, array $offers): ?array
+    {
+        $prices = array_column(array_filter($offers, fn (array $o) => $o['stock'] === 'in_stock'), 'price', 'shop');
+        $own = $prices[$shop] ?? null;
+        unset($prices[$shop]);
+        return $own === null || !$prices ? null : [min($prices) - $own, min($prices)];
     }
 }

@@ -9,15 +9,41 @@ Phone pages, a filtered list with search, a finder, a compare page and a used ph
 3. Set Settings, Permalinks to "Post name".
 4. Load the 30 checked phones with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
 5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. Urdu pages start with `/ur/`.
-6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked) and History (undo).
+6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked), History (undo) and Collector (nightly prices).
 
 To put the list or finder inside an Elementor page, use a Shortcode widget with `[phone_list lang="ur"]` or `[phone_finder lang="en"]`.
 
 `--approve` publishes everything in the file, so use it only for phones a person has checked.
 
+## Nightly prices
+
+The job reads price and stock from the shops you switch on. It uses no AI and costs nothing. It reads each page once a night, waits 5 seconds between two pages of a shop, follows robots.txt, and stops when a shop refuses.
+
+1. Set Settings, General, Timezone to Karachi, and check that the administration email is right.
+2. Open Phone Advisor, Collector. Tick the shops and save. No shop is read before you do this.
+3. Try it without saving anything: `wp phone-advisor collect prices --dry-run --pages=10`
+4. Add this line to the server's cron. 21:00 to 23:50 UTC is 2:00 to 4:50 at night in Pakistan.
+
+   `*/10 21-23 * * * wp phone-advisor collect prices --path=/path/to/site`
+
+Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 30 phones on a site with visitors.
+
+What happens to a price:
+
+| The shop says | Result |
+|---|---|
+| Same price | New date, no history line |
+| Small change | Live at once |
+| 10% or more, or far below the other shops | Waits for you. Prices of the other shops still go live |
+| Sold out | Hidden at once |
+| Page is missing, moved or has a new design | Nothing is guessed. The page is listed on the Collector screen |
+
+You get one email when a shop cannot be read for 3 nights. If you refuse a price, the same price is not asked again.
+
 ## Good to know
 
-- A price is hidden 14 days after it was checked. Until the collector is built, refresh prices on the Prices screen or import a new file.
+- A price is hidden 14 days after it was checked. The nightly job renews it.
+- Importing an old file does not bring back old prices: the offer with the newer date stays.
 - Removing the plugin keeps its two tables, `pa_phones` and `pa_changes`.
 - Yoast SEO: the plugin turns off Yoast's tags on phone pages. This is not tested with Yoast yet. Yoast also replaces the WordPress sitemap, so submit `/wp-sitemap-phones-1.xml` only when Yoast's sitemap is off.
 
@@ -37,6 +63,9 @@ wp eval-file plugin/tests/store.php engine/data/site.json
 wp phone-advisor import engine/data/site.json --approve
 node plugin/tests/pages.js
 node plugin/tests/speed.js
+
+# Nightly prices, with made-up shop pages
+wp eval-file plugin/tests/collector.php engine/data/site.json
 
 # Approval screen
 wp eval-file plugin/tests/admin-setup.php engine/data/site.json

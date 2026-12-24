@@ -74,6 +74,14 @@ final class OffersTest extends TestCase
         self::assertSame([], Offers::holds([], [self::offer('samsung', 75000), self::offer('mega', 100000)]));
     }
 
+    public function testAKnownLowPriceIsNotHeldAgainUntilItGetsLower(): void
+    {
+        $low = fn (int $price) => [self::offer('samsung', $price), self::offer('mega', 100000)];
+        self::assertSame([], Offers::holds($low(70000), $low(70000)));
+        self::assertSame([], Offers::holds($low(70000), $low(65001)));
+        self::assertSame(['Samsung Store is more than 25% cheaper than every other shop'], Offers::holds($low(70000), $low(65000)));
+    }
+
     public function testBestShopSetsThePriceTheFinderUses(): void
     {
         $row = json_decode(file_get_contents(__DIR__ . '/../data/phones.json'), true)[0];

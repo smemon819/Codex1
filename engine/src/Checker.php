@@ -115,8 +115,7 @@ final class Checker
             }
         }
         array_push($holds, ...Offers::holds($old->offers ?? [], $new->offers));
-        $list = $new->get('list_price');
-        if (abs($list - $new->get('shop_price')) * 4 > $list) {
+        if (Offers::warns(self::gap($new), $old ? self::gap($old) : null)) {
             $holds[] = 'list and shop price differ by more than 25%';
         }
         $before = array_column($old->issues ?? [], 'status', 'key');
@@ -132,6 +131,12 @@ final class Checker
             $holds[] = "common issue removed: $key";
         }
         return $holds;
+    }
+
+    /** @return array{int, int} */
+    private static function gap(Phone $phone): array
+    {
+        return [abs($phone->get('list_price') - $phone->get('shop_price')), $phone->get('list_price')];
     }
 
     /** Prices, stock and network have their own checks in errors(). */

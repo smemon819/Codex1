@@ -76,6 +76,19 @@ const ok = (name, pass, detail = '') => { console.log(pass ? 'ok   ' : 'FAIL ', 
   await admin.goto(screen);
   await admin.click('.pa-box button:not(.button-primary)');
   ok('refuse works', (await notice()).includes('Refused') && (await admin.$$('.pa-box')).length === 0 && !(await price()).includes('40,000'));
+
+  await admin.goto(`${screen}&screen=collector`);
+  ok('no shop is switched on at the start', (await admin.$$('.pa-ticks input:checked')).length === 0 && (await admin.$$('.pa-ticks [type=checkbox]')).length === 5);
+  await admin.click('text=Read pages now');
+  ok('reading needs a shop', (await notice()).includes('Switch on a shop first'));
+  await admin.check('[name=shop_mega]');
+  await admin.click('.pa-ticks button');
+  ok('a shop can be switched on', (await notice()).includes('every night') && (await admin.isChecked('[name=shop_mega]')) && !(await admin.isChecked('[name=shop_priceoye]')));
+  // The test site blocks outside addresses, so the shop cannot answer.
+  await admin.click('text=Read pages now');
+  ok('a shop that does not answer is shown with the reason', (await notice()).includes('0 pages read, 1 failed') && (await admin.innerText('[data-shop=mega]')).includes('Stopped: robots.txt: no answer'), await notice());
+  if (shots) await admin.screenshot({ path: `${shots}/admin-collector.png`, fullPage: true });
+  ok('an Editor cannot start it', (await post(editor, { do: 'run', _wpnonce: nonce })).status() === 403);
   ok('odd addresses are safe', (await admin.goto(`${screen}&screen[]=x`)).status() === 200 && (await admin.goto(`${screen}&screen=prices&phone[]=x`)).status() === 200);
 
   await browser.close();

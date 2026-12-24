@@ -5,12 +5,13 @@ namespace PhoneAdvisor\Wp;
 
 use PhoneAdvisor\Offers;
 use PhoneAdvisor\Phone;
+use PhoneAdvisor\ShopPage;
 
 /** The owner's screens: changes that wait for approval, price entry, and history with undo. */
 final class Admin
 {
     private const CAN = 'manage_options';
-    private const SCREENS = ['waiting' => 'Waiting', 'prices' => 'Prices', 'history' => 'History'];
+    private const SCREENS = ['waiting' => 'Waiting', 'prices' => 'Prices', 'history' => 'History', 'collector' => 'Collector'];
 
     public static function register(): void
     {
@@ -35,18 +36,41 @@ final class Admin
         $in = array_map(fn (mixed $v): string => is_string($v) ? trim($v) : '', wp_unslash($_POST));
         $do = $in['do'] ?? '';
         $id = (int) ($in['id'] ?? 0);
-        $changed = 'Nothing was changed. This phone or this change was updated after you opened the page.';
+        $changed = 'Nothing was changed. This phone or this change was updated after you opened the page. Please look again.';
         [$ok, $message] = match ($do) {
             'approve' => Store::approve($id) ? [true, 'Approved. The change is live.'] : [false, $changed],
             'refuse' => Store::refuse($id) ? [true, 'Refused. The live page stays as it was.'] : [false, $changed],
             'undo' => Store::undo($id) ? [true, 'Undone. The old version is live again.'] : [false, $changed],
             'offer' => self::saveOffer($in),
+            'shops' => self::saveShops($in),
+            'run' => self::runNow(),
             default => [false, 'Unknown action.'],
         };
         set_transient('phone_advisor_message_' . get_current_user_id(), [$ok, $message], 60);
-        $screen = ['undo' => 'history', 'offer' => 'prices'][$do] ?? 'waiting';
+        $screen = ['undo' => 'history', 'offer' => 'prices', 'shops' => 'collector', 'run' => 'collector'][$do] ?? 'waiting';
         wp_safe_redirect(self::url($screen, $do === 'offer' ? ['phone' => $in['phone'] ?? ''] : []));
         exit;
+    }
+
+    /**
+     * @param array<string, string> $in
+     * @return array{bool, string}
+     */
+    private static function saveShops(array $in): array
+    {
+        Collector::switchOn(array_values(array_filter(ShopPage::SHOPS, fn (string $shop): bool => ($in["shop_$shop"] ?? '') === '1')));
+        return [true, Collector::shopsOn() ? 'Saved. These shops are read every night.' : 'Saved. No shop is read.'];
+    }
+
+    /** @return array{bool, string} */
+    private static function runNow(): array
+    {
+        if (!Collector::shopsOn()) {
+            return [false, 'Switch on a shop first.'];
+        }
+        $result = (new Collector(new Fetcher(), View::today()))->prices(20);
+        return $result['busy'] ? [false, 'Another run is working now. Try again in a few minutes.']
+            : [$result['failed'] === 0, "{$result['read']} pages read, {$result['failed']} failed, {$result['left']} left for today."];
     }
 
     /**
@@ -80,6 +104,7 @@ final class Admin
         $data = match ($screen) {
             'waiting' => ['changes' => Store::changes('held'), 'total' => Store::countHeld()],
             'history' => ['changes' => Store::changes('published')],
+            'collector' => ['state' => Collector::state(), 'on' => Collector::shopsOn()],
             'prices' => ['phone' => $live[is_string($_GET['phone'] ?? null) ? $_GET['phone'] : ''] ?? null],
         };
         (function () use ($screen, $message, $live, $data): void {

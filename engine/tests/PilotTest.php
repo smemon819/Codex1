@@ -28,10 +28,10 @@ final class PilotTest extends TestCase
         }
     }
 
-    public function testOnlyLargeGapsAreHeldOnASecondRun(): void
+    public function testNothingIsHeldOnASecondRun(): void
     {
         $held = array_filter(self::phones(), fn (Phone $p) => Checker::check($p, $p)['decision'] === 'hold');
-        self::assertSame(['galaxy-a17-8-256', 'galaxy-a37-8-256'], array_column($held, 'id'));
+        self::assertSame([], array_column($held, 'id'));
     }
 
     public function testEveryShopOfferIsValidAndTheBestOneSetsThePrice(): void
