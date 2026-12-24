@@ -18,11 +18,12 @@
 |---|---|---|---|
 | PriceOye | New | Collector reads it (plan 3) | `robots.txt` allows product pages |
 | Mega.pk | New | Collector reads it (plan 3) | `robots.txt` allows product pages. Each size has its own page with price, stock and "PTA Approved" |
-| Daraz | New | Typed by a person, or an official affiliate feed if Daraz offers one | Daraz's terms ban robots and data gathering tools |
-| OLX | Used | "See used prices on OLX" button. Range typed by a person | Its rules are not confirmed. OLX has taken legal action over automated access |
+| Samsung Store | New, Samsung only | Collector reads it (plan 3) | `robots.txt` allows it |
+| Daraz | New | "See price on Daraz" button only | Its terms, read on 2026-12-24, ban "any collection and use of any product listings, descriptions, or prices" without permission. This covers typing prices by hand too |
+| OLX | Used | "See used prices on OLX" button. A range typed by a person only after the owner has read OLX's terms and they allow it | On 2026-12-24 OLX refused our automated visit (error 401), so we could not read its terms. It has taken legal action over automated access |
 | Facebook Marketplace | Used | "Search on Facebook" button only | Meta limits automated collection, and we found no official listing API |
 
-Robots rules are not the same as a site's terms. Read the terms of PriceOye and Mega.pk before plan 3 runs on a schedule.
+Robots rules are not the same as a site's terms. Read the terms of PriceOye, Mega.pk and the Samsung Store before plan 3 runs on a schedule.
 
 ## Global Constraints
 
@@ -100,15 +101,15 @@ final class OffersTest extends TestCase
 
     public function testInStockFirstThenCheapest(): void
     {
-        self::assertSame(['mega', 'priceoye', 'daraz'], self::shops([
-            self::offer('daraz', 80000, ['stock' => 'out_of_stock']), self::offer('priceoye', 95000), self::offer('mega', 93000),
+        self::assertSame(['mega', 'priceoye', 'samsung'], self::shops([
+            self::offer('samsung', 80000, ['stock' => 'out_of_stock']), self::offer('priceoye', 95000), self::offer('mega', 93000),
         ]));
     }
 
     public function testOldAndNonPtaOffersAreHidden(): void
     {
         self::assertSame(['mega'], self::shops([
-            self::offer('priceoye', 90000, ['checked' => '2026-12-09']), self::offer('daraz', 70000, ['pta' => false]), self::offer('mega', 93000),
+            self::offer('priceoye', 90000, ['checked' => '2026-12-09']), self::offer('samsung', 70000, ['pta' => false]), self::offer('mega', 93000),
         ]));
     }
 
@@ -138,8 +139,8 @@ final class OffersTest extends TestCase
 
     public function testHoldsAPriceThatLooksTooGood(): void
     {
-        self::assertSame(['Daraz is more than 25% cheaper than every other shop'], Offers::holds([], [self::offer('daraz', 74999), self::offer('mega', 100000)]));
-        self::assertSame([], Offers::holds([], [self::offer('daraz', 75000), self::offer('mega', 100000)]));
+        self::assertSame(['Samsung Store is more than 25% cheaper than every other shop'], Offers::holds([], [self::offer('samsung', 74999), self::offer('mega', 100000)]));
+        self::assertSame([], Offers::holds([], [self::offer('samsung', 75000), self::offer('mega', 100000)]));
     }
 
     public function testBestShopSetsThePriceTheFinderUses(): void
@@ -314,11 +315,11 @@ final class Offers
 {
     public const FRESH_DAYS = 14;
 
-    /** Shops we may show, and how each price gets in. "auto" is read by the collector, "hand" is typed by a person. */
+    /** Shops we may show. Add a shop only when its terms allow showing its prices. */
     public const SHOPS = [
-        'priceoye' => ['name' => 'PriceOye', 'site' => 'priceoye.pk', 'by' => 'auto'],
-        'mega' => ['name' => 'Mega.pk', 'site' => 'mega.pk', 'by' => 'auto'],
-        'daraz' => ['name' => 'Daraz', 'site' => 'daraz.pk', 'by' => 'hand'],
+        'priceoye' => ['name' => 'PriceOye', 'site' => 'priceoye.pk'],
+        'mega' => ['name' => 'Mega.pk', 'site' => 'mega.pk'],
+        'samsung' => ['name' => 'Samsung Store', 'site' => 'samsung.com'],
     ];
 
     /** @return list<string> problems that make an offer unusable */
@@ -1071,8 +1072,9 @@ final class Router
   - The Urdu page has no English sentence, and the English page has no Urdu letters except the language link.
 - [ ] **Step 2: Run them and see them fail.**
 - [ ] **Step 3: Build the template.** Reuse the design and wording of `pilot/build_report.py`, including the table that turns into rows on small screens. Add a note under prices: "Prices change. Check the shop before you pay."
-- [ ] **Step 4: Add schema.org data:** `Product` with one `AggregateOffer` per size, using only visible offers. No `aggregateRating`, because we have no ratings of our own.
-- [ ] **Step 5: Look at screenshots** at 360 px and 900 px in both languages, run the tests, and commit `Add the phone page with shop prices`
+- [ ] **Step 4: Add a "See price on Daraz" button** with no price beside it. Check the address in a normal browser first; Daraz blocks robots from `/catalog/`, so if no plain search address works, link to its front page. Use the affiliate link when the owner has an account.
+- [ ] **Step 5: Add schema.org data:** `Product` with one `AggregateOffer` per size, using only visible offers. No `aggregateRating`, because we have no ratings of our own.
+- [ ] **Step 6: Look at screenshots** at 360 px and 900 px in both languages, run the tests, and commit `Add the phone page with shop prices`
 
 ### Task 6: Phone list with filters and search
 
@@ -1112,7 +1114,7 @@ final class Router
 
 - [ ] **Step 1: Write the tests.** A fresh range shows "Used: Rs 50,000 to 58,000, from 7 ads, checked 24 December". A 31-day-old range is hidden. Four ads are rejected. The OLX and Facebook buttons open in a new tab with `rel="nofollow noopener"`.
 - [ ] **Step 2: Run them and see them fail.**
-- [ ] **Step 3: Add the used box** to the phone page: range, two buttons, and a warning that the prices come from ads and may differ from the final price.
+- [ ] **Step 3: Add the used box** to the phone page: range (only when the owner has switched ranges on), two buttons, and a warning that the prices come from ads and may differ from the final price.
 - [ ] **Step 4: Check the two search addresses by hand** in a normal browser before using them. [ASSUMPTION] OLX: `https://www.olx.com.pk/items/q-redmi-note-15`. Facebook: `https://www.facebook.com/marketplace/search/?query=redmi%20note%2015`. If one does not work, link to the site's front page.
 - [ ] **Step 5: Write the checklist page** in both languages: check the IMEI with PTA (confirm the current steps on PTA's own site first), match the IMEI on the phone and box, check the original box and bill, test the screen, cameras, charging, SIM and speaker, check that the old owner's Google, Xiaomi or Samsung account is removed, meet in a safe public place, and never pay in advance.
 - [ ] **Step 6: Run the tests and commit** `Add used prices and the used phone checklist`
@@ -1123,11 +1125,11 @@ final class Router
 
 **Interfaces:** consumes `Store::changes()`, `approve()`, `refuse()`, `undo()`, `propose()`.
 
-- [ ] **Step 1: Write the tests.** A visitor and an Editor cannot open the page. A request without a nonce changes nothing. Approve, refuse and undo each work once. Typing a Daraz price adds the offer. A Daraz link to another site is refused with a clear message.
+- [ ] **Step 1: Write the tests.** A visitor and an Editor cannot open the page. A request without a nonce changes nothing. Approve, refuse and undo each work once. Typing a Mega.pk price adds the offer. A Mega.pk offer with a link to another site is refused with a clear message.
 - [ ] **Step 2: Run them and see them fail.**
 - [ ] **Step 3: Build three screens** under "Phone Advisor":
   1. **Waiting:** each held change with old and new values side by side, the reasons, source links, Approve and Refuse. When the live phone changed after the proposal, say so and ask for a new check.
-  2. **Prices:** choose a phone and size, then type a Daraz offer (price, stock, PTA approved, link) or a used range (lowest, highest, number of ads). Today's date is filled in.
+  2. **Prices:** choose a phone and size, then correct or add an offer from an allowed shop (price, stock, PTA approved, link) or a used range (lowest, highest, number of ads). Today's date is filled in.
   3. **History:** the last 50 published changes with Undo.
 - [ ] **Step 4: Show the number of waiting changes** beside the menu name.
 - [ ] **Step 5: Run the tests and commit** `Add the approval list and price entry`
@@ -1158,14 +1160,15 @@ final class Router
 |---|---|---|
 | Domain name | 11 | A temporary name works until then |
 | Hosting or a test site with PHP 8.3 | 11 | Not a client's hosting |
-| Daraz affiliate account | None | Optional. Ask Daraz whether affiliates get a product feed |
+| Daraz permission or affiliate feed | None | Optional. Ask Daraz for written permission to show its prices. Then add it to `Offers::SHOPS` |
+| Read OLX's terms in a browser | 8 | Used ranges stay switched off until they allow it |
 
 ## Risks
 
 | Risk | What we do |
 |---|---|
 | A shop changes its page or its rules | That shop's price disappears after 14 days. Other shops stay |
-| Hand-typed prices take too much time | Daraz and used prices are optional. Start with the 10 most viewed phones |
+| Hand-typed prices take too much time | Used prices are optional. Start with the 10 most viewed phones |
 | Two shops sell different warranties | Show the warranty only when the shop states it. Never say two offers are equal |
 | Fake or too-cheap offers | An offer more than 25% below every other shop is held |
 | Used ads are fake or old | Range from 5 or more ads, 30-day limit, warning text, checklist |
