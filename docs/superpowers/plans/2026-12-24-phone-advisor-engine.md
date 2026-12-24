@@ -582,6 +582,21 @@ final class CheckerTest extends TestCase
         self::assertEqualsCanonicalizing(['stock has no source link', 'network has no valid date', 'list_price is not a valid price'], $result['reasons']);
     }
 
+    public function testChangedOrRemovedSpecIsHeldButStockIsNot(): void
+    {
+        $old = Make::phone('a', ['network' => '4G', 'ram_gb' => 8]);
+        self::assertSame(['network changed'], Checker::check($old, Make::phone('a', ['network' => '5G', 'ram_gb' => 8]))['reasons']);
+        self::assertSame(['ram_gb was removed'], Checker::check($old, Make::phone('a'))['reasons']);
+        self::assertSame('publish', Checker::check($old, Make::phone('a', ['ram_gb' => 8, 'stock' => 'discontinued']))['decision']);
+        self::assertSame('publish', Checker::check(Make::phone('a'), $old)['decision']);
+    }
+
+    public function testUnknownIssueStatusIsRejected(): void
+    {
+        $odd = Make::phone('a', issues: [Make::issue('solved')]);
+        self::assertSame(['issue touch-freeze has an unknown status'], Checker::check($odd, $odd)['reasons']);
+    }
+
     public function testLabResultsMustComeFromOneTester(): void
     {
         $facts = Make::phone('a', ['wifi_hours' => 14.9])->facts;
@@ -675,6 +690,9 @@ final class Checker
             }
         }
         foreach ($phone->issues as $issue) {
+            if (!in_array($issue['status'], ['active', 'fixed'], true)) {
+                $errors[] = "issue {$issue['key']} has an unknown status";
+            }
             $hosts = array_unique(array_map(fn ($s) => parse_url($s, PHP_URL_HOST), $issue['sources']));
             if ($issue['owners'] < 5 || count($hosts) < 2) {
                 $errors[] = "issue {$issue['key']} needs 5 owners and 2 sources";
@@ -699,6 +717,14 @@ final class Checker
                     $holds[] = "$name comes from a different source";
                 } elseif (abs($new->get($name) - $before) * 10 >= $before) {
                     $holds[] = "$name changed by 10% or more";
+                }
+            }
+            // Hardware does not change after launch, so an edited spec means one of the two values is wrong.
+            foreach (array_diff(array_keys($old->facts), ['list_price', 'shop_price', 'stock']) as $name) {
+                if ($new->get($name) === null) {
+                    $holds[] = "$name was removed";
+                } elseif ($new->get($name) !== $old->get($name)) {
+                    $holds[] = "$name changed";
                 }
             }
         }
@@ -742,7 +768,7 @@ final class Checker
 - [ ] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/CheckerTest.php`
-Expected: `OK (13 tests, 22 assertions)`
+Expected: `OK (15 tests, 27 assertions)`
 
 - [ ] **Step 5: Commit**
 
@@ -1026,7 +1052,7 @@ final class PilotTest extends TestCase
     public function testUnknownUpdatesNeverBeatSixConfirmedYears(): void
     {
         $scores = Scorer::scoreAll(self::phones(), 2026);
-        self::assertGreaterThan($scores['itel-city-300i']['longevity'], $scores['galaxy-a26']['longevity']);
+        self::assertGreaterThan($scores['itel-city-300i']['longevity'], $scores['galaxy-a57']['longevity']);
     }
 
     public function testFinderHidesUnavailablePhonesAndNeverLeadsWithTheA07(): void
@@ -1128,10 +1154,12 @@ foreach ($pilot['phones'] as $p) {
             $facts[$name] = $fact($value, $site);
         }
     }
-    // The owner approved only the A07 issue. The A26 battery issue waits for approval, so it is not imported.
-    $issues = $p['id'] === 'galaxy-a07'
-        ? [['key' => 'touch-freeze', 'status' => 'active', 'owners' => 33, 'sources' => [$from('samsung.com'), $from('whatmobile')]]]
-        : [];
+    // Common issues the owner approved on 2026-12-24.
+    $issues = match ($p['id']) {
+        'galaxy-a07' => [['key' => 'touch-freeze', 'status' => 'active', 'owners' => 33, 'sources' => [$from('www.samsung.com'), $from('whatmobile')]]],
+        'galaxy-a26' => [['key' => 'battery-drain', 'status' => 'active', 'owners' => 6, 'sources' => [$from('www.samsung.com'), $from('community.samsung.com')]]],
+        default => [],
+    };
     $records[] = ['id' => $p['id'], 'name' => $p['name'], 'brand' => $brands[$p['id']] ?? 'Samsung', 'variant' => $p['variant'], 'facts' => $facts, 'issues' => $issues];
 }
 file_put_contents($argv[2], json_encode($records, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_THROW_ON_ERROR) . "\n");
@@ -1175,7 +1203,7 @@ Run: `cd engine && php bin/import-pilot.php ../pilot/phones.json data/phones.jso
 Expected: `10 phones written`
 
 Run: `cd engine && vendor/bin/phpunit tests`
-Expected: `OK (45 tests, 197 assertions)`
+Expected: `OK (47 tests, 202 assertions)`
 
 Run: `cd engine && php bin/find.php 200000 camera any 2026-12-24`
 Expected: Best match lists the Galaxy A57 5G, the Redmi Note 15 Pro and the itel City 300i 5G, which shows low confidence.
@@ -1191,7 +1219,6 @@ git add engine && git commit -m "Run engine on the 10 pilot phones"
 - No chip benchmark has been collected, so the performance score reflects only RAM and storage. Plan 3 must collect it before launch.
 - Lab results were found for 4 of the 10 phones: Redmi 14C, Galaxy A18, Redmi Note 15 Pro and Galaxy A57.
 - The order of the glass types is our own judgement from Corning's product line, not a drop test.
-- The Galaxy A26 battery issue is proposed in the pilot report but not imported, because the owner has not approved it.
 - Only 6 of the 10 phones can be bought, so "Longest lasting" is often empty. This should improve with 30 phones.
 - A phone with unknown facts scores as average, so it can rank above a phone with known weak facts. The itel is third for camera only because most of its camera facts are missing. Plan 2 must show the confidence label on every result, and plan 3 must fill these gaps before launch.
 - The itel brand site is not in `Checker::BRAND_SITES`, because its address was not checked. Until it is added, itel phones show "bands not confirmed".

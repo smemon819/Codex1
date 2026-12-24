@@ -63,16 +63,17 @@ These include changes learned from the 10-phone test.
 
 1. **Two prices, not one.** Store the list price and the shop price separately. Shop discounts of 7% to 22% are normal, so a gap between them is not an error by itself.
 2. **Price change.** Publish if the same source moved less than 10% since the last check. Otherwise hold.
-3. **Large gap.** Hold if the list and shop prices differ by more than 25%.
-4. **Stock first.** A discontinued or out-of-stock phone never appears in finder results. Its page stays, with a clear label and newer choices.
-5. **Exact variant.** Compare prices only for the same RAM and storage.
-6. **5G.** Say "works on Pakistan's 5G bands" only when the brand's own page lists the bands. Otherwise say "bands not confirmed".
-7. **Common issue.** Needs 5 or more separate owners across 2 or more sources. Repeated copies of one review count once. A person always approves it.
-8. **Shop reviews.** Ignore reviews about delivery or packing. They say nothing about the phone.
-9. **Old prices.** Hide a price that is more than 14 days old.
-10. **Lab results.** Battery hours, heat and camera scores used in a score come from one tester, Notebookcheck, because each tester measures differently. Results from other testers may be shown with their name, but are not scored.
-11. **User reports.** Show a problem with its count even below the common issue limit. Price complaints are opinions and are listed apart from faults. Skip sale ads. Never store names or phone numbers.
-12. **Sources.** Every fact has a link and a date. No source means no publishing.
+3. **Changed specs.** Hold if any fact except price and stock changes or disappears. Hardware does not change after launch.
+4. **Large gap.** Hold if the list and shop prices differ by more than 25%.
+5. **Stock first.** A discontinued or out-of-stock phone never appears in finder results. Its page stays, with a clear label and newer choices.
+6. **Exact variant.** Compare prices only for the same RAM and storage.
+7. **5G.** Say "works on Pakistan's 5G bands" only when the brand's own page lists the bands. Otherwise say "bands not confirmed".
+8. **Common issue.** Needs 5 or more separate owners across 2 or more sources. Repeated copies of one review count once. A person always approves it.
+9. **Shop reviews.** Ignore reviews about delivery or packing. They say nothing about the phone.
+10. **Old prices.** Hide a price that is more than 14 days old.
+11. **Lab results.** Battery hours, heat and camera scores used in a score come from one tester, Notebookcheck, because each tester measures differently. Results from other testers may be shown with their name, but are not scored.
+12. **User reports.** Show a problem with its count even below the common issue limit. Price complaints are opinions and are listed apart from faults. Skip sale ads. Never store names or phone numbers.
+13. **Sources.** Every fact has a link and a date. No source means no publishing.
 
 If a run fails, the site keeps its current data and the owner gets an email. Every change keeps the old version for undo. The job stops when it reaches the monthly spending limit.
 

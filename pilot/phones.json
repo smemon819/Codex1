@@ -127,7 +127,8 @@
     "ٹچ جام ہونا یا فون ہینگ ہونا: سام سنگ پاکستان پر 26 خریدار اور واٹ موبائل پر 7 خریدار",
     "بیٹری جلد ختم: واٹ موبائل پر 2 خریدار",
     "وائی فائی کمزور یا بار بار بند: واٹ موبائل پر 2 خریدار"
-   ]
+   ],
+   "issue_approved": "2026-12-24"
   },
   {
    "id": "spark-40",
@@ -332,7 +333,7 @@
     "Older chip (Exynos 1380)",
     "Only 25W charging"
    ],
-   "issues_en": "COMMON (proposed): battery drains fast, often with heating. 4 of 10 Samsung Pakistan reviews report battery drain, Samsung forum posts say the same, and PhoneArena measured below-average battery life. I read the forum posts only as search summaries, so please check them first.",
+   "issues_en": "COMMON: battery drains fast, often with heating. 4 of 10 Samsung Pakistan reviews report battery drain, Samsung forum posts say the same, and PhoneArena measured below-average battery life.",
    "buy_en": "You find a sealed one with official warranty.",
    "avoid_en": "You use the phone heavily all day.",
    "pros_ur": [
@@ -343,7 +344,7 @@
     "پرانا پروسیسر (Exynos 1380)",
     "صرف 25W چارجنگ"
    ],
-   "issues_ur": "عام مسئلہ (تجویز): بیٹری جلد ختم ہوتی ہے، اور اکثر فون گرم بھی ہوتا ہے۔ سام سنگ پاکستان کے 10 میں سے 4 ریویوز میں بیٹری کی شکایت ہے، سام سنگ فورم پر بھی یہی بات ملی، اور PhoneArena کے ٹیسٹ میں بیٹری اوسط سے کم رہی۔ فورم پوسٹس صرف تلاش کے خلاصے سے دیکھی گئیں، اس لیے پہلے جانچ ضروری ہے۔",
+   "issues_ur": "عام مسئلہ: بیٹری جلد ختم ہوتی ہے، اور اکثر فون گرم بھی ہوتا ہے۔ سام سنگ پاکستان کے 10 میں سے 4 ریویوز میں بیٹری کی شکایت ہے، سام سنگ فورم پر بھی یہی بات ملی، اور PhoneArena کے ٹیسٹ میں بیٹری اوسط سے کم رہی۔",
    "buy_ur": "آفیشل وارنٹی والا سیل بند فون مل جائے۔",
    "avoid_ur": "آپ سارا دن فون بہت زیادہ استعمال کرتے ہیں۔",
    "sources": [
@@ -378,7 +379,8 @@
     "گرم ہونا: سام سنگ پاکستان پر 2 خریدار، اور فورم پوسٹس",
     "سست چلنا: سام سنگ پاکستان پر 3 خریدار",
     "خود بخود ری اسٹارٹ: واٹ موبائل پر 1 خریدار۔ وہاں 4 اور لوگ خوش ہیں"
-   ]
+   ],
+   "issue_approved": "2026-12-24"
   },
   {
    "id": "redmi-note-15-pro",

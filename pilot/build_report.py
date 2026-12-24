@@ -17,7 +17,7 @@ def reasons(p):
         r.append(f"{p['stock']} at PriceOye")
     if p["net"] == "5G" and "confirmed" not in p["bands5g"]:
         r.append("5G bands not found")
-    if "COMMON" in p["issues_en"]:
+    if "COMMON" in p["issues_en"] and not p.get("issue_approved"):
         r.append("new common issue")
     return r
 
