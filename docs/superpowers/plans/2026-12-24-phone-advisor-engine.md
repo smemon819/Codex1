@@ -45,7 +45,10 @@ Plans 2 to 4 are written when the plan before them is finished, because each dep
 | `ois`, `ultrawide` | bool | `true` |
 | `video_lines` | int | `2160` for 4K |
 | `benchmark` | int, AnTuTu 10 total | `650000` |
-| `camera_review`, `battery_review` | 0 to 10, independent test | `7.5` |
+| `camera_review` | 0 to 10, Notebookcheck camera percent divided by 10 | `7.5` |
+| `wifi_hours` | float, Notebookcheck WiFi test | `14.9` |
+| `max_temp_c` | float, highest surface temperature in Notebookcheck's load test | `47.8` |
+| `glass` | `gorilla3`, `gorilla5`, `gorilla7i`, `victus`, `victus_plus`, `victus2` | `victus_plus` |
 | `updates_until` | int, year | `2032` |
 | `water_rating` | int, IP number | `67` |
 
@@ -260,7 +263,7 @@ git add engine && git commit -m "Add phone record"
 
 **Interfaces:**
 - Consumes: `Phone->get()`, `Phone->hasActiveIssue()`
-- Produces: `Scorer::scoreAll(list<Phone> $phones, int $year): array` returning, by phone id, the six scores in `Scorer::NAMES` (0 to 10) and `confidence` (`high`, `medium`, `low`)
+- Produces: `Scorer::scoreAll(list<Phone> $phones, int $year): array` returning, by phone id, the eight scores in `Scorer::NAMES` (0 to 10) and `confidence` (`high`, `medium`, `low`)
 
 - [ ] **Step 1: Write the failing test** in `engine/tests/ScorerTest.php`
 
@@ -286,8 +289,8 @@ final class ScorerTest extends TestCase
 
     public function testFixedScaleWithLimits(): void
     {
-        $full = fn (int $mah, int $watts, int $review) => ['battery_mah' => $mah, 'charge_watts' => $watts, 'battery_review' => $review];
-        $s = self::score($full(4000, 10, 0), $full(5750, 50, 5), $full(9999, 120, 10));
+        $full = fn (int $mah, int $watts, int $hours) => ['battery_mah' => $mah, 'charge_watts' => $watts, 'wifi_hours' => $hours];
+        $s = self::score($full(4000, 10, 8), $full(5750, 50, 15), $full(9999, 120, 30));
         self::assertSame([0.0, 5.0, 10.0], array_column($s, 'battery'));
     }
 
@@ -301,20 +304,20 @@ final class ScorerTest extends TestCase
 
     public function testUnknownInputCountsAsAverage(): void
     {
-        [$unknown, $known] = self::score(['water_rating' => 68], ['water_rating' => 68, 'updates_until' => 2032]);
-        self::assertSame([7.5, 10.0], [$unknown['longevity'], $known['longevity']]);
+        [$unknown, $known] = self::score(['water_rating' => 68], ['water_rating' => 68, 'glass' => 'victus2']);
+        self::assertSame([7.5, 10.0], [$unknown['durability'], $known['durability']]);
         self::assertSame('low', $unknown['confidence']);
     }
 
     public function testCompleteRecordHasHighConfidence(): void
     {
-        [$s] = self::score(['sensor_size' => 0.6, 'ois' => true, 'ultrawide' => true, 'video_lines' => 2160, 'camera_review' => 8, 'benchmark' => 900000, 'ram_gb' => 8, 'storage_speed' => 'ufs3.1', 'battery_mah' => 5000, 'charge_watts' => 45, 'battery_review' => 7, 'updates_until' => 2032, 'water_rating' => 68]);
+        [$s] = self::score(['sensor_size' => 0.6, 'ois' => true, 'ultrawide' => true, 'video_lines' => 2160, 'camera_review' => 8, 'benchmark' => 900000, 'ram_gb' => 8, 'storage_speed' => 'ufs3.1', 'battery_mah' => 5000, 'charge_watts' => 45, 'wifi_hours' => 15, 'max_temp_c' => 41, 'glass' => 'victus', 'updates_until' => 2032, 'water_rating' => 68]);
         self::assertSame('high', $s['confidence']);
     }
 
     public function testActiveIssueCostsThreeLongevityPoints(): void
     {
-        $facts = ['updates_until' => 2032, 'water_rating' => 68];
+        $facts = ['updates_until' => 2032];
         $s = Scorer::scoreAll([Make::phone('ok', $facts), Make::phone('bad', $facts, [Make::issue()]), Make::phone('fixed', $facts, [Make::issue('fixed')])], 2026);
         self::assertSame([10.0, 7.0, 10.0], array_column($s, 'longevity'));
     }
@@ -334,6 +337,14 @@ final class ScorerTest extends TestCase
     {
         $s = self::score(['shop_price' => 50000], ['shop_price' => 100000], ['shop_price' => 1000, 'stock' => 'discontinued']);
         self::assertSame([10.0, 0.0, 10.0], array_column($s, 'value'));
+    }
+
+    public function testCoolerPhoneAndStrongerGlassScoreHigher(): void
+    {
+        $s = self::score(['max_temp_c' => 48.0, 'glass' => 'gorilla3', 'water_rating' => 54], ['max_temp_c' => 42.0, 'glass' => 'gorilla7i', 'water_rating' => 54], ['max_temp_c' => 36.0, 'glass' => 'victus2', 'water_rating' => 54]);
+        self::assertSame([0.0, 5.0, 10.0], array_column($s, 'heat'));
+        self::assertGreaterThan($s[0]['durability'], $s[1]['durability']);
+        self::assertGreaterThan($s[1]['durability'], $s[2]['durability']);
     }
 
     public function testNoPhones(): void
@@ -361,16 +372,19 @@ namespace PhoneAdvisor;
 /** Works out 0 to 10 scores on fixed scales, so adding one phone does not move the others. Only value compares phones. */
 final class Scorer
 {
-    public const NAMES = ['camera', 'performance', 'battery', 'longevity', 'fiveg', 'value'];
+    public const NAMES = ['camera', 'performance', 'battery', 'heat', 'durability', 'longevity', 'fiveg', 'value'];
 
     /** Input => [worth 0 points, worth 10 points]. */
     private const SCALES = [
         'camera' => ['sensor_size' => [0.30, 0.77], 'ois' => [0, 1], 'ultrawide' => [0, 1], 'video_lines' => [720, 2160], 'camera_review' => [0, 10]],
         'performance' => ['benchmark' => [200000, 1500000], 'ram_gb' => [2, 12], 'storage_speed' => [0, 4]],
-        'battery' => ['battery_mah' => [4000, 7500], 'charge_watts' => [10, 90], 'battery_review' => [0, 10]],
-        'longevity' => ['update_years_left' => [0, 6], 'water_rating' => [50, 68]],
+        'battery' => ['battery_mah' => [4000, 7500], 'charge_watts' => [10, 90], 'wifi_hours' => [8, 22]],
+        'heat' => ['max_temp_c' => [48, 36]],
+        'durability' => ['glass' => [0, 6], 'water_rating' => [50, 68]],
+        'longevity' => ['update_years_left' => [0, 6]],
     ];
     private const STORAGE = ['emmc5.1' => 0, 'ufs2.2' => 1, 'ufs3.0' => 2, 'ufs3.1' => 3, 'ufs4.0' => 4];
+    private const GLASS = ['gorilla3' => 1, 'gorilla5' => 2, 'gorilla7i' => 3, 'victus' => 4, 'victus_plus' => 5, 'victus2' => 6];
     private const BANDS = ['n78' => 4, 'n41' => 4, 'n40' => 1, 'n28' => 1];
     private const NEUTRAL = 5.0;
     private const ISSUE_PENALTY = 3.0;
@@ -439,6 +453,9 @@ final class Scorer
         if ($input === 'storage_speed') {
             return isset(self::STORAGE[$value]) ? (float) self::STORAGE[$value] : null;
         }
+        if ($input === 'glass') {
+            return isset(self::GLASS[$value]) ? (float) self::GLASS[$value] : null;
+        }
         return (float) $value;
     }
 
@@ -459,7 +476,7 @@ final class Scorer
 - [ ] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/ScorerTest.php`
-Expected: `OK (9 tests, 10 assertions)`
+Expected: `OK (10 tests, 13 assertions)`
 
 - [ ] **Step 5: Commit**
 
@@ -565,6 +582,16 @@ final class CheckerTest extends TestCase
         self::assertEqualsCanonicalizing(['stock has no source link', 'network has no valid date', 'list_price is not a valid price'], $result['reasons']);
     }
 
+    public function testLabResultsMustComeFromOneTester(): void
+    {
+        $facts = Make::phone('a', ['wifi_hours' => 14.9])->facts;
+        $other = new Phone('a', 'a', 'b', 'c', $facts);
+        self::assertSame(['wifi_hours must come from notebookcheck.net'], Checker::check($other, $other)['reasons']);
+        $facts['wifi_hours']['source'] = 'https://www.notebookcheck.net/a';
+        $lab = new Phone('a', 'a', 'b', 'c', $facts);
+        self::assertSame('publish', Checker::check($lab, $lab)['decision']);
+    }
+
     public function testBandsMustComeFromBrandSite(): void
     {
         $good = Make::phone('a', ['network' => '5G', 'bands_5g' => ['n78']]);
@@ -598,6 +625,10 @@ namespace PhoneAdvisor;
 final class Checker
 {
     public const BRAND_SITES = ['samsung.com', 'vivo.com', 'mi.com', 'infinixmobility.com', 'tecno-mobile.com', 'tecno.com'];
+
+    /** Lab results are only comparable when one tester made them all. */
+    public const LAB_SITE = 'notebookcheck.net';
+    public const LAB_FACTS = ['wifi_hours', 'max_temp_c', 'camera_review'];
 
     /** @return array{decision: 'publish'|'hold'|'reject', reasons: list<string>} */
     public static function check(?Phone $old, Phone $new): array
@@ -635,8 +666,13 @@ final class Checker
         if (!in_array($phone->get('network'), ['4G', '5G'], true)) {
             $errors[] = 'network is not a known value';
         }
-        if ($phone->get('bands_5g') !== null && !self::isBrandSite($phone->facts['bands_5g']['source'] ?? '')) {
+        if ($phone->get('bands_5g') !== null && !self::isOn($phone->facts['bands_5g']['source'] ?? '', self::BRAND_SITES)) {
             $errors[] = '5G bands must come from the brand site';
+        }
+        foreach (self::LAB_FACTS as $name) {
+            if ($phone->get($name) !== null && !self::isOn($phone->facts[$name]['source'] ?? '', [self::LAB_SITE])) {
+                $errors[] = "$name must come from " . self::LAB_SITE;
+            }
         }
         foreach ($phone->issues as $issue) {
             $hosts = array_unique(array_map(fn ($s) => parse_url($s, PHP_URL_HOST), $issue['sources']));
@@ -690,9 +726,10 @@ final class Checker
         return strtolower((string) parse_url($url, PHP_URL_HOST));
     }
 
-    private static function isBrandSite(string $url): bool
+    /** @param list<string> $sites */
+    private static function isOn(string $url, array $sites): bool
     {
-        foreach (self::BRAND_SITES as $site) {
+        foreach ($sites as $site) {
             if (self::host($url) === $site || str_ends_with(self::host($url), ".$site")) {
                 return true;
             }
@@ -705,7 +742,7 @@ final class Checker
 - [ ] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/CheckerTest.php`
-Expected: `OK (12 tests, 20 assertions)`
+Expected: `OK (13 tests, 22 assertions)`
 
 - [ ] **Step 5: Commit**
 
@@ -756,7 +793,7 @@ final class FinderTest extends TestCase
     {
         $phones = [];
         for ($i = 0; $i < 12; $i++) {
-            $phones[] = Make::phone("p$i", ['updates_until' => 2031, 'battery_review' => 10 - $i * 0.8, 'charge_watts' => 90 - $i * 7, 'shop_price' => 150000 - $i * 10000]);
+            $phones[] = Make::phone("p$i", ['updates_until' => 2031, 'wifi_hours' => 22 - $i, 'charge_watts' => 90 - $i * 7, 'shop_price' => 150000 - $i * 10000]);
         }
         $result = self::find($phones);
         self::assertSame([3, 3, 3], array_map(count(...), array_values($result)));
@@ -765,8 +802,8 @@ final class FinderTest extends TestCase
 
     public function testCheaperMeansFifteenPercentLess(): void
     {
-        $strong = fn (string $id, int $price, int $review) => Make::phone($id, ['shop_price' => $price, 'list_price' => $price, 'battery_review' => $review, 'updates_until' => 2031]);
-        $result = self::find([$strong('top', 100000, 10), $strong('b', 100000, 9), $strong('c', 100000, 8), $strong('at', 85000, 0), $strong('over', 85001, 0)]);
+        $strong = fn (string $id, int $price, int $hours) => Make::phone($id, ['shop_price' => $price, 'list_price' => $price, 'wifi_hours' => $hours, 'updates_until' => 2031]);
+        $result = self::find([$strong('top', 100000, 22), $strong('b', 100000, 20), $strong('c', 100000, 18), $strong('at', 85000, 8), $strong('over', 85001, 8)]);
         self::assertSame(['top', 'b', 'c'], $result['best']);
         self::assertSame(['at'], $result['cheaper']);
         self::assertSame(['over'], $result['longest']);
@@ -807,10 +844,10 @@ final class FinderTest extends TestCase
 
     public function testNeedWeights(): void
     {
-        $scores = ['camera' => 10.0, 'performance' => 0.0, 'battery' => 10.0, 'longevity' => 10.0, 'fiveg' => 0.0, 'value' => 0.0];
-        self::assertSame(7.0, Finder::match($scores, 'camera'));
-        self::assertSame(6.25, Finder::match($scores, 'parents'));
-        self::assertSame(3.0, Finder::match($scores, 'student_work'));
+        $scores = ['camera' => 10.0, 'performance' => 0.0, 'battery' => 10.0, 'heat' => 7.0, 'durability' => 0.0, 'longevity' => 10.0, 'fiveg' => 8.0, 'value' => 0.0];
+        self::assertSame(7.5, Finder::match($scores, 'camera'));
+        self::assertSame(7.08, Finder::match($scores, 'parents'));
+        self::assertSame(3.21, Finder::match($scores, 'student_work'));
     }
 
     public function testUnknownNeed(): void
@@ -865,7 +902,7 @@ final class Finder
             if (self::fits($phone, $wants, $today)) {
                 $fit[$phone->id] = $phone;
                 $match[$phone->id] = self::match($scores[$phone->id], $wants['need']);
-                $long[$phone->id] = $scores[$phone->id]['longevity'];
+                $long[$phone->id] = ($scores[$phone->id]['longevity'] + $scores[$phone->id]['durability']) / 2;
             }
         }
 
@@ -1029,7 +1066,7 @@ $brands = ['redmi-14c' => 'Xiaomi', 'spark-40' => 'Tecno', 'itel-city-300i' => '
 // Facts read from the saved pages, grouped by the site that states them. A fact nobody found is left out.
 // Sensor size is in inches: 1/2.76" is 0.362. "Six years of updates" is counted from the launch year.
 $extra = [
-    'redmi-14c' => ['whatmobile' => ['storage_speed' => 'emmc5.1', 'ultrawide' => false, 'video_lines' => 1080, 'charge_watts' => 18]],
+    'redmi-14c' => ['whatmobile' => ['storage_speed' => 'emmc5.1', 'ultrawide' => false, 'video_lines' => 1080, 'charge_watts' => 18], 'notebookcheck' => ['updates_until' => 2028, 'camera_review' => 5.5, 'wifi_hours' => 16.3, 'max_temp_c' => 42.6]],
     'galaxy-a07' => [
         'whatmobile' => ['storage_speed' => 'emmc5.1', 'sensor_size' => 0.362, 'ois' => false, 'ultrawide' => false, 'charge_watts' => 25, 'water_rating' => 54],
         'samsung.com' => ['video_lines' => 1080, 'updates_until' => 2031],
@@ -1038,15 +1075,15 @@ $extra = [
     'itel-city-300i' => ['mobilepricepakistan' => ['charge_watts' => 18, 'water_rating' => 65]],
     'galaxy-a18' => [
         'whatmobile' => ['sensor_size' => 0.362, 'ois' => true, 'ultrawide' => true, 'video_lines' => 1080, 'charge_watts' => 25],
-        'notebookcheck' => ['storage_speed' => 'ufs3.0', 'updates_until' => 2032, 'water_rating' => 64],
+        'notebookcheck' => ['storage_speed' => 'ufs3.0', 'updates_until' => 2032, 'water_rating' => 64, 'glass' => 'gorilla3', 'camera_review' => 5.2, 'wifi_hours' => 13.4, 'max_temp_c' => 43.8],
     ],
     'galaxy-a26' => [
         'whatmobile' => ['sensor_size' => 0.362, 'ois' => true, 'ultrawide' => true, 'charge_watts' => 25, 'water_rating' => 67],
-        'samsung.com' => ['video_lines' => 2160, 'updates_until' => 2031, 'bands_5g' => ['n28', 'n40', 'n41', 'n78']],
+        'samsung.com' => ['video_lines' => 2160, 'updates_until' => 2031, 'glass' => 'victus_plus', 'bands_5g' => ['n28', 'n40', 'n41', 'n78']],
     ],
     'redmi-note-15-pro' => [
         'mi.com' => ['storage_speed' => 'ufs2.2', 'sensor_size' => 0.714, 'ois' => true, 'ultrawide' => true, 'video_lines' => 1080, 'charge_watts' => 45, 'water_rating' => 65],
-        'notebookcheck' => ['updates_until' => 2032],
+        'notebookcheck' => ['updates_until' => 2032, 'glass' => 'victus2', 'camera_review' => 6.4, 'wifi_hours' => 20.3, 'max_temp_c' => 38.1],
     ],
     'vivo-v80-lite' => [
         'whatmobile' => ['sensor_size' => 0.341, 'ois' => false, 'ultrawide' => false, 'video_lines' => 2160],
@@ -1054,12 +1091,13 @@ $extra = [
         'gsmarena' => ['updates_until' => 2031],
     ],
     'infinix-note-60-pro' => [
-        'whatmobile' => ['storage_speed' => 'ufs2.2', 'ois' => true, 'ultrawide' => true, 'video_lines' => 2160, 'charge_watts' => 90, 'water_rating' => 64],
+        'whatmobile' => ['storage_speed' => 'ufs2.2', 'ois' => true, 'ultrawide' => true, 'video_lines' => 2160, 'charge_watts' => 90, 'water_rating' => 64, 'glass' => 'gorilla7i'],
         'gsmarena' => ['updates_until' => 2031],
     ],
     'galaxy-a57' => [
         'whatmobile' => ['sensor_size' => 0.641, 'ois' => true, 'ultrawide' => true, 'charge_watts' => 45, 'water_rating' => 68],
-        'samsung.com' => ['video_lines' => 2160, 'updates_until' => 2032, 'bands_5g' => ['n28', 'n40', 'n41', 'n78']],
+        'samsung.com' => ['video_lines' => 2160, 'updates_until' => 2032, 'glass' => 'victus_plus', 'bands_5g' => ['n28', 'n40', 'n41', 'n78']],
+        'notebookcheck' => ['storage_speed' => 'ufs3.1', 'camera_review' => 7.5, 'wifi_hours' => 14.9, 'max_temp_c' => 47.8],
     ],
 ];
 
@@ -1090,8 +1128,9 @@ foreach ($pilot['phones'] as $p) {
             $facts[$name] = $fact($value, $site);
         }
     }
+    // The owner approved only the A07 issue. The A26 battery issue waits for approval, so it is not imported.
     $issues = $p['id'] === 'galaxy-a07'
-        ? [['key' => 'touch-freeze', 'status' => 'active', 'owners' => 26, 'sources' => [$from('samsung.com'), $from('androidauthority')]]]
+        ? [['key' => 'touch-freeze', 'status' => 'active', 'owners' => 33, 'sources' => [$from('samsung.com'), $from('whatmobile')]]]
         : [];
     $records[] = ['id' => $p['id'], 'name' => $p['name'], 'brand' => $brands[$p['id']] ?? 'Samsung', 'variant' => $p['variant'], 'facts' => $facts, 'issues' => $issues];
 }
@@ -1136,7 +1175,7 @@ Run: `cd engine && php bin/import-pilot.php ../pilot/phones.json data/phones.jso
 Expected: `10 phones written`
 
 Run: `cd engine && vendor/bin/phpunit tests`
-Expected: `OK (43 tests, 192 assertions)`
+Expected: `OK (45 tests, 197 assertions)`
 
 Run: `cd engine && php bin/find.php 200000 camera any 2026-12-24`
 Expected: Best match lists the Galaxy A57 5G, the Redmi Note 15 Pro and the itel City 300i 5G, which shows low confidence.
@@ -1149,7 +1188,10 @@ git add engine && git commit -m "Run engine on the 10 pilot phones"
 
 ## Known limits of the 10-phone data
 
-- No chip benchmark or independent review score has been collected, so no phone has high confidence. Plan 3 must collect both before launch, or the performance score mostly reflects RAM and storage.
+- No chip benchmark has been collected, so the performance score reflects only RAM and storage. Plan 3 must collect it before launch.
+- Lab results were found for 4 of the 10 phones: Redmi 14C, Galaxy A18, Redmi Note 15 Pro and Galaxy A57.
+- The order of the glass types is our own judgement from Corning's product line, not a drop test.
+- The Galaxy A26 battery issue is proposed in the pilot report but not imported, because the owner has not approved it.
 - Only 6 of the 10 phones can be bought, so "Longest lasting" is often empty. This should improve with 30 phones.
 - A phone with unknown facts scores as average, so it can rank above a phone with known weak facts. The itel is third for camera only because most of its camera facts are missing. Plan 2 must show the confidence label on every result, and plan 3 must fill these gaps before launch.
 - The itel brand site is not in `Checker::BRAND_SITES`, because its address was not checked. Until it is added, itel phones show "bands not confirmed".

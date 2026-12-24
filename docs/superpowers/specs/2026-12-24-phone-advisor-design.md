@@ -18,9 +18,9 @@ User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, 
 2. **Results.** Three groups with up to 3 phones each. The top phone in each group is open; a button shows the others.
    - Best match: highest score for the chosen need, within budget.
    - Cheaper choice: costs at least 15% less than the top match.
-   - Longest lasting: highest longevity score, within budget. The update end year must be known.
+   - Longest lasting: highest average of longevity and durability, within budget. The update end year must be known.
    - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
-3. **Phone page.** Prices with date, scores, 5G and PTA notes, pros, cons, common issues, "buy if" and "don't buy if", and sources.
+3. **Phone page.** Quick facts first, in this order: budget, camera, battery time, heat, 5G in Pakistan, screen glass, water and dust rating (IP), screen type (IPS or AMOLED). Then prices with date, scores, 5G and PTA notes, pros, cons, common issues, user reports with counts, "buy if" and "don't buy if", and sources.
 4. **Compare.** 2 or 3 phones side by side.
 5. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
 
@@ -46,8 +46,10 @@ Each score is 0 to 10. Value is worked out against the phones people can buy now
 |---|---|
 | Camera | Main sensor size, optical stabilisation, ultra-wide lens, video quality, independent review result |
 | Performance | Chip benchmark, RAM, storage type |
-| Battery | Capacity, charging speed, independent battery test |
-| Longevity | Years of updates left, water protection, common issues |
+| Battery | Capacity, charging speed, lab battery hours |
+| Heat | Highest surface temperature in the lab load test |
+| Durability | Screen glass type, water and dust rating |
+| Longevity | Years of updates left, common issues |
 | 5G | Confirmed bands: n78 and n41 first, then n40 and n28 |
 | Value | Total of the other scores compared with shop price |
 
@@ -68,13 +70,17 @@ These include changes learned from the 10-phone test.
 7. **Common issue.** Needs 5 or more separate owners across 2 or more sources. Repeated copies of one review count once. A person always approves it.
 8. **Shop reviews.** Ignore reviews about delivery or packing. They say nothing about the phone.
 9. **Old prices.** Hide a price that is more than 14 days old.
-10. **Sources.** Every fact has a link and a date. No source means no publishing.
+10. **Lab results.** Battery hours, heat and camera scores used in a score come from one tester, Notebookcheck, because each tester measures differently. Results from other testers may be shown with their name, but are not scored.
+11. **User reports.** Show a problem with its count even below the common issue limit. Price complaints are opinions and are listed apart from faults. Skip sale ads. Never store names or phone numbers.
+12. **Sources.** Every fact has a link and a date. No source means no publishing.
 
 If a run fails, the site keeps its current data and the owner gets an email. Every change keeps the old version for undo. The job stops when it reaches the monthly spending limit.
 
 ## Sites the collector reads
 
 Only sites whose robots.txt allows it, and whose terms the owner has checked. Facts are collected; text and photos are not copied. GSMArena is not scraped. YouTube comments come only through the official API, after its storage rules are checked.
+
+Owner opinions come from Samsung Pakistan reviews and WhatMobile comments, where Pakistani owners write in Roman Urdu. WhatMobile's terms still need checking before the automatic job uses it.
 
 ## Halal and trust rules
 

@@ -1,82 +1,637 @@
-{"checked":"2026-12-24","phones":[
-{"id":"redmi-14c","name":"Xiaomi Redmi 14C","variant":"4GB + 128GB","list_price":26999,"shop_price":29999,"stock":"discontinued","net":"4G","bands5g":null,"updates":"Not found","battery":"5160 mAh","owner_reviews":0,
-"pros_en":["Large 6.88-inch screen","Separate memory card slot"],"cons_en":["Slow storage type (eMMC 5.1)","No 5G"],
-"issues_en":"Single reports of lag and heating. Not enough separate owners to call it common.",
-"buy_en":"You only need calls, WhatsApp and YouTube, and you find a sealed one.","avoid_en":"You want a phone for 3 or more years.",
-"pros_ur":["بڑی 6.88 انچ اسکرین","میموری کارڈ کی الگ جگہ"],"cons_ur":["اسٹوریج کی رفتار سست (eMMC 5.1)","5G نہیں ہے"],
-"issues_ur":"سست چلنے اور گرم ہونے کی اکا دکا شکایات ملیں۔ اسے عام مسئلہ کہنے کے لیے یہ کافی نہیں۔",
-"buy_ur":"صرف کال، واٹس ایپ اور یوٹیوب چاہیے، اور سیل بند فون مل جائے۔","avoid_ur":"فون تین سال یا اس سے زیادہ چلانا ہو۔",
-"sources":["https://www.whatmobile.com.pk/Xiaomi_Redmi-14C","https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c","https://www.mi.com/uk/support/faq/details/KA-454961/"]},
-{"id":"galaxy-a07","name":"Samsung Galaxy A07","variant":"4GB + 64GB","list_price":47999,"shop_price":37495,"stock":"in stock","net":"4G","bands5g":null,"updates":"6 Android upgrades, 6 years security","battery":"5000 mAh","owner_reviews":62,
-"pros_en":["6 years of updates, rare at this price","Good chip for the price (Helio G99)"],"cons_en":["No 5G","Only 64GB storage, about 45GB free"],
-"issues_en":"COMMON: the touch screen freezes. 26 of 62 separate buyer reviews on Samsung Pakistan's site report it, and 14 of those 26 mention a software update. Android Authority and SammyFans also reported it. Some owners say it continued after One UI 9.",
-"buy_en":"Wait until Samsung confirms a fix.","avoid_en":"You need a phone you can fully trust today.",
-"pros_ur":["6 سال تک اپ ڈیٹس، جو اس قیمت میں کم ملتی ہیں","قیمت کے لحاظ سے اچھا پروسیسر (Helio G99)"],"cons_ur":["5G نہیں ہے","صرف 64GB اسٹوریج، جس میں تقریباً 45GB خالی ملتی ہے"],
-"issues_ur":"عام مسئلہ: ٹچ اسکرین جام ہو جاتی ہے۔ سام سنگ پاکستان کی ویب سائٹ پر 62 الگ خریداروں میں سے 26 نے یہ شکایت کی، اور ان میں سے 14 نے سافٹ ویئر اپ ڈیٹ کا ذکر کیا۔ کچھ لوگوں کے مطابق One UI 9 کے بعد بھی مسئلہ باقی ہے۔",
-"buy_ur":"ابھی انتظار کریں، جب تک سام سنگ اس کا حل نہ بتائے۔","avoid_ur":"آپ کو آج ہی پورے بھروسے والا فون چاہیے۔",
-"sources":["https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/","https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07","https://www.whatmobile.com.pk/Samsung_Galaxy-A07","https://androidauthority.com/galaxy-a07-one-ui-8-5-lag-touchscreen-issues-3709684","https://www.sammyfans.com/2026/09/10/samsung-galaxy-a07-owners-unhappy-with-one-ui-8-5-performance/"]},
-{"id":"spark-40","name":"Tecno Spark 40","variant":"6GB + 128GB","list_price":43999,"shop_price":49999,"stock":"out of stock","net":"4G","bands5g":null,"updates":"Not found","battery":"5200 mAh","owner_reviews":0,
-"pros_en":["Fast 45W charging","Smooth 120Hz screen"],"cons_en":["Older chip (Helio G81)","No 5G"],
-"issues_en":"Single reports of battery drain and heating while gaming. Not enough to call it common.",
-"buy_en":"Fast charging matters most to you.","avoid_en":"You play heavy games.",
-"pros_ur":["45W تیز چارجنگ","ہموار 120Hz اسکرین"],"cons_ur":["پرانا پروسیسر (Helio G81)","5G نہیں ہے"],
-"issues_ur":"بیٹری جلد ختم ہونے اور گیم کے دوران گرم ہونے کی اکا دکا شکایات ملیں۔ یہ عام مسئلہ کہنے کے لیے کافی نہیں۔",
-"buy_ur":"آپ کے لیے تیز چارجنگ سب سے اہم ہے۔","avoid_ur":"آپ بھاری گیمز کھیلتے ہیں۔",
-"sources":["https://www.whatmobile.com.pk/Tecno_Spark-40","https://priceoye.pk/mobiles/tecno/tecno-spark-40","https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php"]},
-{"id":"itel-city-300i","name":"itel City 300i 5G","variant":"6GB + 128GB","list_price":47999,"shop_price":49995,"stock":"in stock","net":"5G","bands5g":"Not found","updates":"Not found","battery":"5000 mAh","owner_reviews":0,
-"pros_en":["Lowest-priced official 5G phone in the price index we checked","IP65 splash protection"],"cons_en":["HD+ screen, not Full HD","Slow 18W charging"],
-"issues_en":"Not enough owner reports yet. It launched on 10 December 2026.",
-"buy_en":"You want 5G at the lowest price.","avoid_en":"You want a sharp screen or proven long life.",
-"pros_ur":["ہماری دیکھی گئی فہرست میں سب سے سستا آفیشل 5G فون","پانی کے چھینٹوں سے بچاؤ (IP65)"],"cons_ur":["اسکرین HD+ ہے، فل HD نہیں","چارجنگ سست ہے (18W)"],
-"issues_ur":"ابھی خریداروں کی رائے کافی نہیں ملی۔ یہ فون 10 دسمبر 2026 کو آیا ہے۔",
-"buy_ur":"آپ کو کم سے کم قیمت میں 5G چاہیے۔","avoid_ur":"آپ کو صاف اسکرین یا لمبے عرصے کا آزمایا ہوا فون چاہیے۔",
-"sources":["https://mobilepricepakistan.pk/itel-city-300i-5g/","https://www.whatmobile.com.pk/itel_City-300i","https://priceoye.pk/mobiles/itel/city-300i-5g"]},
-{"id":"galaxy-a18","name":"Samsung Galaxy A18","variant":"8GB + 128GB","list_price":99999,"shop_price":93495,"stock":"1 left","net":"4G","bands5g":null,"updates":"6 years","battery":"5000 mAh","owner_reviews":0,
-"pros_en":["Bright AMOLED screen","6 years of updates"],"cons_en":["No 5G at about Rs 100,000","Battery life below average in Notebookcheck's test"],
-"issues_en":"Not enough owner reports yet. In a lab load test the body passed 43°C.",
-"buy_en":"You want a Samsung with long updates and do not need 5G.","avoid_en":"You want 5G or long battery life.",
-"pros_ur":["روشن AMOLED اسکرین","6 سال تک اپ ڈیٹس"],"cons_ur":["تقریباً ایک لاکھ روپے میں بھی 5G نہیں","Notebookcheck کے ٹیسٹ میں بیٹری اوسط سے کم رہی"],
-"issues_ur":"ابھی خریداروں کی رائے کافی نہیں ملی۔ لیب ٹیسٹ میں زیادہ بوجھ پر فون 43 ڈگری سے زیادہ گرم ہوا۔",
-"buy_ur":"آپ کو لمبی اپ ڈیٹس والا سام سنگ چاہیے اور 5G ضروری نہیں۔","avoid_ur":"آپ کو 5G یا لمبی بیٹری چاہیے۔",
-"sources":["https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html","https://www.whatmobile.com.pk/Samsung_Galaxy-A18","https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18"]},
-{"id":"galaxy-a26","name":"Samsung Galaxy A26 5G","variant":"8GB + 256GB","list_price":94999,"shop_price":87999,"stock":"discontinued","net":"5G","bands5g":"n40, n41, n78 confirmed","updates":"6 Android upgrades, 6 years security","battery":"5000 mAh","owner_reviews":10,
-"pros_en":["5G bands match Pakistan's auctioned bands","IP67 water protection"],"cons_en":["Older chip (Exynos 1380)","Only 25W charging"],
-"issues_en":"Some owners report battery drain (4 of 10 Samsung Pakistan reviews) and heating (2 of 10). Samsung forum posts say the same. The sample is too small to call it common.",
-"buy_en":"You find a sealed one with official warranty.","avoid_en":"You use the phone heavily all day.",
-"pros_ur":["5G بینڈز پاکستان میں نیلام ہونے والے بینڈز سے ملتے ہیں","پانی سے بچاؤ (IP67)"],"cons_ur":["پرانا پروسیسر (Exynos 1380)","صرف 25W چارجنگ"],
-"issues_ur":"کچھ خریداروں نے بیٹری جلد ختم ہونے (10 میں سے 4) اور گرم ہونے (10 میں سے 2) کی شکایت کی۔ رائے کم ہے، اس لیے اسے عام مسئلہ نہیں کہہ سکتے۔",
-"buy_ur":"آفیشل وارنٹی والا سیل بند فون مل جائے۔","avoid_ur":"آپ سارا دن فون بہت زیادہ استعمال کرتے ہیں۔",
-"sources":["https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/","https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g","https://www.whatmobile.com.pk/Samsung_Galaxy-A26"]},
-{"id":"redmi-note-15-pro","name":"Xiaomi Redmi Note 15 Pro","variant":"8GB + 256GB","list_price":100999,"shop_price":90995,"stock":"in stock","net":"4G","bands5g":null,"updates":"Until 2032 (Notebookcheck)","battery":"6500 mAh","owner_reviews":0,
-"pros_en":["Very good battery life","Bright 120Hz AMOLED screen"],"cons_en":["No 5G","Camera only average in Notebookcheck's review, despite 200MP"],
-"issues_en":"Ads inside system apps, reported by Notebookcheck. Not enough owner reports yet for other issues.",
-"buy_en":"Battery life matters more to you than 5G.","avoid_en":"You want 5G or a phone without ads.",
-"pros_ur":["بہت اچھی بیٹری","روشن 120Hz AMOLED اسکرین"],"cons_ur":["5G نہیں ہے","200MP کے باوجود Notebookcheck کے مطابق کیمرا اوسط درجے کا ہے"],
-"issues_ur":"Notebookcheck کے مطابق فون کی اپنی ایپس میں اشتہار آتے ہیں۔ دوسرے مسائل کے بارے میں ابھی خریداروں کی رائے کافی نہیں۔",
-"buy_ur":"آپ کے لیے 5G سے زیادہ بیٹری اہم ہے۔","avoid_ur":"آپ کو 5G یا اشتہار کے بغیر فون چاہیے۔",
-"sources":["https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html","https://www.mi.com/global/product/redmi-note-15-pro/specs/","https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro","https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro"]},
-{"id":"vivo-v80-lite","name":"vivo V80 Lite 5G","variant":"8GB + 128GB","list_price":124999,"shop_price":111495,"stock":"in stock","net":"5G","bands5g":"n40, n41, n78 confirmed","updates":"3 Android upgrades, 5 years security","battery":"7050 mAh","owner_reviews":0,
-"pros_en":["Big 7050 mAh battery","Strong water protection (IP68/IP69)"],"cons_en":["No ultra-wide camera","No memory card slot"],
-"issues_en":"Not enough owner reports yet. Shop reviews only talk about delivery.",
-"buy_en":"You want 5G and a big battery.","avoid_en":"You take many group or wide photos.",
-"pros_ur":["بڑی 7050 mAh بیٹری","پانی سے مضبوط بچاؤ (IP68/IP69)"],"cons_ur":["الٹرا وائیڈ کیمرا نہیں ہے","میموری کارڈ کی جگہ نہیں"],
-"issues_ur":"ابھی خریداروں کی رائے کافی نہیں ملی۔ دکان کے ریویوز میں صرف ڈیلیوری کی بات ہے۔",
-"buy_ur":"آپ کو 5G اور بڑی بیٹری چاہیے۔","avoid_ur":"آپ گروپ یا وسیع منظر کی تصویریں زیادہ لیتے ہیں۔",
-"sources":["https://www.vivo.com/pk/products/param/v80-lite-5g","https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g","https://www.whatmobile.com.pk/Vivo_V80-Lite","https://www.gsmarena.com/vivo_v80_lite_5g-14863.php"]},
-{"id":"infinix-note-60-pro","name":"Infinix Note 60 Pro","variant":"8GB + 256GB","list_price":140999,"shop_price":80999,"stock":"discontinued","net":"5G","bands5g":"Not found","updates":"3 Android upgrades, 5 years security","battery":"6500 mAh","owner_reviews":0,
-"pros_en":["Very fast 90W charging","Smooth 144Hz AMOLED screen"],"cons_en":["Only basic water protection (IP64)","No memory card slot"],
-"issues_en":"Not enough owner reports yet.",
-"buy_en":"You want very fast charging and a smooth screen.","avoid_en":"You want a light phone or strong water protection.",
-"pros_ur":["بہت تیز 90W چارجنگ","ہموار 144Hz AMOLED اسکرین"],"cons_ur":["پانی سے صرف معمولی بچاؤ (IP64)","میموری کارڈ کی جگہ نہیں"],
-"issues_ur":"ابھی خریداروں کی رائے کافی نہیں ملی۔",
-"buy_ur":"آپ کو بہت تیز چارجنگ اور ہموار اسکرین چاہیے۔","avoid_ur":"آپ کو ہلکا فون یا پانی سے مضبوط بچاؤ چاہیے۔",
-"sources":["https://www.whatmobile.com.pk/Infinix_Note-60-Pro","https://mobilepricepakistan.pk/pakistan-mobile-price-index/","https://priceoye.pk/mobiles/infinix/infinix-note-60-pro","https://www.gsmarena.com/infinix_note_60_pro-review-2962.php","https://www.notebookcheck.net/Infinix-Note-60-Pro.1256147.0.html"]},
-{"id":"galaxy-a57","name":"Samsung Galaxy A57 5G","variant":"8GB + 256GB","list_price":179999,"shop_price":155995,"brand_store_price":153999,"stock":"in stock","net":"5G","bands5g":"n40, n41, n78 confirmed","updates":"6 Android upgrades, 6 years security","battery":"5000 mAh","owner_reviews":14,
-"pros_en":["6 years of updates","IP68 water protection and a slim body"],"cons_en":["Several buyers call it overpriced","No memory card slot"],
-"issues_en":"No common issue found. Only 14 buyer reviews so far; the main complaint is price.",
-"buy_en":"You will keep the phone for 5 or more years.","avoid_en":"You already own a Galaxy A56, or want the most power for your money.",
-"pros_ur":["6 سال تک اپ ڈیٹس","پانی سے بچاؤ (IP68) اور پتلا ڈیزائن"],"cons_ur":["کئی خریدار اسے مہنگا کہتے ہیں","میموری کارڈ کی جگہ نہیں"],
-"issues_ur":"کوئی عام مسئلہ نہیں ملا۔ ابھی صرف 14 خریداروں کی رائے ملی ہے، اور زیادہ شکایت قیمت کی ہے۔",
-"buy_ur":"آپ فون پانچ سال یا اس سے زیادہ چلانا چاہتے ہیں۔","avoid_ur":"آپ کے پاس پہلے سے Galaxy A56 ہے، یا کم قیمت میں زیادہ طاقت چاہیے۔",
-"sources":["https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/","https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g","https://www.whatmobile.com.pk/Samsung_Galaxy-A57"]}
-]}
+{
+ "checked": "2026-12-24",
+ "phones": [
+  {
+   "id": "redmi-14c",
+   "name": "Xiaomi Redmi 14C",
+   "variant": "4GB + 128GB",
+   "list_price": 26999,
+   "shop_price": 29999,
+   "stock": "discontinued",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Until 2028 (Notebookcheck)",
+   "battery": "5160 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Large 6.88-inch screen",
+    "Separate memory card slot"
+   ],
+   "cons_en": [
+    "Slow storage type (eMMC 5.1)",
+    "No 5G"
+   ],
+   "issues_en": "No issue has reached the 5-owner limit yet. See the user reports.",
+   "buy_en": "You only need calls, WhatsApp and YouTube, and you find a sealed one.",
+   "avoid_en": "You want a phone for 3 or more years.",
+   "pros_ur": [
+    "بڑی 6.88 انچ اسکرین",
+    "میموری کارڈ کی الگ جگہ"
+   ],
+   "cons_ur": [
+    "اسٹوریج کی رفتار سست (eMMC 5.1)",
+    "5G نہیں ہے"
+   ],
+   "issues_ur": "ابھی کوئی مسئلہ 5 خریداروں کی حد تک نہیں پہنچا۔ نیچے صارفین کی شکایات دیکھیں۔",
+   "buy_ur": "صرف کال، واٹس ایپ اور یوٹیوب چاہیے، اور سیل بند فون مل جائے۔",
+   "avoid_ur": "فون تین سال یا اس سے زیادہ چلانا ہو۔",
+   "sources": [
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+    "https://www.mi.com/uk/support/faq/details/KA-454961/",
+    "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not stated by Xiaomi",
+    "ip": "Not found",
+    "camera_en": "Good for the price in the lab review. Lab score 55%",
+    "camera_ur": "لیب ریویو کے مطابق قیمت کے لحاظ سے اچھا۔ لیب اسکور 55%",
+    "battery_time_en": "16 h 16 min of web browsing (lab)",
+    "battery_time_ur": "ویب براؤزنگ پر 16 گھنٹے 16 منٹ (لیب)",
+    "heat_en": "Up to 42.6°C under full load (lab)",
+    "heat_ur": "زیادہ بوجھ پر 42.6 ڈگری تک (لیب)",
+    "budget_en": "Budget-friendly, but discontinued",
+    "budget_ur": "کم بجٹ کے لیے اچھا، مگر اب بند ہو چکا ہے"
+   },
+   "reports_en": [
+    "Slow or hanging: 4 owners on WhatMobile. The lab review also calls the chip and storage slow. One more owner, on a second site, would make it a common issue.",
+    "Battery ends early: 1 owner"
+   ],
+   "reports_ur": [
+    "سست چلنا یا ہینگ ہونا: واٹ موبائل پر 4 خریدار۔ لیب ریویو بھی پروسیسر اور اسٹوریج کو سست کہتا ہے۔ کسی دوسری ویب سائٹ پر ایک اور شکایت ملنے پر یہ عام مسئلہ مانا جائے گا۔",
+    "بیٹری جلد ختم: 1 خریدار"
+   ]
+  },
+  {
+   "id": "galaxy-a07",
+   "name": "Samsung Galaxy A07",
+   "variant": "4GB + 64GB",
+   "list_price": 47999,
+   "shop_price": 37495,
+   "stock": "in stock",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "6 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "owner_reviews": 62,
+   "pros_en": [
+    "6 years of updates, rare at this price",
+    "Good chip for the price (Helio G99)"
+   ],
+   "cons_en": [
+    "No 5G",
+    "Only 64GB storage, about 45GB free"
+   ],
+   "issues_en": "COMMON: the touch screen freezes. 26 of 62 separate buyer reviews on Samsung Pakistan's site report it, and 14 of those 26 mention a software update. 7 more owners report hanging or touch problems on WhatMobile. Android Authority and SammyFans also reported it. Some owners say it continued after One UI 9.",
+   "buy_en": "Wait until Samsung confirms a fix.",
+   "avoid_en": "You need a phone you can fully trust today.",
+   "pros_ur": [
+    "6 سال تک اپ ڈیٹس، جو اس قیمت میں کم ملتی ہیں",
+    "قیمت کے لحاظ سے اچھا پروسیسر (Helio G99)"
+   ],
+   "cons_ur": [
+    "5G نہیں ہے",
+    "صرف 64GB اسٹوریج، جس میں تقریباً 45GB خالی ملتی ہے"
+   ],
+   "issues_ur": "عام مسئلہ: ٹچ اسکرین جام ہو جاتی ہے۔ سام سنگ پاکستان کی ویب سائٹ پر 62 الگ خریداروں میں سے 26 نے یہ شکایت کی، اور ان میں سے 14 نے سافٹ ویئر اپ ڈیٹ کا ذکر کیا۔ واٹ موبائل پر 7 اور خریداروں نے بھی ہینگ یا ٹچ کی شکایت کی۔ کچھ لوگوں کے مطابق One UI 9 کے بعد بھی مسئلہ باقی ہے۔",
+   "buy_ur": "ابھی انتظار کریں، جب تک سام سنگ اس کا حل نہ بتائے۔",
+   "avoid_ur": "آپ کو آج ہی پورے بھروسے والا فون چاہیے۔",
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+    "https://androidauthority.com/galaxy-a07-one-ui-8-5-lag-touchscreen-issues-3709684",
+    "https://www.sammyfans.com/2026/09/10/samsung-galaxy-a07-owners-unhappy-with-one-ui-8-5-performance/",
+    "https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883p3.php"
+   ],
+   "quick": {
+    "screen": "PLS LCD (IPS type), HD+, 90Hz",
+    "glass": "Not stated by Samsung",
+    "ip": "IP54 (light splashes)",
+    "camera_en": "Basic: usable main camera, no wide lens",
+    "camera_ur": "بنیادی: مین کیمرا گزارے لائق، وائیڈ لینس نہیں",
+    "battery_time_en": "12 h 44 min mixed use (GSMArena test)",
+    "battery_time_ur": "ملے جلے استعمال میں 12 گھنٹے 44 منٹ (GSMArena ٹیسٹ)",
+    "heat_en": "Stayed warm, not hot, in GSMArena's test. 2 owners report heating",
+    "heat_ur": "GSMArena کے ٹیسٹ میں ہلکا گرم رہا۔ 2 خریداروں نے گرم ہونے کی شکایت کی",
+    "budget_en": "Budget-friendly price, but wait for the screen fix",
+    "budget_ur": "قیمت کم ہے، مگر اسکرین کا مسئلہ حل ہونے تک انتظار کریں"
+   },
+   "reports_en": [
+    "Touch freezing or hanging: 26 buyers on Samsung Pakistan and 7 owners on WhatMobile",
+    "Battery ends early: 2 owners on WhatMobile",
+    "Weak or dropping WiFi: 2 owners on WhatMobile"
+   ],
+   "reports_ur": [
+    "ٹچ جام ہونا یا فون ہینگ ہونا: سام سنگ پاکستان پر 26 خریدار اور واٹ موبائل پر 7 خریدار",
+    "بیٹری جلد ختم: واٹ موبائل پر 2 خریدار",
+    "وائی فائی کمزور یا بار بار بند: واٹ موبائل پر 2 خریدار"
+   ]
+  },
+  {
+   "id": "spark-40",
+   "name": "Tecno Spark 40",
+   "variant": "6GB + 128GB",
+   "list_price": 43999,
+   "shop_price": 49999,
+   "stock": "out of stock",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5200 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Fast 45W charging",
+    "Smooth 120Hz screen"
+   ],
+   "cons_en": [
+    "Older chip (Helio G81)",
+    "No 5G"
+   ],
+   "issues_en": "Single reports of battery drain and heating while gaming. Not enough to call it common.",
+   "buy_en": "Fast charging matters most to you.",
+   "avoid_en": "You play heavy games.",
+   "pros_ur": [
+    "45W تیز چارجنگ",
+    "ہموار 120Hz اسکرین"
+   ],
+   "cons_ur": [
+    "پرانا پروسیسر (Helio G81)",
+    "5G نہیں ہے"
+   ],
+   "issues_ur": "بیٹری جلد ختم ہونے اور گیم کے دوران گرم ہونے کی اکا دکا شکایات ملیں۔ یہ عام مسئلہ کہنے کے لیے کافی نہیں۔",
+   "buy_ur": "آپ کے لیے تیز چارجنگ سب سے اہم ہے۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں۔",
+   "sources": [
+    "https://www.whatmobile.com.pk/Tecno_Spark-40",
+    "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+    "https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "No independent test found",
+    "camera_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "battery_time_en": "No independent test found",
+    "battery_time_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test. 2 owners report heating",
+    "heat_ur": "لیب ٹیسٹ نہیں ملا۔ 2 خریداروں نے گرم ہونے کی شکایت کی",
+    "budget_en": "Budget range, but out of stock",
+    "budget_ur": "کم بجٹ والا، مگر اسٹاک میں نہیں"
+   },
+   "reports_en": [
+    "Heating: 1 owner on WhatMobile, 1 on GSMArena",
+    "Battery ends early: 1 owner on WhatMobile, 1 on GSMArena. 2 others say battery is good",
+    "Low sound with earphones: 1 owner"
+   ],
+   "reports_ur": [
+    "گرم ہونا: واٹ موبائل پر 1، GSMArena پر 1 خریدار",
+    "بیٹری جلد ختم: واٹ موبائل پر 1، GSMArena پر 1 خریدار۔ 2 اور لوگ بیٹری کو اچھا کہتے ہیں",
+    "ایئرفون میں آواز کم: 1 خریدار"
+   ]
+  },
+  {
+   "id": "itel-city-300i",
+   "name": "itel City 300i 5G",
+   "variant": "6GB + 128GB",
+   "list_price": 47999,
+   "shop_price": 49995,
+   "stock": "in stock",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "5000 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Lowest-priced official 5G phone in the price index we checked",
+    "IP65 splash protection"
+   ],
+   "cons_en": [
+    "HD+ screen, not Full HD",
+    "Slow 18W charging"
+   ],
+   "issues_en": "Not enough owner reports yet. It launched on 10 December 2026. Watch the slow charging reports.",
+   "buy_en": "You want 5G at the lowest price.",
+   "avoid_en": "You want a sharp screen or proven long life.",
+   "pros_ur": [
+    "ہماری دیکھی گئی فہرست میں سب سے سستا آفیشل 5G فون",
+    "پانی کے چھینٹوں سے بچاؤ (IP65)"
+   ],
+   "cons_ur": [
+    "اسکرین HD+ ہے، فل HD نہیں",
+    "چارجنگ سست ہے (18W)"
+   ],
+   "issues_ur": "ابھی خریداروں کی رائے کافی نہیں ملی۔ یہ فون 10 دسمبر 2026 کو آیا ہے۔ سست چارجنگ کی شکایات پر نظر رکھیں۔",
+   "buy_ur": "آپ کو کم سے کم قیمت میں 5G چاہیے۔",
+   "avoid_ur": "آپ کو صاف اسکرین یا لمبے عرصے کا آزمایا ہوا فون چاہیے۔",
+   "sources": [
+    "https://mobilepricepakistan.pk/itel-city-300i-5g/",
+    "https://www.whatmobile.com.pk/itel_City-300i",
+    "https://priceoye.pk/mobiles/itel/city-300i-5g"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "No test found. Owners disagree: 1 likes it, 1 does not",
+    "camera_ur": "ٹیسٹ نہیں ملا۔ ایک خریدار کو پسند، ایک کو ناپسند",
+    "battery_time_en": "No independent test found",
+    "battery_time_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "heat_en": "No independent test found",
+    "heat_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "budget_en": "Budget-friendly for a 5G phone",
+    "budget_ur": "5G فون کے لحاظ سے کم قیمت"
+   },
+   "reports_en": [
+    "Slow charging: 3 owners on WhatMobile. 2 of them say about 3.5 hours",
+    "Slow internet and slow app opening: 2 owners"
+   ],
+   "reports_ur": [
+    "سست چارجنگ: واٹ موبائل پر 3 خریدار۔ ان میں سے 2 کے مطابق تقریباً ساڑھے 3 گھنٹے",
+    "انٹرنیٹ اور ایپس سست: 2 خریدار"
+   ]
+  },
+  {
+   "id": "galaxy-a18",
+   "name": "Samsung Galaxy A18",
+   "variant": "8GB + 128GB",
+   "list_price": 99999,
+   "shop_price": 93495,
+   "stock": "1 left",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "6 years",
+   "battery": "5000 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Bright AMOLED screen",
+    "6 years of updates"
+   ],
+   "cons_en": [
+    "No 5G at about Rs 100,000",
+    "Battery life below average in Notebookcheck's test"
+   ],
+   "issues_en": "Not enough owner reports yet. In a lab load test the body passed 43°C.",
+   "buy_en": "You want a Samsung with long updates and do not need 5G.",
+   "avoid_en": "You want 5G or long battery life.",
+   "pros_ur": [
+    "روشن AMOLED اسکرین",
+    "6 سال تک اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "تقریباً ایک لاکھ روپے میں بھی 5G نہیں",
+    "Notebookcheck کے ٹیسٹ میں بیٹری اوسط سے کم رہی"
+   ],
+   "issues_ur": "ابھی خریداروں کی رائے کافی نہیں ملی۔ لیب ٹیسٹ میں زیادہ بوجھ پر فون 43 ڈگری سے زیادہ گرم ہوا۔",
+   "buy_ur": "آپ کو لمبی اپ ڈیٹس والا سام سنگ چاہیے اور 5G ضروری نہیں۔",
+   "avoid_ur": "آپ کو 5G یا لمبی بیٹری چاہیے۔",
+   "sources": [
+    "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 90Hz",
+    "glass": "Gorilla Glass 3 (older type)",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Average, with a wide lens. Lab score 52%",
+    "camera_ur": "اوسط، وائیڈ لینس کے ساتھ۔ لیب اسکور 52%",
+    "battery_time_en": "13 h 21 min of web browsing (lab). Below average",
+    "battery_time_ur": "ویب براؤزنگ پر 13 گھنٹے 21 منٹ (لیب)۔ اوسط سے کم",
+    "heat_en": "Up to 43.8°C under full load (lab)",
+    "heat_ur": "زیادہ بوجھ پر 43.8 ڈگری تک (لیب)",
+    "budget_en": "Expensive for what it offers",
+    "budget_ur": "خوبیوں کے لحاظ سے مہنگا"
+   },
+   "reports_en": [
+    "Price too high: 7 people on WhatMobile (opinions, not faults)"
+   ],
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر 7 لوگ (رائے ہے، خرابی نہیں)"
+   ]
+  },
+  {
+   "id": "galaxy-a26",
+   "name": "Samsung Galaxy A26 5G",
+   "variant": "8GB + 256GB",
+   "list_price": 94999,
+   "shop_price": 87999,
+   "stock": "discontinued",
+   "net": "5G",
+   "bands5g": "n40, n41, n78 confirmed",
+   "updates": "6 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "owner_reviews": 10,
+   "pros_en": [
+    "5G bands match Pakistan's auctioned bands",
+    "IP67 water protection"
+   ],
+   "cons_en": [
+    "Older chip (Exynos 1380)",
+    "Only 25W charging"
+   ],
+   "issues_en": "COMMON (proposed): battery drains fast, often with heating. 4 of 10 Samsung Pakistan reviews report battery drain, Samsung forum posts say the same, and PhoneArena measured below-average battery life. I read the forum posts only as search summaries, so please check them first.",
+   "buy_en": "You find a sealed one with official warranty.",
+   "avoid_en": "You use the phone heavily all day.",
+   "pros_ur": [
+    "5G بینڈز پاکستان میں نیلام ہونے والے بینڈز سے ملتے ہیں",
+    "پانی سے بچاؤ (IP67)"
+   ],
+   "cons_ur": [
+    "پرانا پروسیسر (Exynos 1380)",
+    "صرف 25W چارجنگ"
+   ],
+   "issues_ur": "عام مسئلہ (تجویز): بیٹری جلد ختم ہوتی ہے، اور اکثر فون گرم بھی ہوتا ہے۔ سام سنگ پاکستان کے 10 میں سے 4 ریویوز میں بیٹری کی شکایت ہے، سام سنگ فورم پر بھی یہی بات ملی، اور PhoneArena کے ٹیسٹ میں بیٹری اوسط سے کم رہی۔ فورم پوسٹس صرف تلاش کے خلاصے سے دیکھی گئیں، اس لیے پہلے جانچ ضروری ہے۔",
+   "buy_ur": "آفیشل وارنٹی والا سیل بند فون مل جائے۔",
+   "avoid_ur": "آپ سارا دن فون بہت زیادہ استعمال کرتے ہیں۔",
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+    "https://www.phonearena.com/reviews/samsung-galaxy-a26-review_id7069",
+    "https://r2.community.samsung.com/t5/Galaxy-A/Battery-draining-on-Samsung-a26-5G/td-p/21012015",
+    "https://r2.community.samsung.com/t5/Galaxy-A/One-ui-7-issues-on-A26-5g-global-version/td-p/19366001"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus+",
+    "ip": "IP67 (short time under water)",
+    "camera_en": "Average main camera in reviews. 1 owner calls the selfie camera weak",
+    "camera_ur": "ریویوز میں مین کیمرا اوسط۔ ایک خریدار نے سیلفی کیمرا کمزور کہا",
+    "battery_time_en": "Below average: 5 h 21 min, average of tested phones 7 h 27 min (PhoneArena)",
+    "battery_time_ur": "اوسط سے کم: 5 گھنٹے 21 منٹ، ٹیسٹ کیے گئے فونز کی اوسط 7 گھنٹے 27 منٹ (PhoneArena)",
+    "heat_en": "No lab test. Several owners report heating",
+    "heat_ur": "لیب ٹیسٹ نہیں ملا۔ کئی خریداروں نے گرم ہونے کی شکایت کی",
+    "budget_en": "Fair price for 5G and strong glass, but discontinued",
+    "budget_ur": "5G اور مضبوط شیشے کے لحاظ سے مناسب قیمت، مگر اب بند ہو چکا ہے"
+   },
+   "reports_en": [
+    "Battery drain: 4 of 10 buyers on Samsung Pakistan, plus at least 2 posts on the Samsung forum",
+    "Heating: 2 buyers on Samsung Pakistan, plus forum posts",
+    "Lag: 3 buyers on Samsung Pakistan",
+    "Restarts by itself: 1 owner on WhatMobile. 4 others there are happy"
+   ],
+   "reports_ur": [
+    "بیٹری جلد ختم: سام سنگ پاکستان پر 10 میں سے 4 خریدار، اور سام سنگ فورم پر کم از کم 2 پوسٹس",
+    "گرم ہونا: سام سنگ پاکستان پر 2 خریدار، اور فورم پوسٹس",
+    "سست چلنا: سام سنگ پاکستان پر 3 خریدار",
+    "خود بخود ری اسٹارٹ: واٹ موبائل پر 1 خریدار۔ وہاں 4 اور لوگ خوش ہیں"
+   ]
+  },
+  {
+   "id": "redmi-note-15-pro",
+   "name": "Xiaomi Redmi Note 15 Pro",
+   "variant": "8GB + 256GB",
+   "list_price": 100999,
+   "shop_price": 90995,
+   "stock": "in stock",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Until 2032 (Notebookcheck)",
+   "battery": "6500 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Very good battery life",
+    "Bright 120Hz AMOLED screen"
+   ],
+   "cons_en": [
+    "No 5G",
+    "Camera only average in Notebookcheck's review, despite 200MP"
+   ],
+   "issues_en": "Ads inside system apps, reported by Notebookcheck. Not enough owner reports yet for other issues.",
+   "buy_en": "Battery life matters more to you than 5G.",
+   "avoid_en": "You want 5G or a phone without ads.",
+   "pros_ur": [
+    "بہت اچھی بیٹری",
+    "روشن 120Hz AMOLED اسکرین"
+   ],
+   "cons_ur": [
+    "5G نہیں ہے",
+    "200MP کے باوجود Notebookcheck کے مطابق کیمرا اوسط درجے کا ہے"
+   ],
+   "issues_ur": "Notebookcheck کے مطابق فون کی اپنی ایپس میں اشتہار آتے ہیں۔ دوسرے مسائل کے بارے میں ابھی خریداروں کی رائے کافی نہیں۔",
+   "buy_ur": "آپ کے لیے 5G سے زیادہ بیٹری اہم ہے۔",
+   "avoid_ur": "آپ کو 5G یا اشتہار کے بغیر فون چاہیے۔",
+   "sources": [
+    "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+    "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus 2",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "Average despite 200MP. Lab score 64%",
+    "camera_ur": "200MP کے باوجود اوسط۔ لیب اسکور 64%",
+    "battery_time_en": "20 h 19 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 20 گھنٹے 19 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 38.1°C under full load (lab). Cool",
+    "heat_ur": "زیادہ بوجھ پر 38.1 ڈگری تک (لیب)۔ ٹھنڈا رہتا ہے",
+    "budget_en": "Fair at the shop price, but no 5G",
+    "budget_ur": "دکان کی قیمت پر مناسب، مگر 5G نہیں"
+   },
+   "reports_en": [
+    "Battery drain, heating and restarts: 1 owner on WhatMobile. The lab test found the opposite for battery and heat",
+    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+   ],
+   "reports_ur": [
+    "بیٹری جلد ختم، گرم ہونا اور ری اسٹارٹ: واٹ موبائل پر 1 خریدار۔ لیب ٹیسٹ میں بیٹری اور گرمی کا نتیجہ اس کے برعکس تھا",
+    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+   ]
+  },
+  {
+   "id": "vivo-v80-lite",
+   "name": "vivo V80 Lite 5G",
+   "variant": "8GB + 128GB",
+   "list_price": 124999,
+   "shop_price": 111495,
+   "stock": "in stock",
+   "net": "5G",
+   "bands5g": "n40, n41, n78 confirmed",
+   "updates": "3 Android upgrades, 5 years security",
+   "battery": "7050 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Big 7050 mAh battery",
+    "Strong water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "No ultra-wide camera",
+    "No memory card slot"
+   ],
+   "issues_en": "Not enough owner reports yet. Shop reviews only talk about delivery.",
+   "buy_en": "You want 5G and a big battery.",
+   "avoid_en": "You take many group or wide photos.",
+   "pros_ur": [
+    "بڑی 7050 mAh بیٹری",
+    "پانی سے مضبوط بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "الٹرا وائیڈ کیمرا نہیں ہے",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی خریداروں کی رائے کافی نہیں ملی۔ دکان کے ریویوز میں صرف ڈیلیوری کی بات ہے۔",
+   "buy_ur": "آپ کو 5G اور بڑی بیٹری چاہیے۔",
+   "avoid_ur": "آپ گروپ یا وسیع منظر کی تصویریں زیادہ لیتے ہیں۔",
+   "sources": [
+    "https://www.vivo.com/pk/products/param/v80-lite-5g",
+    "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+    "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+    "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "One useful rear camera. No wide lens and no steady-shot lens (OIS)",
+    "camera_ur": "پیچھے ایک ہی کارآمد کیمرا۔ وائیڈ لینس اور OIS نہیں",
+    "battery_time_en": "No independent test found",
+    "battery_time_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "heat_en": "No independent test found",
+    "heat_ur": "کوئی آزاد ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for what it offers",
+    "budget_ur": "خوبیوں کے لحاظ سے مہنگا"
+   },
+   "reports_en": [
+    "Price too high: at least 15 people on WhatMobile (opinions, not faults)"
+   ],
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر کم از کم 15 لوگ (رائے ہے، خرابی نہیں)"
+   ]
+  },
+  {
+   "id": "infinix-note-60-pro",
+   "name": "Infinix Note 60 Pro",
+   "variant": "8GB + 256GB",
+   "list_price": 140999,
+   "shop_price": 80999,
+   "stock": "discontinued",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades, 5 years security",
+   "battery": "6500 mAh",
+   "owner_reviews": 0,
+   "pros_en": [
+    "Very fast 90W charging",
+    "Smooth 144Hz AMOLED screen"
+   ],
+   "cons_en": [
+    "Only basic water protection (IP64)",
+    "No memory card slot"
+   ],
+   "issues_en": "Not enough owner reports yet.",
+   "buy_en": "You want very fast charging and a smooth screen.",
+   "avoid_en": "You want a light phone or strong water protection.",
+   "pros_ur": [
+    "بہت تیز 90W چارجنگ",
+    "ہموار 144Hz AMOLED اسکرین"
+   ],
+   "cons_ur": [
+    "پانی سے صرف معمولی بچاؤ (IP64)",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی خریداروں کی رائے کافی نہیں ملی۔",
+   "buy_ur": "آپ کو بہت تیز چارجنگ اور ہموار اسکرین چاہیے۔",
+   "avoid_ur": "آپ کو ہلکا فون یا پانی سے مضبوط بچاؤ چاہیے۔",
+   "sources": [
+    "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+    "https://mobilepricepakistan.pk/pakistan-mobile-price-index/",
+    "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+    "https://www.gsmarena.com/infinix_note_60_pro-review-2962.php",
+    "https://www.notebookcheck.net/Infinix-Note-60-Pro.1256147.0.html",
+    "https://m.gsmarena.com/infinix_note_60_pro-review-2962p3.php",
+    "https://www.mysmartprice.com/performance-test/infinix-note-60-pro-5g-620803",
+    "https://www.theweek.in/review/gadgets/2026/05/13/infinix-note-60-pro-review.amp.html"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Good main camera, average wide lens in reviews",
+    "camera_ur": "ریویوز میں مین کیمرا اچھا، وائیڈ لینس اوسط",
+    "battery_time_en": "16 h 6 min mixed use (GSMArena test)",
+    "battery_time_ur": "ملے جلے استعمال میں 16 گھنٹے 6 منٹ (GSMArena ٹیسٹ)",
+    "heat_en": "No lab figure. One reviewer saw no heating while charging",
+    "heat_ur": "لیب کا نتیجہ نہیں ملا۔ ایک ریویو میں چارجنگ کے دوران گرم نہیں ہوا",
+    "budget_en": "Good at the old shop price, expensive at the list price",
+    "budget_ur": "پرانی دکان والی قیمت پر اچھا، لسٹ قیمت پر مہنگا"
+   },
+   "reports_en": [
+    "Battery drops faster: 1 owner on WhatMobile. 3 others there are happy"
+   ],
+   "reports_ur": [
+    "بیٹری تیزی سے گرتی ہے: واٹ موبائل پر 1 خریدار۔ وہاں 3 اور لوگ خوش ہیں"
+   ]
+  },
+  {
+   "id": "galaxy-a57",
+   "name": "Samsung Galaxy A57 5G",
+   "variant": "8GB + 256GB",
+   "list_price": 179999,
+   "shop_price": 155995,
+   "brand_store_price": 153999,
+   "stock": "in stock",
+   "net": "5G",
+   "bands5g": "n40, n41, n78 confirmed",
+   "updates": "6 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "owner_reviews": 14,
+   "pros_en": [
+    "6 years of updates",
+    "IP68 water protection and a slim body"
+   ],
+   "cons_en": [
+    "Gets hot under heavy load: 47.8°C in a lab test",
+    "Several buyers call it overpriced",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Only 14 buyer reviews so far; the main complaint is price.",
+   "buy_en": "You will keep the phone for 5 or more years.",
+   "avoid_en": "You play heavy games for long, or already own a Galaxy A56.",
+   "pros_ur": [
+    "6 سال تک اپ ڈیٹس",
+    "پانی سے بچاؤ (IP68) اور پتلا ڈیزائن"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر گرم ہوتا ہے: لیب ٹیسٹ میں 47.8 ڈگری",
+    "کئی خریدار اسے مہنگا کہتے ہیں",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی صرف 14 خریداروں کی رائے ملی ہے، اور زیادہ شکایت قیمت کی ہے۔",
+   "buy_ur": "آپ فون پانچ سال یا اس سے زیادہ چلانا چاہتے ہیں۔",
+   "avoid_ur": "آپ دیر تک بھاری گیمز کھیلتے ہیں، یا آپ کے پاس پہلے سے Galaxy A56 ہے۔",
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+    "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus+",
+    "ip": "IP68 (under water)",
+    "camera_en": "Good for daily photos, no zoom lens. Lab score 75%, best tested here",
+    "camera_ur": "روزمرہ تصویروں کے لیے اچھا، زوم لینس نہیں۔ لیب اسکور 75%، اس فہرست میں سب سے بہتر",
+    "battery_time_en": "14 h 54 min of web browsing (lab). Shorter than the A56",
+    "battery_time_ur": "ویب براؤزنگ پر 14 گھنٹے 54 منٹ (لیب)۔ A56 سے کم",
+    "heat_en": "Up to 47.8°C under full load (lab). Hottest tested here",
+    "heat_ur": "زیادہ بوجھ پر 47.8 ڈگری تک (لیب)۔ اس فہرست میں سب سے زیادہ گرم",
+    "budget_en": "Expensive. Best only if you keep it for years",
+    "budget_ur": "مہنگا۔ صرف لمبے عرصے کے لیے بہتر"
+   },
+   "reports_en": [
+    "Price too high: about 5 buyers on Samsung Pakistan",
+    "Banking app fails at the face check: 1 buyer",
+    "Battery shorter than the A56: 1 buyer. 1 owner on WhatMobile calls battery time very good"
+   ],
+   "reports_ur": [
+    "قیمت زیادہ: سام سنگ پاکستان پر تقریباً 5 خریدار",
+    "بینک ایپ چہرے کی تصدیق پر رک جاتی ہے: 1 خریدار",
+    "بیٹری A56 سے کم: 1 خریدار۔ واٹ موبائل پر 1 خریدار بیٹری کو بہت اچھا کہتا ہے"
+   ]
+  }
+ ]
+}
