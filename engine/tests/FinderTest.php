@@ -1,0 +1,93 @@
+<?php
+declare(strict_types=1);
+
+namespace PhoneAdvisor\Tests;
+
+use PhoneAdvisor\Finder;
+use PHPUnit\Framework\Attributes\DataProvider;
+use PHPUnit\Framework\TestCase;
+
+final class FinderTest extends TestCase
+{
+    private static function find(array $phones, array $wants = []): array
+    {
+        return Finder::find($phones, $wants + ['budget' => 200000, 'need' => 'battery'], new \DateTimeImmutable('2026-12-24'));
+    }
+
+    public function testNothingFits(): void
+    {
+        self::assertSame(['best' => [], 'cheaper' => [], 'longest' => []], self::find([Make::phone('a')], ['budget' => 1000]));
+    }
+
+    public function testOnePhoneFillsOnlyBestMatch(): void
+    {
+        self::assertSame(['best' => ['a'], 'cheaper' => [], 'longest' => []], self::find([Make::phone('a')]));
+    }
+
+    public function testThreePerGroupAndNoRepeats(): void
+    {
+        $phones = [];
+        for ($i = 0; $i < 12; $i++) {
+            $phones[] = Make::phone("p$i", ['updates_until' => 2031, 'wifi_hours' => 22 - $i, 'charge_watts' => 90 - $i * 7, 'shop_price' => 150000 - $i * 10000]);
+        }
+        $result = self::find($phones);
+        self::assertSame([3, 3, 3], array_map(count(...), array_values($result)));
+        self::assertCount(9, array_unique(array_merge(...array_values($result))));
+    }
+
+    public function testCheaperMeansFifteenPercentLess(): void
+    {
+        $strong = fn (string $id, int $price, int $hours) => Make::phone($id, ['shop_price' => $price, 'list_price' => $price, 'wifi_hours' => $hours, 'updates_until' => 2031]);
+        $result = self::find([$strong('top', 100000, 22), $strong('b', 100000, 20), $strong('c', 100000, 18), $strong('at', 85000, 8), $strong('over', 85001, 8)]);
+        self::assertSame(['top', 'b', 'c'], $result['best']);
+        self::assertSame(['at'], $result['cheaper']);
+        self::assertSame(['over'], $result['longest']);
+    }
+
+    #[DataProvider('hidden')]
+    public function testHiddenPhones(array $facts, string $checked, array $wants): void
+    {
+        self::assertSame([], self::find([Make::phone('a', $facts, checked: $checked)], $wants)['best']);
+    }
+
+    public static function hidden(): array
+    {
+        return [
+            'discontinued' => [['stock' => 'discontinued'], '2026-12-24', []],
+            'out of stock' => [['stock' => 'out_of_stock'], '2026-12-24', []],
+            'old price' => [[], '2026-12-09', []],
+            '4G when 5G is needed' => [[], '2026-12-24', ['needs_5g' => true]],
+            'too little storage' => [['storage_gb' => 64], '2026-12-24', ['min_storage' => 128]],
+            'other brand' => [[], '2026-12-24', ['brand' => 'vivo']],
+        ];
+    }
+
+    public function testPhoneWithIssueNeverLeads(): void
+    {
+        $bad = Make::phone('bad', ['battery_mah' => 9000], [Make::issue()]);
+        self::assertSame(['good', 'bad'], self::find([$bad, Make::phone('good', ['battery_mah' => 5000])])['best']);
+        self::assertSame([], self::find([$bad])['best']);
+    }
+
+    public function testLongestLastingNeedsConfirmedUpdates(): void
+    {
+        $phones = array_map(fn ($i) => Make::phone("top$i", ['battery_mah' => 7000]), range(1, 3));
+        $phones[] = Make::phone('unknown', ['water_rating' => 68]);
+        $phones[] = Make::phone('known', ['updates_until' => 2029]);
+        self::assertSame(['known'], self::find($phones)['longest']);
+    }
+
+    public function testNeedWeights(): void
+    {
+        $scores = ['camera' => 10.0, 'performance' => 0.0, 'battery' => 10.0, 'heat' => 7.0, 'durability' => 0.0, 'longevity' => 10.0, 'fiveg' => 8.0, 'value' => 0.0];
+        self::assertSame(7.5, Finder::match($scores, 'camera'));
+        self::assertSame(7.08, Finder::match($scores, 'parents'));
+        self::assertSame(3.21, Finder::match($scores, 'student_work'));
+    }
+
+    public function testUnknownNeed(): void
+    {
+        $this->expectException(\InvalidArgumentException::class);
+        self::find([], ['need' => 'flying']);
+    }
+}
