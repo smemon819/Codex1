@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. 20 more phones were collected the same day and wait for the owner's check.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked.
 
 ## Goal
 
@@ -10,7 +10,7 @@ Version 1 covers 30 phones. It starts only if the 10-phone test passes: at least
 
 ## Not in version 1
 
-User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, an app, and automatic reading of Facebook or Reddit.
+User accounts, user reviews, price alerts, selling phones, a PTA tax calculator, an app, and automatic reading of Facebook or Reddit.
 
 ## What visitors get
 
@@ -30,9 +30,10 @@ User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, 
    - Sort by price, newest, or any score.
    - A fact we have not confirmed never matches a feature filter. The page says how many phones were left out for this reason.
    - Memory card, NFC, zoom and screen type must be stored as facts before these filters are built.
-5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. They come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
+5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. When no score is high enough, it shows its "Strongest point" instead. Labels come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
 6. **Compare.** 2 or 3 phones side by side.
-7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
+7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. A used price range may be shown when a person has looked at 5 or more ads. It is hidden after 30 days. Buttons open a search on OLX and Facebook Marketplace.
+8. **Shop prices.** Each size shows its price in every shop we checked, with stock, date and link: PriceOye, Mega.pk and Daraz. In-stock shops come first, then the lowest price. Only PTA-approved offers are shown. The finder uses the best shop's price. The collector never reads Daraz, OLX or Facebook; people type those prices.
 
 Each language has its own separate page, never both on one page. A link at the top switches to the same phone in the other language. English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
 
@@ -76,7 +77,7 @@ These include changes learned from the 10-phone test.
 3. **Changed specs.** Hold if any fact except price and stock changes or disappears. Hardware does not change after launch.
 4. **Large gap.** Hold if the list and shop prices differ by more than 25%.
 5. **Stock first.** A discontinued or out-of-stock phone never appears in finder results. Its page stays, with a clear label and newer choices.
-6. **Exact variant.** Compare prices only for the same RAM and storage.
+6. **Exact variant.** Compare prices only for the same RAM and storage. Compare each shop with its own last price. Hold an offer that is more than 25% cheaper than every other shop.
 7. **5G.** Say "works on Pakistan's 5G bands" only when the brand's own page lists the bands. Otherwise say "bands not confirmed".
 8. **Common issue.** Needs 5 or more separate owners across 2 or more sources. Repeated copies of one review count once. A person always approves it.
 9. **Shop reviews.** Ignore reviews about delivery or packing. They say nothing about the phone.
