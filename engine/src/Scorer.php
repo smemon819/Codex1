@@ -17,8 +17,8 @@ final class Scorer
         'durability' => ['glass' => [0, 6], 'water_rating' => [50, 68]],
         'longevity' => ['update_years_left' => [0, 6]],
     ];
-    private const STORAGE = ['emmc5.1' => 0, 'ufs2.2' => 1, 'ufs3.0' => 2, 'ufs3.1' => 3, 'ufs4.0' => 4];
-    private const GLASS = ['gorilla3' => 1, 'gorilla5' => 2, 'gorilla7i' => 3, 'victus' => 4, 'victus_plus' => 5, 'victus2' => 6];
+    public const STORAGE = ['emmc5.1' => 0, 'ufs2.2' => 1, 'ufs3.0' => 2, 'ufs3.1' => 3, 'ufs4.0' => 4];
+    public const GLASS = ['gorilla3' => 1, 'gorilla5' => 2, 'gorilla7i' => 3, 'victus' => 4, 'victus_plus' => 5, 'victus2' => 6];
     private const BANDS = ['n78' => 4, 'n41' => 4, 'n40' => 1, 'n28' => 1];
     private const NEUTRAL = 5.0;
     private const ISSUE_PENALTY = 3.0;

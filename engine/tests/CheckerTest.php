@@ -98,6 +98,47 @@ final class CheckerTest extends TestCase
         self::assertSame(['issue touch-freeze has an unknown status'], Checker::check($odd, $odd)['reasons']);
     }
 
+    #[DataProvider('badFacts')]
+    public function testBadFactValueIsRejected(string $name, mixed $value): void
+    {
+        $phone = Make::phone('a', [$name => $value]);
+        self::assertSame(['decision' => 'reject', 'reasons' => ["$name is not a valid value"]], Checker::check($phone, $phone));
+    }
+
+    public static function badFacts(): array
+    {
+        return [
+            'bands as text' => ['bands_5g', 'n78, n41'],
+            'bands with a bad name' => ['bands_5g', ['78']],
+            'number as text' => ['ram_gb', '8GB'],
+            'number as list' => ['ram_gb', [8]],
+            'impossible battery' => ['battery_mah', 5],
+            'glass as marketing text' => ['glass', 'Gorilla Glass Victus+'],
+            'glass as list' => ['glass', ['victus']],
+            'yes instead of true' => ['ois', 'yes'],
+        ];
+    }
+
+    public function testUnknownFactNameIsRejected(): void
+    {
+        $phone = Make::phone('a', ['batery' => 5000]);
+        self::assertSame(['batery is not a known fact'], Checker::check($phone, $phone)['reasons']);
+    }
+
+    public function testIncompleteIssueIsRejected(): void
+    {
+        foreach (['key', 'status', 'owners', 'sources'] as $missing) {
+            $phone = Make::phone('a', issues: [array_diff_key(Make::issue(), [$missing => 1])]);
+            self::assertSame(['a common issue is incomplete'], Checker::check($phone, $phone)['reasons'], $missing);
+        }
+    }
+
+    public function testSameSiteWithAndWithoutWwwIsOneSource(): void
+    {
+        $phone = Make::phone('a', issues: [Make::issue(sources: ['https://samsung.com/1', 'https://www.samsung.com/2'])]);
+        self::assertSame('reject', Checker::check($phone, $phone)['decision']);
+    }
+
     public function testLabResultsMustComeFromOneTester(): void
     {
         $facts = Make::phone('a', ['wifi_hours' => 14.9])->facts;

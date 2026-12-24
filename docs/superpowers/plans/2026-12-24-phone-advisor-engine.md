@@ -8,6 +8,8 @@
 
 **Tech Stack:** PHP 8.3, Composer, PHPUnit 11.5.
 
+**Status:** Built on 2026-12-24. After the plan was finished, `Checker` also got value checks (bad types, impossible numbers, unknown facts, incomplete issues), so the code in `engine/` is newer than the code shown here.
+
 **Spec:** `docs/superpowers/specs/2026-12-24-phone-advisor-design.md`
 
 ## Where this fits
@@ -69,7 +71,7 @@ A fact that was not found is left out. Never fill it with a guess.
 - Consumes: nothing
 - Produces: `Phone::fromArray(array $row): Phone`, `Phone->get(string $fact): mixed`, `Phone->hasActiveIssue(): bool`, `Phone->hasFreshPrice(DateTimeImmutable $today): bool`, public `id`, `name`, `brand`, `variant`, `facts`, `issues`. Test helpers `Make::phone(...)` and `Make::issue(...)`.
 
-- [ ] **Step 1: Set up the package**
+- [x] **Step 1: Set up the package**
 
 `engine/composer.json`:
 
@@ -127,7 +129,7 @@ final class Make
 Run: `cd engine && composer install`
 Expected: PHPUnit 11.5 is installed and `composer.lock` is created. Commit the lock file.
 
-- [ ] **Step 2: Write the failing test** in `engine/tests/PhoneTest.php`
+- [x] **Step 2: Write the failing test** in `engine/tests/PhoneTest.php`
 
 ```php
 <?php
@@ -170,12 +172,12 @@ final class PhoneTest extends TestCase
 }
 ```
 
-- [ ] **Step 3: Check that it fails**
+- [x] **Step 3: Check that it fails**
 
 Run: `cd engine && vendor/bin/phpunit tests/PhoneTest.php`
 Expected: FAIL with `Class "PhoneAdvisor\Phone" not found`
 
-- [ ] **Step 4: Write the code**
+- [x] **Step 4: Write the code**
 
 `engine/src/Phone.php`:
 
@@ -244,12 +246,12 @@ final class Phone
 }
 ```
 
-- [ ] **Step 5: Check that it passes**
+- [x] **Step 5: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/PhoneTest.php`
 Expected: `OK (4 tests, 9 assertions)`
 
-- [ ] **Step 6: Commit**
+- [x] **Step 6: Commit**
 
 ```bash
 git add engine && git commit -m "Add phone record"
@@ -265,7 +267,7 @@ git add engine && git commit -m "Add phone record"
 - Consumes: `Phone->get()`, `Phone->hasActiveIssue()`
 - Produces: `Scorer::scoreAll(list<Phone> $phones, int $year): array` returning, by phone id, the eight scores in `Scorer::NAMES` (0 to 10) and `confidence` (`high`, `medium`, `low`)
 
-- [ ] **Step 1: Write the failing test** in `engine/tests/ScorerTest.php`
+- [x] **Step 1: Write the failing test** in `engine/tests/ScorerTest.php`
 
 ```php
 <?php
@@ -354,12 +356,12 @@ final class ScorerTest extends TestCase
 }
 ```
 
-- [ ] **Step 2: Check that it fails**
+- [x] **Step 2: Check that it fails**
 
 Run: `cd engine && vendor/bin/phpunit tests/ScorerTest.php`
 Expected: FAIL with `Class "PhoneAdvisor\Scorer" not found`
 
-- [ ] **Step 3: Write the code**
+- [x] **Step 3: Write the code**
 
 `engine/src/Scorer.php`:
 
@@ -473,12 +475,12 @@ final class Scorer
 }
 ```
 
-- [ ] **Step 4: Check that it passes**
+- [x] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/ScorerTest.php`
 Expected: `OK (10 tests, 13 assertions)`
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add engine && git commit -m "Add scorer"
@@ -494,7 +496,7 @@ git add engine && git commit -m "Add scorer"
 - Consumes: `Phone`
 - Produces: `Checker::check(?Phone $old, Phone $new): array` returning `decision` (`publish`, `hold`, `reject`) and `reasons` (list of plain sentences for the approval list)
 
-- [ ] **Step 1: Write the failing test** in `engine/tests/CheckerTest.php`
+- [x] **Step 1: Write the failing test** in `engine/tests/CheckerTest.php`
 
 ```php
 <?php
@@ -621,12 +623,12 @@ final class CheckerTest extends TestCase
 }
 ```
 
-- [ ] **Step 2: Check that it fails**
+- [x] **Step 2: Check that it fails**
 
 Run: `cd engine && vendor/bin/phpunit tests/CheckerTest.php`
 Expected: FAIL with `Class "PhoneAdvisor\Checker" not found`
 
-- [ ] **Step 3: Write the code**
+- [x] **Step 3: Write the code**
 
 `engine/src/Checker.php`:
 
@@ -765,12 +767,12 @@ final class Checker
 }
 ```
 
-- [ ] **Step 4: Check that it passes**
+- [x] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/CheckerTest.php`
 Expected: `OK (15 tests, 27 assertions)`
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add engine && git commit -m "Add publishing checks"
@@ -786,7 +788,7 @@ git add engine && git commit -m "Add publishing checks"
 - Consumes: `Phone`, `Scorer::scoreAll()`
 - Produces: `Finder::find(list<Phone> $phones, array $wants, DateTimeImmutable $today): array` returning phone ids under `best`, `cheaper`, `longest`; `Finder::match(array $scores, string $need): float`. Needs: `camera`, `gaming`, `battery`, `long_life`, `parents`, `student_work`.
 
-- [ ] **Step 1: Write the failing test** in `engine/tests/FinderTest.php`
+- [x] **Step 1: Write the failing test** in `engine/tests/FinderTest.php`
 
 ```php
 <?php
@@ -884,12 +886,12 @@ final class FinderTest extends TestCase
 }
 ```
 
-- [ ] **Step 2: Check that it fails**
+- [x] **Step 2: Check that it fails**
 
 Run: `cd engine && vendor/bin/phpunit tests/FinderTest.php`
 Expected: FAIL with `Class "PhoneAdvisor\Finder" not found`
 
-- [ ] **Step 3: Write the code**
+- [x] **Step 3: Write the code**
 
 `engine/src/Finder.php`:
 
@@ -988,12 +990,12 @@ final class Finder
 }
 ```
 
-- [ ] **Step 4: Check that it passes**
+- [x] **Step 4: Check that it passes**
 
 Run: `cd engine && vendor/bin/phpunit tests/FinderTest.php`
 Expected: `OK (14 tests, 20 assertions)`
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add engine && git commit -m "Add finder"
@@ -1011,7 +1013,7 @@ git add engine && git commit -m "Add finder"
 - Consumes: everything above, and `pilot/phones.json`
 - Produces: `engine/data/phones.json`, the first 10 records in the final format, and a command to try the finder
 
-- [ ] **Step 1: Write the failing test** in `engine/tests/PilotTest.php`
+- [x] **Step 1: Write the failing test** in `engine/tests/PilotTest.php`
 
 ```php
 <?php
@@ -1072,12 +1074,12 @@ final class PilotTest extends TestCase
 }
 ```
 
-- [ ] **Step 2: Check that it fails**
+- [x] **Step 2: Check that it fails**
 
 Run: `cd engine && vendor/bin/phpunit tests/PilotTest.php`
 Expected: FAIL with `Failed to open stream: No such file or directory`
 
-- [ ] **Step 3: Write the code**
+- [x] **Step 3: Write the code**
 
 `engine/bin/import-pilot.php`:
 
@@ -1197,7 +1199,7 @@ foreach (Finder::find($phones, $wants, $today) as $group => $ids) {
 }
 ```
 
-- [ ] **Step 4: Import, then check everything passes**
+- [x] **Step 4: Import, then check everything passes**
 
 Run: `cd engine && php bin/import-pilot.php ../pilot/phones.json data/phones.json`
 Expected: `10 phones written`
@@ -1208,7 +1210,7 @@ Expected: `OK (47 tests, 202 assertions)`
 Run: `cd engine && php bin/find.php 200000 camera any 2026-12-24`
 Expected: Best match lists the Galaxy A57 5G, the Redmi Note 15 Pro and the itel City 300i 5G, which shows low confidence.
 
-- [ ] **Step 5: Commit**
+- [x] **Step 5: Commit**
 
 ```bash
 git add engine && git commit -m "Run engine on the 10 pilot phones"
