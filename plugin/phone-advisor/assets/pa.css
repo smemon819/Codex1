@@ -1,0 +1,58 @@
+/* Phone Advisor. Everything sits inside .pa so the theme stays as it is. */
+.pa{--ink:#14213d;--soft:#55607a;--line:#dbe0ea;--tag:#ffc83d;--tag-soft:#fff5d6;--good:#0f6b4f;--bad:#a4342a;max-width:860px;margin-inline:auto;padding:20px 16px 48px;color:var(--ink);font:400 1rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pa *{box-sizing:border-box}
+.pa h1,.pa h2,.pa h3,.pa p,.pa ul,.pa dl,.pa dd{margin:0;padding:0;font-family:inherit;color:inherit}
+.pa h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.2;font-weight:800;margin-block:14px 12px;text-align:start}
+.pa h2{font-size:1.25rem;line-height:1.4;font-weight:700;margin-block-end:10px}
+.pa a{color:#1d4fa8;text-underline-offset:3px}
+.pa a:focus-visible{outline:3px solid #1d4fa8;outline-offset:2px}
+.pa section{margin-block-start:36px}
+.pa ul{list-style:none}
+.pa section>ul:not([class]) li{padding-block:4px;padding-inline-start:18px;position:relative}
+.pa section>ul:not([class]) li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:8px;height:2px;background:var(--soft)}
+.pa-nav{display:flex;justify-content:space-between;gap:16px}
+.pa-nav a{padding-block:10px}
+.pa-nav a:only-child{margin-inline-start:auto}
+.pa-labels{display:grid;gap:8px}
+.pa-labels div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.pa .pa-labels dt{color:var(--soft)}
+.pa .pa-labels dd{border:1px solid var(--good);color:var(--good);border-radius:4px;padding:1px 10px;font-weight:600}
+.pa .pa-labels .pa-weak dd{border-color:var(--bad);color:var(--bad)}
+.pa-size{border-block-start:2px solid var(--ink);padding-block:12px 20px}
+.pa-size h3{font-size:1.05rem;font-weight:700;margin-block-end:8px}
+.pa-size li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;align-items:baseline;padding:10px 12px;border-block-end:1px solid var(--line)}
+.pa-size li a{font-weight:600;padding-block:4px}
+.pa-size li strong{font-size:1.1rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pa-size li small{grid-column:1/-1;font-size:.875rem;color:var(--soft);display:flex;flex-wrap:wrap;gap:0 14px}
+.pa-size li small b{color:var(--ink)}
+/* The lowest price looks like a shop's price tag, with the hole on its leading edge. */
+.pa-size .pa-low{background:radial-gradient(circle at 14px 50%,#fff 0 5px,transparent 5.5px) var(--tag);border:0;border-radius:6px;padding:12px 12px 12px 30px}
+[dir=rtl] .pa-size .pa-low{background:radial-gradient(circle at calc(100% - 14px) 50%,#fff 0 5px,transparent 5.5px) var(--tag);padding:12px 30px 12px 12px}
+.pa-size .pa-low strong{font-size:1.5rem;font-weight:800}
+.pa-size .pa-low small,.pa-size .pa-low a{color:var(--ink)}
+.pa-size small .pa-ask{color:var(--bad)}
+.pa .pa-deal{background:var(--tag-soft);border-radius:6px;padding:10px 14px}
+.pa .pa-note{color:var(--soft);font-size:.9rem;margin-block-start:12px}
+.pa .pa-none{border:1px solid var(--line);border-radius:6px;padding:14px}
+.pa table.pa-facts{width:100%;border-collapse:collapse;margin:0;font-size:1rem}
+.pa .pa-facts th,.pa .pa-facts td{text-align:start;vertical-align:top;padding:9px 0;border:0;border-block-end:1px solid var(--line);background:none}
+.pa .pa-facts th{width:36%;padding-inline-end:14px;font-weight:600}
+.pa-scores li{display:grid;grid-template-columns:minmax(8em,30%) 1fr 2.4em;gap:12px;align-items:center;padding-block:5px}
+.pa-scores i{height:10px;border-radius:5px;background:linear-gradient(var(--ink),var(--ink)) no-repeat var(--from,left)/calc(var(--v)*10%) 100% #e6e9f1}
+[dir=rtl] .pa-scores i{--from:right}
+.pa-scores b{text-align:end;font-variant-numeric:tabular-nums}
+.pa-two{display:grid;gap:0 32px}
+.pa-buy,.pa-skip{border-inline-start:4px solid var(--good);padding-inline-start:14px}
+.pa-skip{border-color:var(--bad)}
+.pa-sources{display:flex;flex-wrap:wrap;gap:4px 18px}
+.pa .pa-list{display:grid;gap:0;margin-block-start:20px}
+.pa-list li{border-block-start:1px solid var(--line);padding-block:14px}
+.pa .pa-list h2{font-size:1.1rem;margin:0}
+.pa-from strong{font-size:1.25rem;font-weight:800}
+.pa .pa-from bdi{color:var(--soft);margin-inline-start:6px}
+@media(min-width:700px){.pa-two{grid-template-columns:1fr 1fr}.pa .pa-list{grid-template-columns:1fr 1fr;column-gap:32px}}
+/* Urdu needs taller lines. The phone's own Nastaliq font is used, so nothing is downloaded. */
+[lang|=ur] .pa{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
+[lang|=ur] .pa h1,[lang|=ur] .pa h2,[lang|=ur] .pa h3{line-height:1.9}
+[lang|=ur] .pa bdi[dir=ltr],[lang|=ur] .pa strong,[lang|=ur] .pa-scores b,.pa-nav [lang=en]{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pa-nav [lang=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}

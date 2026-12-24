@@ -33,7 +33,7 @@ User accounts, user reviews, price alerts, selling phones, a PTA tax calculator,
 5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. When no score is high enough, it shows its "Strongest point" instead. Labels come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
 6. **Compare.** 2 or 3 phones side by side.
 7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. A used price range may be shown when a person has looked at 5 or more ads and the site's terms allow it. It is hidden after 30 days. Buttons open a search on OLX and Facebook Marketplace.
-8. **Shop prices.** Each size shows its price in every shop we checked, with stock, date and link: PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and the Samsung Store. Mistore, Telemart and Bawany Mobile get a button without a price, because the first two block automated visits and the third shows no prices. In-stock shops come first, then the lowest price. Non-PTA offers are never shown. A shop that does not state PTA approval, such as Shophive, is shown with a note, and its price is never used by the finder. Daraz gets a button without a price, because its terms ban collecting and using its prices without permission. Nothing is collected from Daraz, OLX or Facebook.
+8. **Shop prices.** Each size shows only the shops that have it in stock, cheapest first, with the price, date and link. Shops read: PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and the Samsung Store. A shop without stock is hidden. So is a shop whose stock we cannot check: Daraz (its terms ban using its prices), Mistore and Telemart (they block automated visits) and Bawany Mobile (no prices). Non-PTA offers are never shown. A shop that does not state PTA approval is shown with a note, and its price is never used by the finder or called the lowest. The phone list hides phones that no shop has. Nothing is collected from OLX or Facebook.
 
 Each language has its own separate page, never both on one page. A link at the top switches to the same phone in the other language. English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
 
@@ -90,7 +90,7 @@ If a run fails, the site keeps its current data and the owner gets an email. Eve
 
 ## Sites the collector reads
 
-Only sites whose robots.txt allows it, and whose terms the owner has checked. Facts are collected; text and photos are not copied. GSMArena is not scraped. YouTube comments come only through the official API, after its storage rules are checked.
+Only sites whose robots.txt allows it, and whose terms the owner has checked. Specs and owner reviews may come from any such site, not only from shops that sell the phone. Facts are collected; text and photos are not copied. GSMArena is not scraped. YouTube comments come only through the official API, after its storage rules are checked.
 
 Owner opinions come from Samsung Pakistan reviews and WhatMobile comments, where Pakistani owners write in Roman Urdu. WhatMobile's terms still need checking before the automatic job uses it.
 

@@ -34,6 +34,21 @@
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
                 "checked": "2026-12-24"
             },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
             "updates_until": {
                 "value": 2028,
                 "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
@@ -197,6 +212,26 @@
             },
             "water_rating": {
                 "value": 54,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
                 "checked": "2026-12-24"
             },
@@ -451,6 +486,26 @@
                 "value": 64,
                 "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -528,6 +583,26 @@
             "water_rating": {
                 "value": 65,
                 "source": "https://mobilepricepakistan.pk/itel-city-300i-5g/",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
                 "checked": "2026-12-24"
             }
         },
@@ -620,6 +695,21 @@
             },
             "charge_watts": {
                 "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
                 "checked": "2026-12-24"
             },
@@ -799,6 +889,21 @@
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
                 "checked": "2026-12-24"
             },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
             "video_lines": {
                 "value": 2160,
                 "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
@@ -960,6 +1065,16 @@
             "max_temp_c": {
                 "value": 38.1,
                 "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
                 "checked": "2026-12-24"
             }
         },
@@ -1127,6 +1242,26 @@
             },
             "video_lines": {
                 "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
                 "checked": "2026-12-24"
             },
@@ -1327,6 +1462,26 @@
                 "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
                 "checked": "2026-12-24"
             },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
             "updates_until": {
                 "value": 2031,
                 "source": "https://www.gsmarena.com/infinix_note_60_pro-review-2962.php",
@@ -1438,6 +1593,21 @@
             },
             "water_rating": {
                 "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
                 "checked": "2026-12-24"
             },
@@ -1727,6 +1897,26 @@
                 "value": 15,
                 "source": "https://www.mi.com/global/product/redmi-a7-pro/specs/",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7-Pro",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7-Pro",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7-Pro",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7-Pro",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -1892,6 +2082,26 @@
             },
             "water_rating": {
                 "value": 64,
+                "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
                 "checked": "2026-12-24"
             }
@@ -2073,6 +2283,21 @@
                 "value": 43.3,
                 "source": "https://www.notebookcheck.net/Xiaomi-Redmi-15C-4G-smartphone-review-Ideal-second-phone-with-120-Hz-display-audio-jack.1147375.0.html",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -2238,6 +2463,21 @@
                 "value": 64,
                 "source": "https://www.whatmobile.com.pk/Honor_X6C",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Honor_X6C",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Honor_X6C",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Honor_X6C",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -2380,6 +2620,26 @@
             },
             "water_rating": {
                 "value": 64,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-70",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Realme_Note-70",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-70",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-70",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Realme_Note-70",
                 "checked": "2026-12-24"
             }
@@ -2532,6 +2792,26 @@
             },
             "charge_watts": {
                 "value": 15,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y05",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y05",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y05",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y05",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Vivo_Y05",
                 "checked": "2026-12-24"
             },
@@ -2702,6 +2982,21 @@
                 "source": "https://www.whatmobile.com.pk/Motorola_Moto-G37",
                 "checked": "2026-12-24"
             },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Motorola_Moto-G37",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Motorola_Moto-G37",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Motorola_Moto-G37",
+                "checked": "2026-12-24"
+            },
             "updates_until": {
                 "value": 2029,
                 "source": "https://www.notebookcheck.net/The-predecessor-might-actually-be-the-better-choice-Motorola-Moto-G37-Smartphone-Review.1355595.0.html",
@@ -2812,6 +3107,21 @@
             },
             "charge_watts": {
                 "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
                 "checked": "2026-12-24"
             },
@@ -3047,6 +3357,21 @@
                 "value": 40.1,
                 "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-4G-smartphone-review-Star-of-the-affordable-mid-range-with-HDR-and-huge-battery.1207068.0.html",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -3227,6 +3552,21 @@
                 "value": "gorilla7i",
                 "source": "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -3339,6 +3679,26 @@
             },
             "water_rating": {
                 "value": 69,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Oppo_A6",
                 "checked": "2026-12-24"
             }
@@ -3504,6 +3864,21 @@
                 "source": "https://www.whatmobile.com.pk/Nothing_CMF-Phone-2-Pro",
                 "checked": "2026-12-24"
             },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Nothing_CMF-Phone-2-Pro",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Nothing_CMF-Phone-2-Pro",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Nothing_CMF-Phone-2-Pro",
+                "checked": "2026-12-24"
+            },
             "storage_speed": {
                 "value": "ufs2.2",
                 "source": "https://www.notebookcheck.net/Less-modular-but-still-exceptional-CMF-Phone-2-Pro-review.1041306.0.html",
@@ -3611,6 +3986,21 @@
             },
             "charge_watts": {
                 "value": 45,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
                 "checked": "2026-12-24"
             },
@@ -3745,6 +4135,21 @@
             },
             "sensor_size": {
                 "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Vivo_V70-FE",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Vivo_V70-FE",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V70-FE",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Vivo_V70-FE",
                 "checked": "2026-12-24"
             },
@@ -3949,6 +4354,26 @@
                 "value": 69,
                 "source": "https://www.whatmobile.com.pk/Honor_X9d",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Honor_X9d",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Honor_X9d",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Honor_X9d",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Honor_X9d",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -4058,6 +4483,26 @@
             },
             "water_rating": {
                 "value": 64,
+                "source": "https://www.whatmobile.com.pk/Nothing_Phone-3a",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Nothing_Phone-3a",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Nothing_Phone-3a",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Nothing_Phone-3a",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": true,
                 "source": "https://www.whatmobile.com.pk/Nothing_Phone-3a",
                 "checked": "2026-12-24"
             },
@@ -4173,6 +4618,21 @@
             },
             "glass": {
                 "value": "gorilla7i",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-15",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-15",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-15",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": true,
                 "source": "https://www.whatmobile.com.pk/Oppo_Reno-15",
                 "checked": "2026-12-24"
             }
@@ -4361,6 +4821,21 @@
                 "value": 38.8,
                 "source": "https://www.notebookcheck.net/Redmi-Note-15-Pro-5G-Review-This-Xiaomi-phone-s-highlight-becomes-a-beach-nightmare.1227138.0.html",
                 "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro-Plus",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro-Plus",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro-Plus",
+                "checked": "2026-12-24"
             }
         },
         "issues": [],
@@ -4452,6 +4927,26 @@
             },
             "water_rating": {
                 "value": 64,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
+                "checked": "2026-12-24"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
                 "checked": "2026-12-24"
             }
@@ -4556,6 +5051,21 @@
             },
             "water_rating": {
                 "value": 69,
+                "source": "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
+                "checked": "2026-12-24"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
+                "checked": "2026-12-24"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
+                "checked": "2026-12-24"
+            },
+            "zoom": {
+                "value": false,
                 "source": "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
                 "checked": "2026-12-24"
             },

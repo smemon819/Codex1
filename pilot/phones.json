@@ -80,7 +80,10 @@
      "storage_speed": "emmc5.1",
      "ultrawide": false,
      "video_lines": 1080,
-     "charge_watts": 18
+     "charge_watts": 18,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
     },
     "notebookcheck": {
      "updates_until": 2028,
@@ -183,7 +186,11 @@
      "ois": false,
      "ultrawide": false,
      "charge_watts": 25,
-     "water_rating": 54
+     "water_rating": 54,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     },
     "samsung.com": {
      "video_lines": 1080,
@@ -264,7 +271,11 @@
      "ultrawide": false,
      "video_lines": 1440,
      "charge_watts": 45,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -338,6 +349,12 @@
     "mobilepricepakistan": {
      "charge_watts": 18,
      "water_rating": 65
+    },
+    "whatmobile": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -418,7 +435,10 @@
      "ois": true,
      "ultrawide": true,
      "video_lines": 1080,
-     "charge_watts": 25
+     "charge_watts": 25,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
     },
     "notebookcheck": {
      "storage_speed": "ufs3.0",
@@ -511,7 +531,10 @@
      "ois": true,
      "ultrawide": true,
      "charge_watts": 25,
-     "water_rating": 67
+     "water_rating": 67,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
     },
     "samsung.com": {
      "video_lines": 2160,
@@ -616,6 +639,10 @@
      "camera_review": 6.4,
      "wifi_hours": 20.3,
      "max_temp_c": 38.1
+    },
+    "whatmobile": {
+     "screen_type": "amoled",
+     "zoom": false
     }
    }
   },
@@ -696,7 +723,11 @@
      "sensor_size": 0.341,
      "ois": false,
      "ultrawide": false,
-     "video_lines": 2160
+     "video_lines": 2160,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": false,
+     "zoom": false
     },
     "vivo.com": {
      "storage_speed": "ufs3.1",
@@ -791,7 +822,11 @@
      "video_lines": 2160,
      "charge_watts": 90,
      "water_rating": 64,
-     "glass": "gorilla7i"
+     "glass": "gorilla7i",
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": false
     },
     "gsmarena": {
      "updates_until": 2031
@@ -890,7 +925,10 @@
      "ois": true,
      "ultrawide": true,
      "charge_watts": 45,
-     "water_rating": 68
+     "water_rating": 68,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": false
     },
     "samsung.com": {
      "video_lines": 2160,
@@ -989,6 +1027,12 @@
      "ultrawide": false,
      "video_lines": 1080,
      "charge_watts": 15
+    },
+    "whatmobile": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -1069,7 +1113,11 @@
      "ultrawide": false,
      "video_lines": 1440,
      "charge_watts": 15,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": true,
+     "zoom": false
     }
    }
   },
@@ -1163,6 +1211,11 @@
      "camera_review": 5.0,
      "wifi_hours": 21.0,
      "max_temp_c": 43.3
+    },
+    "whatmobile": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
     }
    }
   },
@@ -1245,7 +1298,10 @@
      "ultrawide": false,
      "video_lines": 1080,
      "charge_watts": 35,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
     }
    }
   },
@@ -1325,7 +1381,11 @@
      "ois": false,
      "ultrawide": false,
      "charge_watts": 15,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -1408,7 +1468,11 @@
      "ois": false,
      "ultrawide": false,
      "video_lines": 1080,
-     "charge_watts": 15
+     "charge_watts": 15,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     },
     "vivo.com": {
      "storage_speed": "emmc5.1",
@@ -1487,7 +1551,10 @@
      "ultrawide": false,
      "video_lines": 1440,
      "charge_watts": 20,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
     },
     "notebookcheck": {
      "updates_until": 2029,
@@ -1578,7 +1645,10 @@
      "sensor_size": 0.362,
      "ois": true,
      "ultrawide": true,
-     "charge_watts": 25
+     "charge_watts": 25,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
     },
     "samsung.com": {
      "video_lines": 1080,
@@ -1678,6 +1748,11 @@
      "camera_review": 5.5,
      "wifi_hours": 19.7,
      "max_temp_c": 40.1
+    },
+    "whatmobile": {
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
     }
    }
   },
@@ -1754,7 +1829,10 @@
      "video_lines": 1440,
      "charge_watts": 45,
      "water_rating": 64,
-     "glass": "gorilla7i"
+     "glass": "gorilla7i",
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
     }
    }
   },
@@ -1836,7 +1914,11 @@
      "ultrawide": false,
      "video_lines": 1080,
      "charge_watts": 45,
-     "water_rating": 69
+     "water_rating": 69,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -1910,7 +1992,10 @@
      "ultrawide": true,
      "video_lines": 2160,
      "charge_watts": 33,
-     "water_rating": 54
+     "water_rating": 54,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": true
     },
     "notebookcheck": {
      "storage_speed": "ufs2.2",
@@ -1991,7 +2076,10 @@
      "ois": true,
      "ultrawide": true,
      "video_lines": 2160,
-     "charge_watts": 45
+     "charge_watts": 45,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": false
     },
     "samsung.com": {
      "updates_until": 2032,
@@ -2086,7 +2174,10 @@
    ],
    "facts": {
     "whatmobile": {
-     "sensor_size": 0.641
+     "sensor_size": 0.641,
+     "screen_type": "amoled",
+     "nfc": false,
+     "zoom": false
     },
     "vivo.com": {
      "storage_speed": "ufs3.1",
@@ -2175,7 +2266,11 @@
      "ultrawide": true,
      "video_lines": 2160,
      "charge_watts": 66,
-     "water_rating": 69
+     "water_rating": 69,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": false
     }
    }
   },
@@ -2250,7 +2345,11 @@
      "ultrawide": true,
      "video_lines": 2160,
      "charge_watts": 50,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": true
     },
     "notebookcheck": {
      "updates_until": 2031,
@@ -2341,7 +2440,10 @@
      "video_lines": 2160,
      "charge_watts": 80,
      "water_rating": 69,
-     "glass": "gorilla7i"
+     "glass": "gorilla7i",
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": true
     }
    }
   },
@@ -2431,6 +2533,11 @@
      "camera_review": 6.6,
      "wifi_hours": 21.7,
      "max_temp_c": 38.8
+    },
+    "whatmobile": {
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": false
     }
    }
   },
@@ -2504,7 +2611,11 @@
      "ultrawide": false,
      "video_lines": 1440,
      "charge_watts": 18,
-     "water_rating": 64
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
     }
    }
   },
@@ -2578,7 +2689,10 @@
      "sensor_size": 0.641,
      "ultrawide": true,
      "charge_watts": 68,
-     "water_rating": 69
+     "water_rating": 69,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": false
     },
     "notebookcheck": {
      "storage_speed": "ufs3.1",

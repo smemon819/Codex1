@@ -21,9 +21,9 @@ final class OffersTest extends TestCase
         return array_column(Offers::visible($offers, new \DateTimeImmutable('2026-12-24')), 'shop');
     }
 
-    public function testInStockFirstThenCheapest(): void
+    public function testOnlyShopsWithStockAreShownCheapestFirst(): void
     {
-        self::assertSame(['mega', 'priceoye', 'samsung'], self::shops([
+        self::assertSame(['mega', 'priceoye'], self::shops([
             self::offer('samsung', 80000, ['stock' => 'out_of_stock']), self::offer('priceoye', 95000), self::offer('mega', 93000),
         ]));
     }
@@ -42,13 +42,6 @@ final class OffersTest extends TestCase
         self::assertSame(['shophive', 'priceoye'], self::shops($offers));
         self::assertSame('priceoye', Offers::best($offers, new \DateTimeImmutable('2026-12-24'))['shop']);
         self::assertNull(Offers::best([$offers[0]], new \DateTimeImmutable('2026-12-24')));
-    }
-
-    public function testLinkOnlyShopsFollowTheBrand(): void
-    {
-        self::assertSame(['daraz', 'mistore', 'telemart'], array_keys(Offers::linksFor('Xiaomi')));
-        self::assertSame(['daraz', 'telemart', 'bawany'], array_keys(Offers::linksFor('OPPO')));
-        self::assertSame([], array_intersect_key(Offers::LINKS, Offers::SHOPS));
     }
 
     #[DataProvider('broken')]

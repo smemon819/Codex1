@@ -18,14 +18,6 @@ final class Offers
         'advance' => ['name' => 'Advance Telecom', 'site' => 'advancetelecom.com.pk'],
     ];
 
-    /** Shops we link to without a price: their terms or their site stop us reading prices, or they show none. Empty brands means all. */
-    public const LINKS = [
-        'daraz' => ['name' => 'Daraz', 'url' => 'https://www.daraz.pk/', 'brands' => []],
-        'mistore' => ['name' => 'Mistore', 'url' => 'https://mistore.pk/', 'brands' => ['Xiaomi']],
-        'telemart' => ['name' => 'Telemart', 'url' => 'https://telemart.pk/', 'brands' => []],
-        'bawany' => ['name' => 'Bawany Mobile', 'url' => 'https://www.bawanymobile.com/shop', 'brands' => ['Infinix', 'Oppo', 'Realme', 'Samsung', 'Tecno', 'Vivo']],
-    ];
-
     /** @return list<string> problems that make an offer unusable */
     public static function errors(array $offer): array
     {
@@ -55,7 +47,7 @@ final class Offers
     }
 
     /**
-     * Offers to show: fresh and not marked non-PTA, in stock first, then cheapest.
+     * Offers to show: in stock, fresh and not marked non-PTA, cheapest first.
      *
      * @param list<array<string, mixed>> $offers
      * @return list<array<string, mixed>>
@@ -64,9 +56,9 @@ final class Offers
     {
         $offers = array_filter($offers, function (array $o) use ($today): bool {
             $age = (new \DateTimeImmutable($o['checked']))->diff($today);
-            return $o['pta'] !== false && !$age->invert && $age->days <= self::FRESH_DAYS;
+            return $o['stock'] === 'in_stock' && $o['pta'] !== false && !$age->invert && $age->days <= self::FRESH_DAYS;
         });
-        usort($offers, fn (array $a, array $b) => [$a['stock'] !== 'in_stock', $a['price'], $a['shop']] <=> [$b['stock'] !== 'in_stock', $b['price'], $b['shop']]);
+        usort($offers, fn (array $a, array $b) => [$a['price'], $a['shop']] <=> [$b['price'], $b['shop']]);
         return $offers;
     }
 
@@ -79,12 +71,6 @@ final class Offers
     public static function best(array $offers, \DateTimeImmutable $today): ?array
     {
         return array_values(array_filter(self::visible($offers, $today), fn (array $o) => $o['pta'] === true))[0] ?? null;
-    }
-
-    /** @return array<string, array{name: string, url: string, brands: list<string>}> */
-    public static function linksFor(string $brand): array
-    {
-        return array_filter(self::LINKS, fn (array $l) => !$l['brands'] || in_array(strtolower($brand), array_map(strtolower(...), $l['brands']), true));
     }
 
     /**
