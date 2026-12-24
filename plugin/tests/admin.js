@@ -12,7 +12,7 @@ const ok = (name, pass, detail = '') => { console.log(pass ? 'ok   ' : 'FAIL ', 
     await page.goto(`${base}/wp-login.php`);
     await page.fill('#user_login', user);
     await page.fill('#user_pass', 'test');
-    await Promise.all([page.waitForURL(/wp-admin/), page.click('#wp-submit')]);
+    await Promise.all([page.waitForURL(/wp-admin/, { waitUntil: 'commit', timeout: 20000 }), page.click('#wp-submit')]);
     return page;
   };
   const screen = `${base}/wp-admin/admin.php?page=phone-advisor`;

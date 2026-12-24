@@ -1,14 +1,13 @@
 <?php
 // Tests saving, approving and undoing on a throwaway site: wp eval-file plugin/tests/store.php <site.json>
-// It empties the plugin's tables, so never run it on a real site.
 use PhoneAdvisor\Wp\Store;
 
 if (!defined('PHONE_ADVISOR_TODAY')) {
     WP_CLI::error('This is not a test site. PHONE_ADVISOR_TODAY is not set.');
 }
-global $wpdb;
-$wpdb->query("DELETE FROM {$wpdb->prefix}pa_phones");
-$wpdb->query("DELETE FROM {$wpdb->prefix}pa_changes");
+if (Store::all() || Store::changes('held')) {
+    WP_CLI::error('Use a fresh test site. This one already has phones.');
+}
 $today = new DateTimeImmutable(PHONE_ADVISOR_TODAY);
 $rows = array_column(json_decode(file_get_contents($args[0]), true), null, 'id');
 $failed = 0;

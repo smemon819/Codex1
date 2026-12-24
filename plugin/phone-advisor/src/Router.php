@@ -7,7 +7,7 @@ namespace PhoneAdvisor\Wp;
 final class Router
 {
     /** Page => address without the language part. */
-    public const PAGES = ['list' => 'phones', 'finder' => 'find-a-phone', 'compare' => 'compare-phones'];
+    public const PAGES = ['list' => 'phones', 'finder' => 'find-a-phone', 'compare' => 'compare-phones', 'used' => 'used-phone-checklist'];
 
     public static function register(): void
     {
@@ -86,6 +86,10 @@ final class Router
         printf("<link rel=\"canonical\" href=\"%s\">\n", esc_url(self::url($page, get_query_var('pa_lang'), $id)));
         foreach (['en-PK' => 'en', 'ur-PK' => 'ur', 'x-default' => 'en'] as $code => $lang) {
             printf("<link rel=\"alternate\" hreflang=\"%s\" href=\"%s\">\n", $code, esc_url(self::url($page, $lang, $id)));
+        }
+        if (get_query_var('pa_lang') === 'ur') {
+            // Asked for early, so Urdu text gets its own font sooner. Browsers need crossorigin here even on the same site.
+            printf("<link rel=\"preload\" as=\"font\" type=\"font/woff2\" href=\"%s\" crossorigin>\n", esc_url(plugins_url('assets/fonts/noto-nastaliq-urdu.woff2', PHONE_ADVISOR_DIR . '/phone-advisor.php')));
         }
         // Google should index the plain page, not every mix of filters.
         if (Request::isUsed()) {

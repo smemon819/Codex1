@@ -103,6 +103,14 @@ $facts = [
     <section class="pa-buy"><h2><?= esc_html($t('buy')) ?></h2><p><?= esc_html($text['buy']) ?></p></section>
     <section class="pa-skip"><h2><?= esc_html($t('avoid')) ?></h2><p><?= esc_html($text['avoid']) ?></p></section>
 </div>
+<section class="pa-used">
+    <h2><?= esc_html($t('used_box')) ?></h2>
+    <p><?php if ($prices = array_filter(array_column($blocks, 'price'))): ?><?= esc_html($t('used_box_new', ['price' => $t('rs', ['n' => number_format(min($prices))])])) ?> <?php endif ?><?= esc_html($t('used_box_text')) ?></p>
+    <p><a href="<?= esc_url(Router::url('used', $lang)) ?>"><?= esc_html($t('used_check')) ?></a></p>
+    <ul class="pa-ranges">
+        <?php foreach (View::usedLinks($row['name']) as $word => $url): ?><li><a href="<?= esc_url($url) ?>" rel="nofollow noopener" target="_blank"><?= esc_html($t($word)) ?></a></li><?php endforeach ?>
+    </ul>
+</section>
 <section>
     <h2><?= esc_html($t('sources')) ?></h2>
     <ul class="pa-sources">

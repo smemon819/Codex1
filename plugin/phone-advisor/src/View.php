@@ -36,6 +36,7 @@ final class View
             'list' => self::list($rows, $phones, $scores, Request::list($query, self::brands($rows))),
             'finder' => self::finder($rows, $phones, $scores, Request::finder($query, self::brands($rows))),
             'compare' => self::compare($rows, $phones, $scores, Request::compare($query, $rows)),
+            'used' => [],
         };
         return self::template($page, $data + ['t' => $t, 'lang' => $lang, 'page' => $page, 'id' => $id, 'inside' => $inside]);
     }
@@ -60,6 +61,20 @@ final class View
         $shops = count(array_unique(array_column($offers, 'shop')));
         $fill = ['name' => $row['name']] + ($offers ? ['shops' => $shops, 'price' => number_format(min(array_column($offers, 'price')))] : []);
         return Words::get(['phone_description_none', 'phone_description_one'][$shops] ?? 'phone_description', $lang, $fill);
+    }
+
+    /**
+     * Where to look for a used phone. These only open a search. Nothing is read from either site.
+     *
+     * @return array{used_olx: string, used_facebook: string}
+     */
+    public static function usedLinks(string $name): array
+    {
+        $name = trim((string) preg_replace('/\s*\(Nothing\)|[()]/', '', $name));
+        return [
+            'used_olx' => 'https://www.olx.com.pk/items/q-' . sanitize_title(str_replace('+', ' plus', $name)),
+            'used_facebook' => 'https://www.facebook.com/marketplace/search/?query=' . rawurlencode($name),
+        ];
     }
 
     /** Wraps text that has no Urdu letters, so names, sizes and numbers read left to right on Urdu pages. */

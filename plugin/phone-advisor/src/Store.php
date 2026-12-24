@@ -12,6 +12,9 @@ final class Store
     /** Text shown to visitors. Every one needs both languages. */
     public const TEXTS = ['pros', 'cons', 'issues', 'reports', 'buy', 'avoid', 'camera', 'battery_time', 'heat', 'budget', 'screen', 'glass', 'ip', 'battery', 'updates'];
 
+    /** @var ?array<string, array<string, mixed>> live rows already read for this page */
+    private static ?array $rows = null;
+
     public static function install(): void
     {
         global $wpdb;
@@ -43,11 +46,15 @@ final class Store
     public static function all(): array
     {
         global $wpdb;
+        // One page asks for this several times, for its title, links and content.
+        if (self::$rows !== null) {
+            return self::$rows;
+        }
         $rows = [];
         foreach ($wpdb->get_results("SELECT id, data FROM {$wpdb->prefix}pa_phones ORDER BY id") as $row) {
             $rows[$row->id] = json_decode($row->data, true, flags: JSON_THROW_ON_ERROR);
         }
-        return $rows;
+        return self::$rows = $rows;
     }
 
     /**
@@ -181,6 +188,7 @@ final class Store
         if (!$change || !self::fits($change)) {
             return false;
         }
+        self::$rows = null;
         if ($change->old_data === null) {
             $wpdb->delete("{$wpdb->prefix}pa_phones", ['id' => $change->phone_id]);
         } else {
@@ -215,6 +223,7 @@ final class Store
     private static function write(string $id, string $json): void
     {
         global $wpdb;
+        self::$rows = null;
         if ($wpdb->replace("{$wpdb->prefix}pa_phones", ['id' => $id, 'data' => $json, 'updated' => current_time('mysql', true)]) === false) {
             throw new \RuntimeException("Could not save $id");
         }

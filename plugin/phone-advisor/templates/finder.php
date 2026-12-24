@@ -9,6 +9,7 @@ defined('ABSPATH') || exit;
 use PhoneAdvisor\Offers;
 use PhoneAdvisor\Wp\Request;
 use PhoneAdvisor\Wp\Router;
+use PhoneAdvisor\Wp\View;
 
 $h = $inside ? 'h2' : 'h1';
 if (!$inside) {
@@ -23,6 +24,7 @@ $show = function (array $phone) use ($t, $lang, $wants): void {
         <p class="pa-from"><strong><?= esc_html($t('rs', ['n' => number_format($phone['price'])])) ?></strong> <span><?= esc_html($t('at_shop', ['shop' => Offers::SHOPS[$phone['shop']]['name']])) ?></span> <bdi dir="ltr"><?= esc_html($phone['size']) ?></bdi></p>
         <p><b><?= esc_html($t($fact)) ?>:</b> <?= esc_html($phone['text'][$lang][$fact]) ?></p>
         <p><b><?= esc_html($t('buy')) ?></b> <?= esc_html($phone['text'][$lang]['buy']) ?></p>
+        <?php if ($wants['used']): ?><p><a href="<?= esc_url(View::usedLinks($phone['name'])['used_olx']) ?>" rel="nofollow noopener" target="_blank"><?= esc_html($t('used_olx')) ?></a></p><?php endif ?>
         <?php if ($phone['issue']): ?><p class="pa-ask"><?= esc_html($t('has_issue')) ?></p><?php endif ?>
         <p class="pa-note"><?= esc_html($t("confidence_{$phone['confidence']}")) ?></p>
     </div>
@@ -41,10 +43,13 @@ $show = function (array $phone) use ($t, $lang, $wants): void {
     <fieldset class="pa-needs"><legend><?= esc_html($t('your_need')) ?></legend>
         <?php foreach (Request::NEEDS as $need): ?><label><input type="radio" name="need" value="<?= $need ?>" required<?php checked($wants['need'], $need) ?>> <?= esc_html($t("need_$need")) ?></label><?php endforeach ?>
     </fieldset>
-    <p><label class="pa-check"><input type="checkbox" name="5g" value="1"<?php checked($wants['5g']) ?>> <?= esc_html($t('need_5g')) ?></label></p>
+    <p><label class="pa-check"><input type="checkbox" name="5g" value="1"<?php checked($wants['5g']) ?>> <?= esc_html($t('need_5g')) ?></label>
+        <label class="pa-check"><input type="checkbox" name="used" value="1"<?php checked($wants['used']) ?>> <?= esc_html($t('need_used')) ?></label></p>
     <p><button><?= esc_html($t('find')) ?></button></p>
 </form>
 <?php if ($wants['asked'] && !$groups): ?><p class="pa-none" role="status"><?= esc_html($t('finder_missing')) ?></p><?php endif ?>
+
+<?php if ($groups && $wants['used']): ?><p class="pa-none"><?= esc_html($t('used_finder')) ?> <a href="<?= esc_url(Router::url('used', $lang)) ?>"><?= esc_html($t('used_check')) ?></a></p><?php endif ?>
 
 <?php foreach ($groups as $group => $picks): if ($group !== 'best' && !$groups['best']) { continue; } ?>
 <section class="pa-group">

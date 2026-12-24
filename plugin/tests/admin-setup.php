@@ -5,9 +5,9 @@ use PhoneAdvisor\Wp\Store;
 if (!defined('PHONE_ADVISOR_TODAY')) {
     WP_CLI::error('This is not a test site. PHONE_ADVISOR_TODAY is not set.');
 }
-global $wpdb;
-$wpdb->query("DELETE FROM {$wpdb->prefix}pa_phones");
-$wpdb->query("DELETE FROM {$wpdb->prefix}pa_changes");
+if (Store::all() || Store::changes('held')) {
+    WP_CLI::error('Use a fresh test site. This one already has phones.');
+}
 $today = new DateTimeImmutable(PHONE_ADVISOR_TODAY);
 foreach (json_decode(file_get_contents($args[0]), true) as $row) {
     Store::propose($row, $today);

@@ -14,7 +14,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const gone = ['redmi-14c', 'spark-40', 'galaxy-a26'];
   ok('the list has only phones a shop has', listed.length === 27 && !gone.some(id => listed.includes(id)), listed.length);
 
-  const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone].map(id => `phones/${id}/`)];
+  const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone].map(id => `phones/${id}/`)];
   for (const path of paths) {
     for (const lang of ['en', 'ur']) {
       const url = `${base}/${lang === 'ur' ? 'ur/' : ''}${path}`;
@@ -141,6 +141,26 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   await page.click('text=Compare the top phones');
   ok('finder to compare', (await page.$$('.pa-compare thead th')).length >= 2);
 
+  // Used phones.
+  await open('phones/redmi-note-15-pro-plus/');
+  const used = await page.$$eval('.pa-used .pa-ranges a', l => l.map(a => [a.href, a.rel, a.target].join(' ')));
+  ok('used search links', JSON.stringify(used) === JSON.stringify(['https://www.olx.com.pk/items/q-xiaomi-redmi-note-15-pro-plus-5g nofollow noopener _blank', 'https://www.facebook.com/marketplace/search/?query=Xiaomi%20Redmi%20Note%2015%20Pro%2B%205G nofollow noopener _blank']), used);
+  ok('the new price is beside it', (await page.innerText('.pa-used')).includes('Rs 184,999'));
+  await open('phones/redmi-14c/');
+  ok('no new price when no shop has it', !(await page.innerText('.pa-used')).includes('Rs'));
+  await open('find-a-phone/?budget=80000&need=camera');
+  ok('no used links unless asked', !(await page.innerText('.pa')).includes('OLX'));
+  await open('find-a-phone/?budget=80000&need=camera&used=1');
+  ok('used choice shows the checklist and a search for each phone', (await page.$$('.pa-none a[href*=used-phone-checklist]')).length === 1 && (await page.$$('.pa-pick a[href*=olx]')).length === (await page.$$('.pa-pick')).length);
+  await open('ur/used-phone-checklist/');
+  const lines = await page.evaluate(() => { const c = getComputedStyle(document.querySelector('.pa-tick label')); return parseFloat(c.lineHeight) / parseFloat(c.fontSize); });
+  ok('Urdu lines do not overlap', lines >= 2, lines);
+  ok('the dial code keeps its order in Urdu', (await page.$$eval('.pa-tick bdi[dir=ltr]', l => l.filter(e => e.innerText === '*#06#').length)) === 2);
+  await open('used-phone-checklist/');
+  ok('the checklist can be ticked', (await page.$$('.pa-tick input')).length === 23);
+  await page.click('.pa-tick label >> nth=0');
+  ok('a tap ticks a point', await page.isChecked('.pa-tick input >> nth=0'));
+
   // Compare.
   await open('compare-phones/?a=galaxy-a57&b=galaxy-a57');
   ok('the same phone twice is explained', (await page.innerText('.pa')).includes('chosen twice') && (await page.$$('.pa-compare')).length === 0);
@@ -150,15 +170,19 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const score = (name) => page.$$eval('.pa-compare tbody', (all, n) => { const i = all.findIndex(b => b.querySelector('.pa-head')); return [...all.slice(i).find(b => b.innerText.startsWith(n)).querySelectorAll('td')].map(td => td.innerText + (td.querySelector('.pa-win') ? ' WIN' : '')); }, name);
   const heat = await score('Staying cool');
   ok('a phone without a heat test cannot win on heat', JSON.stringify(heat) === JSON.stringify(['0.2', 'Not known', '4.1 WIN']), heat);
+  await open('ur/compare-phones/?a=galaxy-a57&b=honor-x9d');
+  ok('Urdu table lines do not overlap', await page.$eval('.pa-compare td', e => { const c = getComputedStyle(e); return parseFloat(c.lineHeight) / parseFloat(c.fontSize) >= 2; }));
+  ok('single lines between rows', await page.$eval('.pa-compare tbody + tbody', e => getComputedStyle(e).borderTopWidth) === '0px');
+  ok('links are underlined', await page.$eval('.pa-compare a', e => getComputedStyle(e).textDecorationLine) === 'underline');
   ok('a[] is safe', await open('compare-phones/?a[]=1&b[]=2') === 200);
 
   for (const bad of ['phones/nope/', 'ur/phones/nope/', 'phones/%3Cscript%3E/']) ok(`${bad} is not found`, (await page.request.get(`${base}/${bad}`)).status() === 404);
   const map = await (await page.request.get(`${base}/wp-sitemap-phones-1.xml`)).text();
-  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 66, map.slice(0, 200));
+  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 68, map.slice(0, 200));
   ok('no script errors', errors.length === 0, errors);
 
   if (shots) {
-    for (const [name, path, width] of [['en-phone', 'phones/galaxy-a57/', 900], ['ur-phone', 'ur/phones/galaxy-a57/', 360], ['en-small', 'phones/honor-x9d/', 360], ['ur-list', 'ur/phones/', 900], ['en-list', 'phones/', 360], ['ur-finder', 'ur/find-a-phone/?budget=80000&need=camera', 360], ['en-finder', 'find-a-phone/?budget=80000&need=camera', 900], ['ur-compare', 'ur/compare-phones/?a=galaxy-a57&b=honor-x9d&c=edge-70-fusion', 360], ['en-compare', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=edge-70-fusion', 900], ['en-filters', 'phones/?brand%5B%5D=Samsung&brand%5B%5D=Xiaomi&max=100000&f%5B%5D=amoled', 900]]) {
+    for (const [name, path, width] of [['en-phone', 'phones/galaxy-a57/', 900], ['ur-phone', 'ur/phones/galaxy-a57/', 360], ['en-small', 'phones/honor-x9d/', 360], ['ur-list', 'ur/phones/', 900], ['en-list', 'phones/', 360], ['ur-used', 'ur/used-phone-checklist/', 360], ['en-used', 'used-phone-checklist/', 900], ['ur-finder', 'ur/find-a-phone/?budget=80000&need=camera', 360], ['en-finder', 'find-a-phone/?budget=80000&need=camera', 900], ['ur-compare', 'ur/compare-phones/?a=galaxy-a57&b=honor-x9d&c=edge-70-fusion', 360], ['en-compare', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=edge-70-fusion', 900], ['en-filters', 'phones/?brand%5B%5D=Samsung&brand%5B%5D=Xiaomi&max=100000&f%5B%5D=amoled', 900]]) {
       const tab = await browser.newPage({ viewport: { width, height: 900 }, deviceScaleFactor: 2 });
       await tab.goto(`${base}/${path}`);
       await tab.screenshot({ path: `${shots}/${name}.png`, fullPage: true });

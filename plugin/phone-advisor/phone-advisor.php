@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phone Advisor
  * Description: Phone pages, price comparison, filters and finder in English and Urdu.
- * Version: 0.2.0
+ * Version: 0.3.0
  * Requires at least: 7.0
  * Requires PHP: 8.3
  */
@@ -10,7 +10,7 @@ declare(strict_types=1);
 
 defined('ABSPATH') || exit;
 
-const PHONE_ADVISOR_VERSION = '0.2.0';
+const PHONE_ADVISOR_VERSION = '0.3.0';
 define('PHONE_ADVISOR_DIR', __DIR__);
 
 spl_autoload_register(function (string $class): void {

@@ -18,12 +18,15 @@ wait
 content="$site/wp/wp-content"
 mkdir -p "$content/plugins"
 mv "$site/hello" "$content/themes/hello-elementor"
+# The theme's repository holds only the source of its styles. Without this step the pages would be tested without them.
+theme="$content/themes/hello-elementor"
+npx --yes sass@1.89.0 --no-source-map --style=compressed --quiet "$theme/dev/scss/reset.scss:$theme/assets/css/reset.css" "$theme/dev/scss/theme.scss:$theme/assets/css/theme.css" "$theme/dev/scss/header-footer.scss:$theme/assets/css/header-footer.css"
 # The plugin sits in a sub-folder and links to code outside it, so copy the linked files too.
 copy="$(find "$site/sqlite" -name db.copy | head -1)"
 cp -rL "$(dirname "$copy")" "$content/plugins/sqlite-database-integration"
 sed -e "s#{SQLITE_IMPLEMENTATION_FOLDER_PATH}#$content/plugins/sqlite-database-integration#" -e "s#{SQLITE_PLUGIN}#sqlite-database-integration/load.php#" "$copy" > "$content/db.php"
 "$here/build-zip.sh" >/dev/null
-cp -r "$here/../dist/phone-advisor" "$content/plugins/"
+python3 -m zipfile -e "$here/../dist/phone-advisor.zip" "$content/plugins/"
 # Sends pretty addresses to WordPress and real files to PHP's test server.
 printf '%s\n' '<?php' '$f = __DIR__ . parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH);' 'if (is_file($f)) { return false; }' '$_SERVER["SCRIPT_NAME"] = "/index.php";' 'require __DIR__ . "/index.php";' > "$site/wp/router.php"
 

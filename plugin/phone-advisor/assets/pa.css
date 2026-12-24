@@ -10,6 +10,11 @@
 .pa ul{list-style:none}
 .pa section>ul:not([class]) li{padding-block:4px;padding-inline-start:18px;position:relative}
 .pa section>ul:not([class]) li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:8px;height:2px;background:var(--soft)}
+/* Hello Elementor sets its own styles for these, so ours are stated again. */
+.pa a{text-decoration:underline}
+.pa :is(label,th,td){line-height:inherit}
+.pa h3{font-weight:700}
+.pa table.pa-compare tbody+tbody{border:0}
 .pa-nav{display:flex}
 .pa-nav a{padding-block:10px}
 .pa-labels{display:grid;gap:8px}
@@ -82,6 +87,7 @@
 .pa table.pa-compare{width:100%;table-layout:fixed;border-collapse:collapse;margin:0;font-size:1rem}
 .pa .pa-compare :is(th,td){border:0;background:none;padding:4px 10px 4px 0;text-align:start;vertical-align:top;overflow-wrap:anywhere}
 .pa[dir=rtl] .pa-compare :is(th,td){padding:4px 0 4px 10px}
+.pa[dir=rtl] .pa-compare tbody th{padding-block-start:18px}
 .pa .pa-compare thead th{position:sticky;top:0;background:#fff;border-block-end:2px solid var(--ink);font-weight:700;padding-block:10px}
 .pa .pa-compare tbody th{font-size:.9rem;font-weight:600;color:var(--soft);padding-block-start:12px}
 .pa .pa-compare tbody tr+tr td{border-block-end:1px solid var(--line);padding-block-end:12px}
@@ -92,8 +98,16 @@
 .pa-scores .pa-empty i{display:none}
 .pa-scores .pa-empty b{grid-column:2/-1;font-weight:400;color:var(--soft)}
 .pa-win{background:var(--tag);border-radius:4px;padding:1px 8px}
-/* Urdu needs taller lines. The phone's own Nastaliq font is used, so nothing is downloaded. */
-.pa[lang|=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
+.pa .pa-tick{margin:0;padding:0;list-style:none}
+.pa .pa-tick li{padding:0}
+.pa .pa-tick li::before{content:none}
+.pa-tick label{display:flex;gap:12px;align-items:start;padding-block:10px;border-block-end:1px solid var(--line);cursor:pointer}
+.pa .pa-tick input{margin-block-start:calc((1lh - 20px)/2)}
+.pa-tick :checked+span{color:var(--soft)}
+@font-face{font-family:"Phone Advisor Urdu";font-display:swap;src:url(fonts/noto-nastaliq-urdu.woff2) format("woff2");unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+FB50-FDFF,U+FE70-FEFC}
+/* Urdu needs taller lines. */
+.pa[lang|=ur]{font-family:"Phone Advisor Urdu","Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
 .pa[lang|=ur] :is(h1,h2,h3){line-height:1.9}
 .pa[lang|=ur] :is(bdi[dir=ltr],strong,.pa-scores b,.pa-compare b,input[dir=ltr]),.pa-nav [lang=en]{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.pa-nav [lang=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
+/* One short link is not worth a font download on English pages. */
+.pa[lang|=en] .pa-nav [lang=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}

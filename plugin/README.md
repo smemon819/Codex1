@@ -1,6 +1,6 @@
 # Phone Advisor plugin
 
-Phone pages, a filtered list with search, a finder and a compare page in English and Urdu. Prices come only from shops that have the phone in stock.
+Phone pages, a filtered list with search, a finder, a compare page and a used phone checklist in English and Urdu. Prices come only from shops that have the phone in stock.
 
 ## Install
 
@@ -8,7 +8,7 @@ Phone pages, a filtered list with search, a finder and a compare page in English
 2. In WordPress, open Plugins, Add New, Upload Plugin, and choose the zip. It needs PHP 8.3.
 3. Set Settings, Permalinks to "Post name".
 4. Load the 30 checked phones with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
-5. Open `/phones/`, `/find-a-phone/` and `/compare-phones/`. Urdu pages start with `/ur/`.
+5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. Urdu pages start with `/ur/`.
 6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked) and History (undo).
 
 To put the list or finder inside an Elementor page, use a Shortcode widget with `[phone_list lang="ur"]` or `[phone_finder lang="en"]`.
@@ -23,14 +23,24 @@ To put the list or finder inside an Elementor page, use a Shortcode widget with 
 
 ## Test
 
+Each test needs its own fresh site, because it changes the phones. Make one with `test-site.sh` in a new folder each time.
+
 ```bash
 plugin/bin/test-site.sh /tmp/site wp-cli.phar
-php wp-cli.phar --path=/tmp/site/wp eval-file plugin/tests/store.php engine/data/site.json
-php wp-cli.phar --path=/tmp/site/wp phone-advisor import engine/data/site.json --approve
 PHP_CLI_SERVER_WORKERS=4 php -S localhost:8099 -t /tmp/site/wp /tmp/site/wp/router.php &
+wp() { php wp-cli.phar --path=/tmp/site/wp "$@"; }
+
+# Saving, approving and undoing
+wp eval-file plugin/tests/store.php engine/data/site.json
+
+# Public pages and speed
+wp phone-advisor import engine/data/site.json --approve
 node plugin/tests/pages.js
-php wp-cli.phar --path=/tmp/site/wp eval-file plugin/tests/admin-setup.php engine/data/site.json
+node plugin/tests/speed.js
+
+# Approval screen
+wp eval-file plugin/tests/admin-setup.php engine/data/site.json
 node plugin/tests/admin.js
 ```
 
-`store.php` and `admin-setup.php` empty the plugin's tables. They refuse to run outside a test site.
+The PHP tests refuse a real site, and a test site that already has phones. They delete nothing.

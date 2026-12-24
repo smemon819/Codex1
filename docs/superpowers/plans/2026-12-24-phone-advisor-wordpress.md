@@ -24,7 +24,7 @@
 | Telemart | New | Hidden | Same robot check. Trustpilot also has many refund complaints |
 | Bawany Mobile | New | Hidden | Its site shows no prices. Orders go through phone or WhatsApp |
 | Daraz | New | Hidden | Its terms, read on 2026-12-24, ban "any collection and use of any product listings, descriptions, or prices" without permission. This covers typing prices by hand too |
-| OLX | Used | "See used prices on OLX" button. A range typed by a person only after the owner has read OLX's terms and they allow it | On 2026-12-24 OLX refused our automated visit (error 401), so we could not read its terms. It has taken legal action over automated access |
+| OLX | Used | "Search on OLX" button only. No prices | On 2026-12-24 OLX refused our automated visit (error 401), so we could not read its terms. It has taken legal action over automated access |
 | Facebook Marketplace | Used | "Search on Facebook" button only | Meta limits automated collection, and we found no official listing API |
 
 Robots rules are not the same as a site's terms. Read the terms of PriceOye, Mega.pk, Shophive and the Samsung Store before plan 3 runs on a schedule.
@@ -37,7 +37,7 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 - Escape on output with `esc_html`, `esc_attr` and `esc_url`. Use `$wpdb->prepare` for every value in SQL.
 - Admin actions need `manage_options` and a nonce.
 - English and Urdu are never on the same page. Urdu pages use `dir="rtl"`. Prices, sizes and model names sit in `<bdi dir="ltr">`.
-- Every price shows its shop and date. Prices older than 14 days and used ranges older than 30 days are hidden.
+- Every price shows its shop and date. Prices older than 14 days are hidden.
 - Offers without stock are never shown.
 - Offers marked non-PTA are never shown. When a shop does not say, show a note and never use its price in the finder or as the lowest price.
 - No phone photos, no people images, no gambling, dating, alcohol or interest-loan ads. Affiliate links say so beside the link and use `rel="sponsored nofollow"`.
@@ -69,7 +69,7 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 ---
 
-> **Tasks 1 to 7 and 9 are built.** The code is in `engine/` and `plugin/`, so it is not repeated here. On 2026-12-24 the engine tests, `plugin/tests/store.php`, `pages.js` and `admin.js` all passed.
+> **Tasks 1 to 10 are built.** The code is in `engine/` and `plugin/`, so it is not repeated here. On 2026-12-24 the engine tests, `plugin/tests/store.php`, `pages.js`, `admin.js` and `speed.js` all passed.
 
 ### Task 1: Engine: shop prices, used prices, filters and labels
 
@@ -192,17 +192,10 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 ### Task 8: Used phones
 
-**Files:** create `templates/used.php`; extend `templates/phone.php`, `Store.php`, `Words.php`, `pages.js`, `plugin/tests/store.php`.
-
-**Interfaces:** a variant may hold `used: {low, high, ads, checked}`. `Store::propose()` rejects it when `Used::errors()` is not empty, and holds any change to it.
-
-- [ ] **Step 1: Write the tests.** A fresh range shows "Used: Rs 50,000 to 58,000, from 7 ads, checked 24 December". A 31-day-old range is hidden. Four ads are rejected. The OLX and Facebook buttons open in a new tab with `rel="nofollow noopener"`.
-- [ ] **Step 2: Run them and see them fail.**
-- [ ] **Step 3: Add the used box** to the phone page: range (only when the owner has switched ranges on), two buttons, and a warning that the prices come from ads and may differ from the final price.
-- [ ] **Step 4: Check the two search addresses by hand** in a normal browser before using them. [ASSUMPTION] OLX: `https://www.olx.com.pk/items/q-redmi-note-15`. Facebook: `https://www.facebook.com/marketplace/search/?query=redmi%20note%2015`. If one does not work, link to the site's front page.
-- [ ] **Step 5: Write the checklist page** in both languages: check the IMEI with PTA (confirm the current steps on PTA's own site first), match the IMEI on the phone and box, check the original box and bill, test the screen, cameras, charging, SIM and speaker, check that the old owner's Google, Xiaomi or Samsung account is removed, meet in a safe public place, and never pay in advance.
-- [ ] **Step 6: Run the tests and commit** `Add used prices and the used phone checklist`
-- [ ] **Also:** add the "used" choice to the finder with the checklist link, and used price ranges to the Prices screen.
+- [x] Checklist page in both languages at `/used-phone-checklist/`: PTA check (SMS to 8484 or dirbs.pta.gov.pk, confirmed on PTA's own pages), IMEI, tests, old accounts, payment.
+- [x] A used box on every phone page: today's new price, the checklist, and buttons that open a search on OLX and Facebook. A "used" choice in the finder.
+- [x] **Changed: no used price ranges.** OLX's terms ban robots and collecting listing data, so we show no prices from its ads. `engine/src/Used.php` stays unused until a source gives permission.
+- [ ] The owner opens both search buttons once in a normal browser. They could not be opened from the build machine.
 
 ### Task 9: Admin: approval list, price entry and undo
 
@@ -221,13 +214,11 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 ### Task 10: Speed
 
-**Files:** modify `View.php`, `Store.php`, `assets/pa.css`; extend `pages.js`.
-
-- [ ] **Step 1: Write the test.** On a slow 4G setting (1.6 Mbit/s, 150 ms delay), the phone page's main content shows within 3 seconds, and the plugin adds under 60 KB, not counting the font.
-- [ ] **Step 2: Measure before changing anything** and note the result.
-- [ ] **Step 3: Urdu font.** Use the phone's own Urdu font first. Add Noto Nastaliq Urdu, hosted on our own site and loaded with `font-display: swap`, only if the test still passes.
-- [ ] **Step 4: Cache scores and labels** in one transient, with the date in its name, and clear it on every publish and undo. Test that an approved price shows at once.
-- [ ] **Step 5: Run the tests and commit** `Keep phone pages fast`
+- [x] `plugin/tests/speed.js` measures 5 pages on slow 4G (1.6 Mbit/s, 150 ms delay, slower processor, empty cache). Limits: main content within 3 seconds, our own part under 60 KB without the font.
+- [x] Result on the test machine: 0.6 to 0.9 seconds, 13 to 22 KB. Real hosting will add its own time.
+- [x] Noto Nastaliq Urdu is hosted by the plugin and loads on Urdu pages only (156 KB, once).
+- [x] Phones are read from the database once for each page.
+- [x] **Changed: no cache for scores.** They take 1 to 3 ms with 30 phones and about 20 ms with 300. A cache could show old prices and would save almost nothing. Look again at 500 phones.
 
 ### Task 11: Zip file, MySQL check and handover
 
@@ -246,18 +237,16 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 | Domain name | 11 | A temporary name works until then |
 | Hosting or a test site with PHP 8.3 | 11 | Not a client's hosting |
 | Daraz permission or affiliate feed | None | Optional. Ask Daraz for written permission to show its prices. Then add it to `Offers::SHOPS` |
-| Read OLX's terms in a browser | 8 | Used ranges stay switched off until they allow it |
 
 ## Risks
 
 | Risk | What we do |
 |---|---|
 | A shop changes its page or its rules | That shop's price disappears after 14 days. Other shops stay |
-| Hand-typed prices take too much time | Used prices are optional. Start with the 10 most viewed phones |
+| Hand-typed prices take too much time | Start with the 10 most viewed phones |
 | Two shops sell different warranties | Show the warranty only when the shop states it. Never say two offers are equal |
 | Fake or too-cheap offers | An offer more than 25% below every other shop is held |
-| Used ads are fake or old | Range from 5 or more ads, 30-day limit, warning text, checklist |
 
 ## Order
 
-Tasks 1 to 7 and 9 are done and give a site you can open and check. Task 8 adds used phones. Tasks 10 and 11 make it ready for hosting.
+Tasks 1 to 10 are done. Task 11 needs the hosting.

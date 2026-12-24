@@ -13,7 +13,7 @@ final class Request
     public const STORAGE = [64, 128, 256, 512];
     public const RANGES = [[null, 40000], [40000, 60000], [60000, 100000], [100000, 150000], [150000, null]];
     public const NEEDS = ['camera', 'gaming', 'battery', 'long_life', 'parents', 'student_work'];
-    private const WORDS = ['q', 'brand', 'min', 'max', 'ram', 'storage', 'f', 'sort', 'budget', 'need', '5g', 'a', 'b', 'c'];
+    private const WORDS = ['q', 'brand', 'min', 'max', 'ram', 'storage', 'f', 'sort', 'budget', 'need', '5g', 'used', 'a', 'b', 'c'];
 
     /** True when the address holds one of our own words. Tracking words such as fbclid do not count. */
     public static function isUsed(): bool
@@ -55,7 +55,7 @@ final class Request
     /**
      * @param array<string, mixed> $in
      * @param list<string> $brands
-     * @return array{budget: ?int, need: ?string, 5g: bool, storage: ?int, brand: ?string, asked: bool}
+     * @return array{budget: ?int, need: ?string, 5g: bool, storage: ?int, brand: ?string, used: bool, asked: bool}
      */
     public static function finder(array $in, array $brands): array
     {
@@ -65,6 +65,7 @@ final class Request
             '5g' => ($in['5g'] ?? '') === '1',
             'storage' => self::size($in['storage'] ?? null, self::STORAGE),
             'brand' => self::known([$in['brand'] ?? null], $brands)[0] ?? null,
+            'used' => ($in['used'] ?? '') === '1',
             'asked' => isset($in['budget']) || isset($in['need']),
         ];
     }
