@@ -1,0 +1,902 @@
+[
+    {
+        "id": "redmi-14c",
+        "name": "Xiaomi Redmi 14C",
+        "brand": "Xiaomi",
+        "variant": "4GB + 128GB",
+        "facts": {
+            "list_price": {
+                "value": 26999,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 29999,
+                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "discontinued",
+                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 4,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 128,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5160,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 18,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2028,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+                "checked": "2026-12-24"
+            },
+            "camera_review": {
+                "value": 5.5,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+                "checked": "2026-12-24"
+            },
+            "wifi_hours": {
+                "value": 16.3,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+                "checked": "2026-12-24"
+            },
+            "max_temp_c": {
+                "value": 42.6,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "galaxy-a07",
+        "name": "Samsung Galaxy A07",
+        "brand": "Samsung",
+        "variant": "4GB + 64GB",
+        "facts": {
+            "list_price": {
+                "value": 47999,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 37495,
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 4,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 54,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": [
+            {
+                "key": "touch-freeze",
+                "status": "active",
+                "owners": 33,
+                "sources": [
+                    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/",
+                    "https://www.whatmobile.com.pk/Samsung_Galaxy-A07"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "spark-40",
+        "name": "Tecno Spark 40",
+        "brand": "Tecno",
+        "variant": "6GB + 128GB",
+        "facts": {
+            "list_price": {
+                "value": 43999,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 49999,
+                "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "out_of_stock",
+                "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 6,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 128,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5200,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "itel-city-300i",
+        "name": "itel City 300i 5G",
+        "brand": "itel",
+        "variant": "6GB + 128GB",
+        "facts": {
+            "list_price": {
+                "value": 47999,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 49995,
+                "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/itel/city-300i-5g",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 6,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 128,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/itel_City-300i",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 18,
+                "source": "https://mobilepricepakistan.pk/itel-city-300i-5g/",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://mobilepricepakistan.pk/itel-city-300i-5g/",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "galaxy-a18",
+        "name": "Samsung Galaxy A18",
+        "brand": "Samsung",
+        "variant": "8GB + 128GB",
+        "facts": {
+            "list_price": {
+                "value": 99999,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 93495,
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 128,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "ufs3.0",
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "glass": {
+                "value": "gorilla3",
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "camera_review": {
+                "value": 5.2,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "wifi_hours": {
+                "value": 13.4,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            },
+            "max_temp_c": {
+                "value": 43.8,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "galaxy-a26",
+        "name": "Samsung Galaxy A26 5G",
+        "brand": "Samsung",
+        "variant": "8GB + 256GB",
+        "facts": {
+            "list_price": {
+                "value": 94999,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 87999,
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "discontinued",
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a26-5g",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 256,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 67,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+                "checked": "2026-12-24"
+            },
+            "glass": {
+                "value": "victus_plus",
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+                "checked": "2026-12-24"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": [
+            {
+                "key": "battery-drain",
+                "status": "active",
+                "owners": 6,
+                "sources": [
+                    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
+                    "https://r2.community.samsung.com/t5/Galaxy-A/Battery-draining-on-Samsung-a26-5G/td-p/21012015"
+                ]
+            }
+        ]
+    },
+    {
+        "id": "redmi-note-15-pro",
+        "name": "Xiaomi Redmi Note 15 Pro",
+        "brand": "Xiaomi",
+        "variant": "8GB + 256GB",
+        "facts": {
+            "list_price": {
+                "value": 100999,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 90995,
+                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 256,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.714,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            },
+            "glass": {
+                "value": "victus2",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            },
+            "camera_review": {
+                "value": 6.4,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            },
+            "wifi_hours": {
+                "value": 20.3,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            },
+            "max_temp_c": {
+                "value": 38.1,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "vivo-v80-lite",
+        "name": "vivo V80 Lite 5G",
+        "brand": "vivo",
+        "variant": "8GB + 128GB",
+        "facts": {
+            "list_price": {
+                "value": 124999,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 111495,
+                "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 128,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 7050,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.341,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80-Lite",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.vivo.com/pk/products/param/v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 44,
+                "source": "https://www.vivo.com/pk/products/param/v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.vivo.com/pk/products/param/v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.vivo.com/pk/products/param/v80-lite-5g",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "infinix-note-60-pro",
+        "name": "Infinix Note 60 Pro",
+        "brand": "Infinix",
+        "variant": "8GB + 256GB",
+        "facts": {
+            "list_price": {
+                "value": 140999,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 80999,
+                "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "discontinued",
+                "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-pro",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 256,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 90,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60-Pro",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.gsmarena.com/infinix_note_60_pro-review-2962.php",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    },
+    {
+        "id": "galaxy-a57",
+        "name": "Samsung Galaxy A57 5G",
+        "brand": "Samsung",
+        "variant": "8GB + 256GB",
+        "facts": {
+            "list_price": {
+                "value": 179999,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "shop_price": {
+                "value": 155995,
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                "checked": "2026-12-24"
+            },
+            "stock": {
+                "value": "in_stock",
+                "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
+                "checked": "2026-12-24"
+            },
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "ram_gb": {
+                "value": 8,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "storage_gb": {
+                "value": 256,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
+                "checked": "2026-12-24"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
+                "checked": "2026-12-24"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
+                "checked": "2026-12-24"
+            },
+            "glass": {
+                "value": "victus_plus",
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
+                "checked": "2026-12-24"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
+                "checked": "2026-12-24"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+                "checked": "2026-12-24"
+            },
+            "camera_review": {
+                "value": 7.5,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+                "checked": "2026-12-24"
+            },
+            "wifi_hours": {
+                "value": 14.9,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+                "checked": "2026-12-24"
+            },
+            "max_temp_c": {
+                "value": 47.8,
+                "source": "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+                "checked": "2026-12-24"
+            }
+        },
+        "issues": []
+    }
+]
