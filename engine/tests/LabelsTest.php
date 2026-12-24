@@ -30,4 +30,15 @@ final class LabelsTest extends TestCase
         $phone = Make::phone('a');
         self::assertSame(['best' => [], 'strongest' => null, 'weak' => null], Labels::pick($phone, array_fill_keys(Scorer::NAMES, 9.0)));
     }
+
+    public function testSaysHowMuchStandsBehindAScore(): void
+    {
+        $fact = fn (mixed $v): array => ['value' => $v, 'source' => 'https://example.com', 'checked' => '2026-12-24'];
+        $phone = new Phone('a', 'A', 'B', '8GB + 128GB', ['network' => $fact('5G'), 'glass' => $fact('victus'), 'updates_until' => $fact(2030)]);
+        self::assertSame('none', Labels::basis($phone, 'heat'));
+        self::assertSame('part', Labels::basis($phone, 'durability'));
+        self::assertSame('enough', Labels::basis($phone, 'longevity'));
+        self::assertSame('none', Labels::basis($phone, 'fiveg'));
+        self::assertSame('enough', Labels::basis(new Phone('a', 'A', 'B', '8GB + 128GB', ['network' => $fact('4G')]), 'fiveg'));
+    }
 }

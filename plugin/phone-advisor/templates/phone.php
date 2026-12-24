@@ -3,17 +3,17 @@
  * One phone. Variables come from View::phone().
  *
  * @var array $row @var array $text @var array $blocks @var array $gone @var ?array $deal @var array $scores @var array $labels
- * @var string $five @var ?string $schema @var string $lang @var callable $t @var PhoneAdvisor\Phone $main
+ * @var string $five @var ?string $schema @var string $lang @var callable $t @var PhoneAdvisor\Phone $main @var callable $known
  */
 defined('ABSPATH') || exit;
 
+use PhoneAdvisor\Labels;
 use PhoneAdvisor\Offers;
 use PhoneAdvisor\Scorer;
 use PhoneAdvisor\Wp\Router;
 use PhoneAdvisor\Wp\View;
 use PhoneAdvisor\Wp\Words;
 
-$other = $lang === 'ur' ? 'en' : 'ur';
 $list = function (array $items): void {
     echo '<ul>';
     foreach ($items as $item) {
@@ -21,17 +21,13 @@ $list = function (array $items): void {
     }
     echo '</ul>';
 };
-$known = fn (string $fact): string => $t(match ($main->get($fact)) { true => 'yes', false => 'no', default => 'unknown' });
 $facts = [
     'budget' => esc_html($text['budget']), 'camera' => esc_html($text['camera']), 'battery_time' => esc_html($text['battery_time']), 'heat' => esc_html($text['heat']),
     'five' => esc_html($t($five)), 'glass' => View::ltr($text['glass']), 'ip' => View::ltr($text['ip']), 'screen' => View::ltr($text['screen']),
-    'battery' => View::ltr($text['battery']), 'updates' => View::ltr($text['updates']), 'memory_card' => esc_html($known('memory_card')), 'nfc' => esc_html($known('nfc')),
+    'battery' => View::ltr($text['battery']), 'updates' => View::ltr($text['updates']), 'memory_card' => esc_html($t($known($main, 'memory_card'))), 'nfc' => esc_html($t($known($main, 'nfc'))),
 ];
 ?>
-<nav class="pa-nav">
-    <a href="<?= esc_url(Router::url('list', $lang)) ?>"><?= esc_html($t('all_phones')) ?></a>
-    <a href="<?= esc_url(Router::url('phone', $other, $row['id'])) ?>" lang="<?= $other ?>" hreflang="<?= $other ?>-PK"><?= esc_html($t('other_language')) ?></a>
-</nav>
+<?php require __DIR__ . '/nav.php' ?>
 
 <h1><bdi dir="ltr"><?= esc_html($row['name']) ?></bdi></h1>
 <?php if ($labels['best'] || $labels['strongest'] || $labels['weak']): ?>
@@ -45,6 +41,8 @@ $facts = [
     <?php endif ?>
 </dl>
 <?php endif ?>
+
+<p><a href="<?= esc_url(add_query_arg('a', $row['id'], Router::url('compare', $lang))) ?>" rel="nofollow"><?= esc_html($t('compare_this')) ?></a></p>
 
 <section class="pa-prices">
     <h2><?= esc_html($t('prices')) ?></h2>
@@ -89,7 +87,7 @@ $facts = [
     <h2><?= esc_html($t('scores')) ?></h2>
     <ul class="pa-scores">
         <?php foreach (Scorer::NAMES as $name): ?>
-        <li><span><?= esc_html($t("score_$name")) ?></span><i style="--v:<?= esc_attr((string) $scores[$name]) ?>"></i><b><?= esc_html(number_format($scores[$name], 1)) ?></b></li>
+        <?php $none = Labels::basis($main, $name) === 'none' ?><li<?= $none ? ' class="pa-empty"' : '' ?>><span><?= esc_html($t("score_$name")) ?></span><i style="--v:<?= esc_attr($none ? '0' : (string) $scores[$name]) ?>"></i><b><?= esc_html($none ? $t('no_facts') : number_format($scores[$name], 1)) ?></b></li>
         <?php endforeach ?>
     </ul>
     <p class="pa-note"><?= esc_html($t("confidence_{$scores['confidence']}")) ?> <?= esc_html($t('scores_note')) ?></p>

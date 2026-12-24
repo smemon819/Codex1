@@ -69,7 +69,7 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 ---
 
-> **Tasks 1 to 5 are built.** The code is in `engine/` and `plugin/`, so it is not repeated here. On 2026-12-24 the engine tests, `plugin/tests/store.php` and `plugin/tests/pages.js` all passed.
+> **Tasks 1 to 7 and 9 are built.** The code is in `engine/` and `plugin/`, so it is not repeated here. On 2026-12-24 the engine tests, `plugin/tests/store.php`, `pages.js` and `admin.js` all passed.
 
 ### Task 1: Engine: shop prices, used prices, filters and labels
 
@@ -166,17 +166,17 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 **Interfaces:** consumes `Filter::apply()`. Address words: `brand[]`, `min`, `max`, `ram`, `storage`, `stock`, `f[]`, `sort` (`price`, `new`, or a name in `Scorer::NAMES`), `q`.
 
-- [ ] **Step 1: Write the tests.**
+- [x] **Step 1: Write the tests.**
   - Brand Samsung with maximum 100,000 shows only Samsung phones, each with a matching size and price.
   - 12GB RAM with maximum 100,000 shows none, and says which filter to loosen.
   - NFC shows a line such as "9 phones left out because we could not confirm this".
   - Bad input (`min=abc`, `sort=x`, `f[]=x`, `brand=a` where a list is expected) shows the page without that filter and never gives an error.
   - Filters stay in the address, so a filtered list can be shared on WhatsApp.
   - Search finds "redmi note 15", "sasta mobile" and "achi battery".
-- [ ] **Step 2: Run them and see them fail.**
-- [ ] **Step 3: Build a plain GET form** that works without JavaScript. On small screens the filters sit in a closed `<details>` with the number of active filters. Budget buttons: under 40,000; 40,000 to 60,000; 60,000 to 100,000; 100,000 to 150,000; above 150,000; or an own minimum and maximum.
-- [ ] **Step 4: Search.** Match the name first. Then turn words from a fixed list into filters or sorting. First list: `sasta` (sort by price), `battery`, `camera`, `gaming`, `5g`, and their Urdu spellings.
-- [ ] **Step 5: Run the tests and commit** `Add the phone list with filters`
+- [x] **Step 2: Run them and see them fail.**
+- [x] **Step 3: Build a plain GET form** that works without JavaScript. On small screens the filters sit in a closed `<details>` with the number of active filters. Budget buttons: under 40,000; 40,000 to 60,000; 60,000 to 100,000; 100,000 to 150,000; above 150,000; or an own minimum and maximum.
+- [x] **Step 4: Search.** Match the name first. Then turn words from a fixed list into filters or sorting. First list: `sasta` (sort by price), `battery`, `camera`, `gaming`, `5g`, and their Urdu spellings.
+- [x] **Step 5: Run the tests and commit** `Add the phone list with filters`
 
 ### Task 7: Finder and compare pages
 
@@ -184,11 +184,11 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 **Interfaces:** consumes `Finder::find()` with `budget`, `need`, `needs_5g`, `min_storage`, `brand`. Compare takes phone ids in `a`, `b` and optional `c`.
 
-- [ ] **Step 1: Write the tests.** Rs 80,000 for camera never starts with the itel City 300i. The A07 never leads a group. No phone appears twice. Each result shows its size, best shop, price and confidence label. "Used" shows the checklist link. Compare with two phones shows them side by side at 900 px and still fits at 360 px. An unknown or repeated id is ignored with a clear message.
-- [ ] **Step 2: Run them and see them fail.**
-- [ ] **Step 3: Build both pages.** The first phone in each group is open and the others sit in `<details>`. An empty group says why it is empty.
-- [ ] **Step 4: Add shortcodes** `[phone_finder lang="ur"]` and `[phone_list lang="ur"]`, so both can be placed in an Elementor page.
-- [ ] **Step 5: Run the tests and commit** `Add the finder and compare pages`
+- [x] **Step 1: Write the tests.** Rs 80,000 for camera never starts with the itel City 300i. The A07 never leads a group. No phone appears twice. Each result shows its size, best shop, price and confidence label. Compare with two phones shows them side by side at 900 px and still fits at 360 px. An unknown or repeated id is ignored with a clear message.
+- [x] **Step 2: Run them and see them fail.**
+- [x] **Step 3: Build both pages.** The first phone in each group is open and the others sit in `<details>`. An empty group says why it is empty.
+- [x] **Step 4: Add shortcodes** `[phone_finder lang="ur"]` and `[phone_list lang="ur"]`, so both can be placed in an Elementor page.
+- [x] **Step 5: Run the tests and commit** `Add the finder and compare pages`
 
 ### Task 8: Used phones
 
@@ -202,6 +202,7 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 - [ ] **Step 4: Check the two search addresses by hand** in a normal browser before using them. [ASSUMPTION] OLX: `https://www.olx.com.pk/items/q-redmi-note-15`. Facebook: `https://www.facebook.com/marketplace/search/?query=redmi%20note%2015`. If one does not work, link to the site's front page.
 - [ ] **Step 5: Write the checklist page** in both languages: check the IMEI with PTA (confirm the current steps on PTA's own site first), match the IMEI on the phone and box, check the original box and bill, test the screen, cameras, charging, SIM and speaker, check that the old owner's Google, Xiaomi or Samsung account is removed, meet in a safe public place, and never pay in advance.
 - [ ] **Step 6: Run the tests and commit** `Add used prices and the used phone checklist`
+- [ ] **Also:** add the "used" choice to the finder with the checklist link, and used price ranges to the Prices screen.
 
 ### Task 9: Admin: approval list, price entry and undo
 
@@ -209,14 +210,14 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 **Interfaces:** consumes `Store::changes()`, `approve()`, `refuse()`, `undo()`, `propose()`.
 
-- [ ] **Step 1: Write the tests.** A visitor and an Editor cannot open the page. A request without a nonce changes nothing. Approve, refuse and undo each work once. Typing a Mega.pk price adds the offer. A Mega.pk offer with a link to another site is refused with a clear message.
-- [ ] **Step 2: Run them and see them fail.**
-- [ ] **Step 3: Build three screens** under "Phone Advisor":
+- [x] **Step 1: Write the tests.** A visitor and an Editor cannot open the page. A request without a nonce changes nothing. Approve, refuse and undo each work once. Typing a Mega.pk price adds the offer. A Mega.pk offer with a link to another site is refused with a clear message.
+- [x] **Step 2: Run them and see them fail.**
+- [x] **Step 3: Build three screens** under "Phone Advisor":
   1. **Waiting:** each held change with old and new values side by side, the reasons, source links, Approve and Refuse. When the live phone changed after the proposal, say so and ask for a new check.
-  2. **Prices:** choose a phone and size, then correct or add an offer from an allowed shop (price, stock, PTA approved, link) or a used range (lowest, highest, number of ads). Today's date is filled in.
+  2. **Prices:** choose a phone and size, then correct or add an offer from an allowed shop (price, stock, PTA approved, link). Today's date is filled in.
   3. **History:** the last 50 published changes with Undo.
-- [ ] **Step 4: Show the number of waiting changes** beside the menu name.
-- [ ] **Step 5: Run the tests and commit** `Add the approval list and price entry`
+- [x] **Step 4: Show the number of waiting changes** beside the menu name.
+- [x] **Step 5: Run the tests and commit** `Add the approval list and price entry`
 
 ### Task 10: Speed
 
@@ -259,4 +260,4 @@ Robots rules are not the same as a site's terms. Read the terms of PriceOye, Meg
 
 ## Order
 
-Tasks 1 to 5 are done and give a site you can open and check. Tasks 6 to 9 add filters, the finder, used phones and approvals. Tasks 10 and 11 make it ready for hosting.
+Tasks 1 to 7 and 9 are done and give a site you can open and check. Task 8 adds used phones. Tasks 10 and 11 make it ready for hosting.

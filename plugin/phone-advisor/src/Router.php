@@ -7,7 +7,7 @@ namespace PhoneAdvisor\Wp;
 final class Router
 {
     /** Page => address without the language part. */
-    public const PAGES = ['list' => 'phones'];
+    public const PAGES = ['list' => 'phones', 'finder' => 'find-a-phone', 'compare' => 'compare-phones'];
 
     public static function register(): void
     {
@@ -22,6 +22,9 @@ final class Router
         add_filter('pre_get_document_title', self::title(...), 99);
         // Yoast SEO would print a second canonical link, title and description.
         add_filter('wpseo_frontend_presenters', fn ($presenters) => get_query_var('pa_page') ? [] : $presenters);
+        foreach (['phone_list' => 'list', 'phone_finder' => 'finder'] as $code => $page) {
+            add_shortcode($code, fn ($atts): string => self::shortcode($page, (array) $atts));
+        }
         add_action('init', fn () => wp_register_sitemap_provider('phones', new Sitemap()));
     }
 
@@ -58,9 +61,18 @@ final class Router
 
     public static function styles(): void
     {
+        wp_register_style('phone-advisor', plugins_url('assets/pa.css', PHONE_ADVISOR_DIR . '/phone-advisor.php'), [], PHONE_ADVISOR_VERSION);
         if (get_query_var('pa_page')) {
-            wp_enqueue_style('phone-advisor', plugins_url('assets/pa.css', PHONE_ADVISOR_DIR . '/phone-advisor.php'), [], PHONE_ADVISOR_VERSION);
+            wp_enqueue_style('phone-advisor');
         }
+    }
+
+    /** For Elementor or any page: [phone_finder lang="ur"] or [phone_list lang="ur"]. The form opens the full page. */
+    private static function shortcode(string $page, array $atts): string
+    {
+        wp_enqueue_style('phone-advisor');
+        $lang = ($atts['lang'] ?? '') === 'ur' ? 'ur' : 'en';
+        return '<div class="pa" lang="' . $lang . '" dir="' . ($lang === 'ur' ? 'rtl' : 'ltr') . '">' . View::render($page, $lang, Store::all(), '', true) . '</div>';
     }
 
     /** Tells Google which page is for which language. */
@@ -74,6 +86,10 @@ final class Router
         printf("<link rel=\"canonical\" href=\"%s\">\n", esc_url(self::url($page, get_query_var('pa_lang'), $id)));
         foreach (['en-PK' => 'en', 'ur-PK' => 'ur', 'x-default' => 'en'] as $code => $lang) {
             printf("<link rel=\"alternate\" hreflang=\"%s\" href=\"%s\">\n", $code, esc_url(self::url($page, $lang, $id)));
+        }
+        // Google should index the plain page, not every mix of filters.
+        if (Request::isUsed()) {
+            echo "<meta name=\"robots\" content=\"noindex,follow\">\n";
         }
         printf("<meta name=\"description\" content=\"%s\">\n", esc_attr(View::description($page, get_query_var('pa_lang'), Store::all()[$id] ?? null)));
     }
@@ -94,7 +110,7 @@ final class Router
         $wp_query->is_home = false;
         status_header(200);
         get_header();
-        echo '<main id="content" class="pa">', View::render($page, get_query_var('pa_lang'), $phones, get_query_var('pa_id')), '</main>';
+        echo '<main id="content" class="pa" lang="', esc_attr(get_query_var('pa_lang')), '" dir="', get_query_var('pa_lang') === 'ur' ? 'rtl' : 'ltr', '">', View::render($page, get_query_var('pa_lang'), $phones, get_query_var('pa_id')), '</main>';
         get_footer();
         exit;
     }

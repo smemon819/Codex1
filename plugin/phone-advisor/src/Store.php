@@ -102,6 +102,43 @@ final class Store
         return ['decision' => $holds ? 'hold' : 'publish', 'reasons' => $holds];
     }
 
+    /**
+     * Saves one shop's offer that a person has just checked.
+     *
+     * @param array{shop: string, price: int, stock: string, pta: ?bool, url: string} $offer
+     * @return array{decision: string, reasons: list<string>}
+     */
+    public static function setOffer(string $phoneId, string $size, array $offer, \DateTimeImmutable $today): array
+    {
+        global $wpdb;
+        $row = self::live($phoneId);
+        $index = $row ? array_search($size, array_column($row['variants'], 'variant'), true) : false;
+        if ($index === false) {
+            return ['decision' => 'reject', 'reasons' => ['This phone or size does not exist.']];
+        }
+        // A new proposal would replace the waiting one, and that work would be lost without a word.
+        if ($wpdb->get_var($wpdb->prepare("SELECT id FROM {$wpdb->prefix}pa_changes WHERE phone_id = %s AND status = 'held'", $phoneId))) {
+            return ['decision' => 'reject', 'reasons' => ['This phone has a change waiting. Approve or refuse it first.']];
+        }
+        $offers = $row['variants'][$index]['offers'] ?? [];
+        $place = array_search($offer['shop'], array_column($offers, 'shop'), true);
+        $offers[$place === false ? count($offers) : $place] = $offer + ['checked' => $today->format('Y-m-d')];
+        $row['variants'][$index]['offers'] = $offers;
+        return self::propose($row, $today);
+    }
+
+    public static function countHeld(): int
+    {
+        global $wpdb;
+        return (int) $wpdb->get_var("SELECT COUNT(*) FROM {$wpdb->prefix}pa_changes WHERE status = 'held'");
+    }
+
+    /** True when the live phone is still what the change needs: its old data to approve, its new data to undo. */
+    public static function fits(object $change): bool
+    {
+        return self::encode(self::live($change->phone_id)) === ($change->status === 'held' ? $change->old_data : $change->new_data);
+    }
+
     /** @return list<object> */
     public static function changes(string $status, int $limit = 50): array
     {
@@ -113,7 +150,7 @@ final class Store
     public static function approve(int $id): bool
     {
         $change = self::change($id, 'held');
-        if (!$change || self::encode(self::live($change->phone_id)) !== $change->old_data) {
+        if (!$change || !self::fits($change)) {
             return false;
         }
         self::write($change->phone_id, $change->new_data);
@@ -141,7 +178,7 @@ final class Store
     {
         global $wpdb;
         $change = self::change($id, 'published');
-        if (!$change || self::encode(self::live($change->phone_id)) !== $change->new_data) {
+        if (!$change || !self::fits($change)) {
             return false;
         }
         if ($change->old_data === null) {

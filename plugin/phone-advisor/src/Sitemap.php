@@ -19,7 +19,9 @@ final class Sitemap extends \WP_Sitemaps_Provider
         }
         $urls = [];
         foreach (['en', 'ur'] as $lang) {
-            $urls[] = ['loc' => Router::url('list', $lang)];
+            foreach (array_keys(Router::PAGES) as $page) {
+                $urls[] = ['loc' => Router::url($page, $lang)];
+            }
             foreach (array_keys(Store::all()) as $id) {
                 $urls[] = ['loc' => Router::url('phone', $lang, $id)];
             }

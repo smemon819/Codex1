@@ -54,4 +54,14 @@ $small = $rows['oppo-a6'];
 array_pop($small['variants']);
 $ok('removing a size waits for a person', str_contains(implode(' ', Store::propose($small, $today)['reasons']), 'size removed'));
 
+$typed = ['shop' => 'mega', 'price' => 70500, 'stock' => 'in_stock', 'pta' => true, 'url' => 'https://www.mega.pk/test'];
+$size = $row['variants'][0]['variant'];
+$ok('a typed price waits while another change is waiting', Store::setOffer('oppo-a6', $small['variants'][0]['variant'], $typed, $today)['decision'] === 'reject');
+$ok('a typed price is saved', Store::setOffer('redmi-note-15', $size, $typed, $today)['decision'] === 'publish');
+$saved = array_column(Store::all()['redmi-note-15']['variants'][0]['offers'], null, 'shop')['mega'] ?? [];
+$ok('with the date it was checked', $saved === $typed + ['checked' => PHONE_ADVISOR_TODAY]);
+$ok('a typed link to another site is refused', Store::setOffer('redmi-note-15', $size, ['url' => 'https://example.com/'] + $typed, $today)['decision'] === 'reject');
+$ok('a typed price for an unknown size is refused', Store::setOffer('redmi-note-15', '1GB', $typed, $today)['decision'] === 'reject');
+$ok('an unknown shop is refused', Store::setOffer('redmi-note-15', $size, ['shop' => 'daraz'] + $typed, $today)['decision'] === 'reject');
+
 $failed ? WP_CLI::error("$failed tests failed") : WP_CLI::success('All store tests passed');

@@ -3,10 +3,13 @@ declare(strict_types=1);
 
 namespace PhoneAdvisor\Wp;
 
+use PhoneAdvisor\Filter;
+use PhoneAdvisor\Finder;
 use PhoneAdvisor\Labels;
 use PhoneAdvisor\Offers;
 use PhoneAdvisor\Phone;
 use PhoneAdvisor\Scorer;
+use PhoneAdvisor\Search;
 
 /** Prepares the data of a page and draws its template. */
 final class View
@@ -17,21 +20,30 @@ final class View
         return new \DateTimeImmutable(defined('PHONE_ADVISOR_TODAY') ? PHONE_ADVISOR_TODAY : current_datetime()->format('Y-m-d'));
     }
 
-    /** @param array<string, array<string, mixed>> $rows live rows by id */
-    public static function render(string $page, string $lang, array $rows, string $id = ''): string
+    /**
+     * @param array<string, array<string, mixed>> $rows live rows by id
+     * @param bool $inside true for a shortcode, where the theme already shows a main heading
+     */
+    public static function render(string $page, string $lang, array $rows, string $id = '', bool $inside = false): string
     {
         $today = self::today();
         $phones = array_map(fn (array $row): array => Phone::fromModel($row, $today), $rows);
         $scores = Scorer::scoreAll(array_merge(...array_values($phones ?: [[]])), (int) $today->format('Y'));
         $t = fn (string $key, array $fill = []): string => Words::get($key, $lang, $fill);
-        $data = $page === 'phone' ? self::phone($rows[$id], $phones[$id], $scores, $lang) : ['cards' => self::cards($rows, $phones, $scores)];
-        return self::template($page, $data + ['t' => $t, 'lang' => $lang]);
+        $query = $inside ? [] : wp_unslash($_GET);
+        $data = match ($page) {
+            'phone' => self::phone($rows[$id], $phones[$id], $scores, $lang),
+            'list' => self::list($rows, $phones, $scores, Request::list($query, self::brands($rows))),
+            'finder' => self::finder($rows, $phones, $scores, Request::finder($query, self::brands($rows))),
+            'compare' => self::compare($rows, $phones, $scores, Request::compare($query, $rows)),
+        };
+        return self::template($page, $data + ['t' => $t, 'lang' => $lang, 'page' => $page, 'id' => $id, 'inside' => $inside]);
     }
 
     /** @param ?array<string, mixed> $row */
     public static function title(string $page, string $lang, ?array $row): string
     {
-        $title = $row ? Words::get('phone_title', $lang, ['name' => $row['name']]) : Words::get('list_title', $lang);
+        $title = $row ? Words::get('phone_title', $lang, ['name' => $row['name']]) : Words::get("{$page}_title", $lang);
         return $title . ' - ' . get_bloginfo('name');
     }
 
@@ -39,7 +51,7 @@ final class View
     public static function description(string $page, string $lang, ?array $row): string
     {
         if (!$row) {
-            return Words::get('list_description', $lang);
+            return Words::get("{$page}_description", $lang);
         }
         $offers = [];
         foreach ($row['variants'] as $variant) {
@@ -94,29 +106,134 @@ final class View
             'gone' => $gone,
             'deal' => self::deal($blocks),
             'main' => $main,
+            'known' => self::known(...),
             'scores' => $scores[$main->id],
             'labels' => Labels::pick($main, $scores[$main->id]),
-            'five' => $main->get('network') === '4G' ? 'five_no' : (array_intersect(['n78', 'n41'], $main->get('bands_5g') ?? []) ? 'five_yes' : 'five_unknown'),
+            'five' => self::fiveG($main),
             'schema' => self::schema($row, $blocks, $lang),
         ];
     }
 
-    /**
-     * Phones that a shop has in stock, cheapest first.
-     *
-     * @return list<array{id: string, name: string, brand: string, price: int, sizes: int, labels: array<string, mixed>}>
-     */
-    private static function cards(array $rows, array $phones, array $scores): array
+    /** @return list<string> */
+    private static function brands(array $rows): array
     {
+        $brands = array_values(array_unique(array_column($rows, 'brand')));
+        natcasesort($brands);
+        return array_values($brands);
+    }
+
+    private static function fiveG(Phone $phone): string
+    {
+        return $phone->get('network') === '4G' ? 'five_no' : (array_intersect(['n78', 'n41'], $phone->get('bands_5g') ?? []) ? 'five_yes' : 'five_unknown');
+    }
+
+    /** The word for a yes or no fact. */
+    private static function known(Phone $phone, string $fact): string
+    {
+        return match ($phone->get($fact)) {
+            true => 'yes',
+            false => 'no',
+            default => 'unknown',
+        };
+    }
+
+    /**
+     * The phone list after search and filters. A phone is listed in its cheapest matching size.
+     *
+     * @param array<string, mixed> $wants from Request::list()
+     * @return array<string, mixed>
+     */
+    private static function list(array $rows, array $phones, array $scores, array $wants): array
+    {
+        $today = self::today();
+        // Only sizes that a shop has now. Their price is from today's best offer.
+        $sizes = array_values(array_filter(array_merge(...array_values($phones ?: [[]])), fn (Phone $p) => Offers::best($p->offers, $today) !== null));
+        $search = Search::read($wants['q']);
+        $run = function (array $wants) use ($sizes, $search, $today): array {
+            $named = array_values(array_filter($sizes, fn (Phone $p) => Search::matches($p, $wants['q'] === '' ? [] : $search['words'])));
+            $filters = array_filter(['brand' => $wants['brand'], 'min' => $wants['min'], 'max' => $wants['max'], 'ram' => $wants['ram'], 'storage' => $wants['storage'], 'features' => $wants['f']]);
+            if ($wants['q'] !== '') {
+                $filters['features'] = array_unique([...$filters['features'] ?? [], ...$search['features']]);
+                $filters['max'] = min($filters['max'] ?? PHP_INT_MAX, $search['max'] ?? PHP_INT_MAX);
+                if ($filters['max'] === PHP_INT_MAX) {
+                    unset($filters['max']);
+                }
+            }
+            return Filter::apply($named, $filters, $today);
+        };
+        $result = $run($wants);
         $cards = [];
-        foreach ($rows as $id => $row) {
-            $main = self::cheapest($phones[$id], self::today());
-            if ($main) {
-                $cards[] = ['id' => $id, 'name' => $row['name'], 'size' => $main->variant, 'price' => $main->get('shop_price'), 'labels' => Labels::pick($main, $scores[$main->id])];
+        foreach ($result['sizes'] as $id => $matching) {
+            $main = self::cheapest($matching, $today);
+            $cards[] = ['id' => $id, 'main' => $main, 'name' => $rows[$id]['name'], 'size' => $main->variant, 'price' => $main->get('shop_price'), 'labels' => Labels::pick($main, $scores[$main->id]), 'scores' => $scores[$main->id]];
+        }
+        $sort = $wants['sort'] ?: $search['sort'] ?? 'price';
+        usort($cards, function (array $a, array $b) use ($sort): int {
+            // Phones with no facts for this score come last. A phone we know little about comes after the others, as in the finder.
+            $rank = fn (array $c): array => $sort === 'price' ? [] : [Labels::basis($c['main'], $sort) === 'none', $c['scores']['confidence'] === 'low', -$c['scores'][$sort]];
+            return [...$rank($a), $a['price'], $a['id']] <=> [...$rank($b), $b['price'], $b['id']];
+        });
+        // Nothing found: say how many phones each filter alone keeps away.
+        $loosen = [];
+        if (!$cards) {
+            foreach (['q' => '', 'brand' => [], 'min' => null, 'max' => null, 'ram' => null, 'storage' => null, 'f' => []] as $name => $none) {
+                $count = $wants[$name] === $none ? 0 : count($run([$name => $none] + $wants)['sizes']);
+                if ($count) {
+                    $loosen[$name] = $count;
+                }
             }
         }
-        usort($cards, fn (array $a, array $b) => [$a['price'], $a['id']] <=> [$b['price'], $b['id']]);
-        return $cards;
+        $active = count(array_filter([$wants['brand'], $wants['min'], $wants['max'], $wants['ram'], $wants['storage'], ...$wants['f']]));
+        return ['cards' => $cards, 'unknown' => $result['unknown'], 'wants' => $wants, 'sort' => $sort, 'loosen' => $loosen, 'active' => $active, 'brands' => self::brands($rows), 'any' => (bool) $sizes];
+    }
+
+    /**
+     * @param array<string, mixed> $wants from Request::finder()
+     * @return array<string, mixed>
+     */
+    private static function finder(array $rows, array $phones, array $scores, array $wants): array
+    {
+        $groups = [];
+        if ($wants['budget'] && $wants['need']) {
+            $byId = array_column(array_merge(...array_values($phones ?: [[]])), null, 'id');
+            $ask = array_filter(['budget' => $wants['budget'], 'need' => $wants['need'], 'needs_5g' => $wants['5g'], 'min_storage' => $wants['storage'], 'brand' => $wants['brand']]);
+            $found = Finder::find(array_values($byId), $ask, self::today());
+            foreach ($found as $group => $ids) {
+                $groups[$group] = array_map(function (string $id) use ($byId, $rows, $scores): array {
+                    $phone = $byId[$id];
+                    return [
+                        'id' => $phone->model, 'name' => $phone->name, 'size' => $phone->variant, 'price' => $phone->get('shop_price'), 'shop' => Offers::best($phone->offers, self::today())['shop'],
+                        'labels' => Labels::pick($phone, $scores[$id]), 'confidence' => $scores[$id]['confidence'], 'issue' => $phone->hasActiveIssue(), 'text' => $rows[$phone->model]['text'],
+                    ];
+                }, $ids);
+            }
+        }
+        // The longest lasting phone may already stand in another group. Then name it, so the visitor does not miss it.
+        $above = null;
+        if ($groups && !$groups['longest']) {
+            $lasting = array_filter(array_map(fn (string $id) => $byId[$id], [...$found['best'], ...$found['cheaper']]), fn (Phone $p) => $p->get('updates_until') !== null && !$p->hasActiveIssue());
+            $long = fn (Phone $p): array => [$scores[$p->id]['confidence'] !== 'low', $scores[$p->id]['longevity'] + $scores[$p->id]['durability']];
+            usort($lasting, fn (Phone $a, Phone $b) => $long($b) <=> $long($a));
+            $above = $lasting ? ['id' => $lasting[0]->model, 'name' => $lasting[0]->name] : null;
+        }
+        return ['wants' => $wants, 'groups' => $groups, 'above' => $above, 'brands' => self::brands($rows)];
+    }
+
+    /**
+     * @param array{ids: list<string>, ignored: bool} $asked from Request::compare()
+     * @return array<string, mixed>
+     */
+    private static function compare(array $rows, array $phones, array $scores, array $asked): array
+    {
+        $columns = [];
+        foreach ($asked['ids'] as $id) {
+            $size = self::cheapest($phones[$id], self::today());
+            $main = $size ?? $phones[$id][0];
+            $columns[] = ['row' => $rows[$id], 'main' => $main, 'price' => $size?->get('shop_price'), 'shop' => $size ? Offers::best($size->offers, self::today())['shop'] : null, 'scores' => $scores[$main->id], 'five' => self::fiveG($main)];
+        }
+        $names = array_column($rows, 'name', 'id');
+        natcasesort($names);
+        return ['columns' => $columns, 'ignored' => $asked['ignored'], 'names' => $names, 'known' => self::known(...)];
     }
 
     /** @param list<Phone> $sizes */

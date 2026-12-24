@@ -10,9 +10,8 @@
 .pa ul{list-style:none}
 .pa section>ul:not([class]) li{padding-block:4px;padding-inline-start:18px;position:relative}
 .pa section>ul:not([class]) li::before{content:"";position:absolute;inset-inline-start:0;top:.95em;width:8px;height:2px;background:var(--soft)}
-.pa-nav{display:flex;justify-content:space-between;gap:16px}
+.pa-nav{display:flex}
 .pa-nav a{padding-block:10px}
-.pa-nav a:only-child{margin-inline-start:auto}
 .pa-labels{display:grid;gap:8px}
 .pa-labels div{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
 .pa .pa-labels dt{color:var(--soft)}
@@ -27,7 +26,7 @@
 .pa-size li small b{color:var(--ink)}
 /* The lowest price looks like a shop's price tag, with the hole on its leading edge. */
 .pa-size .pa-low{background:radial-gradient(circle at 14px 50%,#fff 0 5px,transparent 5.5px) var(--tag);border:0;border-radius:6px;padding:12px 12px 12px 30px}
-[dir=rtl] .pa-size .pa-low{background:radial-gradient(circle at calc(100% - 14px) 50%,#fff 0 5px,transparent 5.5px) var(--tag);padding:12px 30px 12px 12px}
+.pa[dir=rtl] .pa-size .pa-low{background:radial-gradient(circle at calc(100% - 14px) 50%,#fff 0 5px,transparent 5.5px) var(--tag);padding:12px 30px 12px 12px}
 .pa-size .pa-low strong{font-size:1.5rem;font-weight:800}
 .pa-size .pa-low small,.pa-size .pa-low a{color:var(--ink)}
 .pa-size small .pa-ask{color:var(--bad)}
@@ -39,7 +38,7 @@
 .pa .pa-facts th{width:36%;padding-inline-end:14px;font-weight:600}
 .pa-scores li{display:grid;grid-template-columns:minmax(8em,30%) 1fr 2.4em;gap:12px;align-items:center;padding-block:5px}
 .pa-scores i{height:10px;border-radius:5px;background:linear-gradient(var(--ink),var(--ink)) no-repeat var(--from,left)/calc(var(--v)*10%) 100% #e6e9f1}
-[dir=rtl] .pa-scores i{--from:right}
+.pa[dir=rtl] .pa-scores i{--from:right}
 .pa-scores b{text-align:end;font-variant-numeric:tabular-nums}
 .pa-two{display:grid;gap:0 32px}
 .pa-buy,.pa-skip{border-inline-start:4px solid var(--good);padding-inline-start:14px}
@@ -51,8 +50,50 @@
 .pa-from strong{font-size:1.25rem;font-weight:800}
 .pa .pa-from bdi{color:var(--soft);margin-inline-start:6px}
 @media(min-width:700px){.pa-two{grid-template-columns:1fr 1fr}.pa .pa-list{grid-template-columns:1fr 1fr;column-gap:32px}}
+.pa-nav{flex-wrap:wrap;justify-content:flex-start;gap:0 20px}
+.pa-nav a[hreflang]{margin-inline-start:auto}
+.pa-nav [aria-current]{color:var(--ink);font-weight:700;text-decoration:none}
+.pa .pa-form{border-block:2px solid var(--ink);padding-block:16px;margin-block:0 20px}
+.pa .pa-form input:not([type=checkbox],[type=radio]),.pa .pa-form select{display:block;width:100%;height:48px;margin:4px 0 0;padding:0 12px;border:1px solid #8b94a8;border-radius:6px;background:#fff;color:var(--ink);font:inherit;line-height:1.4}
+.pa .pa-form button{min-height:48px;padding:0 22px;border:0;border-radius:6px;background:var(--ink);color:#fff;font:inherit;font-weight:700;line-height:1.5;cursor:pointer}
+.pa .pa-form button:hover{background:#24386a}
+.pa :is(input,select,button,summary):focus-visible{outline:3px solid #1d4fa8;outline-offset:2px}
+.pa-search{display:grid;grid-template-columns:1fr auto;gap:4px 8px;align-items:end}
+.pa-search label,.pa-search small{grid-column:1/-1}
+.pa .pa-search label{font-weight:700}
+.pa small{font-size:.875rem;color:var(--soft)}
+.pa .pa-ranges{display:flex;flex-wrap:wrap;gap:8px;margin-block:14px 6px}
+.pa-ranges a{display:block;border:1px solid #8b94a8;border-radius:20px;padding:7px 14px;text-decoration:none;color:var(--ink)}
+.pa-ranges [aria-current]{background:var(--tag);border-color:var(--tag);font-weight:700}
+.pa summary{cursor:pointer;padding-block:10px;font-weight:700}
+.pa-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;align-items:end}
+.pa fieldset{border:0;margin:18px 0 0;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap:2px 20px}
+.pa legend{padding:0;margin-block-end:4px;font-weight:700}
+.pa fieldset label,.pa .pa-check{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.pa :is([type=checkbox],[type=radio]){width:20px;height:20px;margin:0;flex:none;accent-color:var(--ink)}
+.pa form p{margin-block-start:14px;display:flex;flex-wrap:wrap;gap:16px;align-items:center}
+.pa .pa-needs{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:8px}
+.pa .pa-needs label{border:1px solid #8b94a8;border-radius:6px;padding:4px 12px}
+.pa .pa-needs label:has(:checked){background:var(--tag);border-color:var(--tag);font-weight:700}
+.pa-pick{padding-block:12px;border-block-end:1px solid var(--line)}
+.pa .pa-pick h3{font-size:1.15rem}
+.pa-group>.pa-pick{background:var(--tag-soft);border:0;border-radius:6px;padding:14px}
+.pa .pa-ask{color:var(--bad)}
+.pa table.pa-compare{width:100%;table-layout:fixed;border-collapse:collapse;margin:0;font-size:1rem}
+.pa .pa-compare :is(th,td){border:0;background:none;padding:4px 10px 4px 0;text-align:start;vertical-align:top;overflow-wrap:anywhere}
+.pa[dir=rtl] .pa-compare :is(th,td){padding:4px 0 4px 10px}
+.pa .pa-compare thead th{position:sticky;top:0;background:#fff;border-block-end:2px solid var(--ink);font-weight:700;padding-block:10px}
+.pa .pa-compare tbody th{font-size:.9rem;font-weight:600;color:var(--soft);padding-block-start:12px}
+.pa .pa-compare tbody tr+tr td{border-block-end:1px solid var(--line);padding-block-end:12px}
+.pa .pa-compare .pa-head{font-size:1.25rem;color:var(--ink);padding-block-start:28px}
+.pa .pa-more{margin-block-start:20px}
+.pa .pa-form select{text-overflow:ellipsis;padding-inline-end:24px}
+.pa-wide{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.pa-scores .pa-empty i{display:none}
+.pa-scores .pa-empty b{grid-column:2/-1;font-weight:400;color:var(--soft)}
+.pa-win{background:var(--tag);border-radius:4px;padding:1px 8px}
 /* Urdu needs taller lines. The phone's own Nastaliq font is used, so nothing is downloaded. */
-[lang|=ur] .pa{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
-[lang|=ur] .pa h1,[lang|=ur] .pa h2,[lang|=ur] .pa h3{line-height:1.9}
-[lang|=ur] .pa bdi[dir=ltr],[lang|=ur] .pa strong,[lang|=ur] .pa-scores b,.pa-nav [lang=en]{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pa[lang|=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}
+.pa[lang|=ur] :is(h1,h2,h3){line-height:1.9}
+.pa[lang|=ur] :is(bdi[dir=ltr],strong,.pa-scores b,.pa-compare b,input[dir=ltr]),.pa-nav [lang=en]{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 .pa-nav [lang=ur]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Urdu Typesetting",serif;line-height:2.2}

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Phone Advisor
  * Description: Phone pages, price comparison, filters and finder in English and Urdu.
- * Version: 0.1.0
+ * Version: 0.2.0
  * Requires at least: 7.0
  * Requires PHP: 8.3
  */
@@ -10,7 +10,7 @@ declare(strict_types=1);
 
 defined('ABSPATH') || exit;
 
-const PHONE_ADVISOR_VERSION = '0.1.0';
+const PHONE_ADVISOR_VERSION = '0.2.0';
 define('PHONE_ADVISOR_DIR', __DIR__);
 
 spl_autoload_register(function (string $class): void {
@@ -26,13 +26,25 @@ spl_autoload_register(function (string $class): void {
     }
 });
 
-register_activation_hook(__FILE__, function (): void {
-    PhoneAdvisor\Wp\Store::install();
-    PhoneAdvisor\Wp\Router::addRules();
-    flush_rewrite_rules();
-});
-register_deactivation_hook(__FILE__, 'flush_rewrite_rules');
+// WordPress does not run the activation hook when a plugin is updated, so tables and addresses follow the version number.
+add_action('init', function (): void {
+    if (get_option('phone_advisor_version') !== PHONE_ADVISOR_VERSION) {
+        PhoneAdvisor\Wp\Store::install();
+        flush_rewrite_rules();
+        update_option('phone_advisor_version', PHONE_ADVISOR_VERSION);
+    }
+}, 99);
+foreach (['register_activation_hook', 'register_deactivation_hook'] as $hook) {
+    $hook(__FILE__, function (): void {
+        delete_option('phone_advisor_version');
+        // WordPress builds the address list again on the next visit.
+        delete_option('rewrite_rules');
+    });
+}
 PhoneAdvisor\Wp\Router::register();
+if (is_admin()) {
+    PhoneAdvisor\Wp\Admin::register();
+}
 if (defined('WP_CLI') && WP_CLI) {
     WP_CLI::add_command('phone-advisor import', new PhoneAdvisor\Wp\Command());
 }

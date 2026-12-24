@@ -20,18 +20,19 @@ User accounts, user reviews, price alerts, selling phones, a PTA tax calculator,
    - Cheaper choice: costs at least 15% less than the top match.
    - Longest lasting: highest average of longevity and durability, within budget. The update end year must be known.
    - Each phone is shown once, in the size that suits the need best within budget. Other sizes are on its page.
+   - When the longest lasting phone is already in another group, the empty group names it.
    - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
 3. **Phone page.** Quick facts first, in this order: budget, camera, battery time, heat, 5G in Pakistan, screen glass, water and dust rating (IP), screen type (IPS or AMOLED). Then a table of every size (RAM and storage) with its own list price, shop price, stock and date, and a note when a bigger size costs at most 5% more. Then scores, 5G and PTA notes, pros, cons, common issues, user reports with counts, "buy if" and "don't buy if", and sources.
 4. **Phone list with filters.** Every phone on one page, in each language. Filters work together and show how many phones match:
    - Brand.
    - Budget: ready-made ranges (under 40,000; 40,000 to 60,000; 60,000 to 100,000; 100,000 to 150,000; above 150,000) and an own minimum and maximum.
    - Memory: RAM and storage. A phone matches only if one single size meets the memory, budget and stock filters together.
-   - Features: 5G, 5G bands confirmed, AMOLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), IP rating, 6 years of updates, in stock.
+   - Features: 5G, 5G bands confirmed, AMOLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), under-water rating (IP67 or better), 5 more years of updates. Only phones in stock are listed.
    - Sort by price, newest, or any score.
    - A fact we have not confirmed never matches a feature filter. The page says how many phones were left out for this reason.
    - Memory card, NFC, zoom and screen type must be stored as facts before these filters are built.
 5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. When no score is high enough, it shows its "Strongest point" instead. Labels come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
-6. **Compare.** 2 or 3 phones side by side.
+6. **Compare.** 2 or 3 phones side by side. The best score is marked only among phones with enough facts. A score with no facts shows "Not known", here and on every other page, and sorts last.
 7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. A used price range may be shown when a person has looked at 5 or more ads and the site's terms allow it. It is hidden after 30 days. Buttons open a search on OLX and Facebook Marketplace.
 8. **Shop prices.** Each size shows only the shops that have it in stock, cheapest first, with the price, date and link. Shops read: PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and the Samsung Store. A shop without stock is hidden. So is a shop whose stock we cannot check: Daraz (its terms ban using its prices), Mistore and Telemart (they block automated visits) and Bawany Mobile (no prices). Non-PTA offers are never shown. A shop that does not state PTA approval is shown with a note, and its price is never used by the finder or called the lowest. The phone list hides phones that no shop has. Nothing is collected from OLX or Facebook.
 

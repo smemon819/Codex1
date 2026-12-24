@@ -6,6 +6,7 @@ namespace PhoneAdvisor;
 /** "Best for" and "Not good for" labels. They come only from the scores, by fixed rules. */
 final class Labels
 {
+    private const ENOUGH = 0.75;
     private const FACTS = [
         'camera' => ['sensor_size', 'ois', 'ultrawide', 'video_lines', 'camera_review'],
         'performance' => ['benchmark', 'ram_gb', 'storage_speed'],
@@ -17,6 +18,25 @@ final class Labels
     ];
 
     /**
+     * How much stands behind a score: 'enough' to call it a win, only 'part', or 'none' when the score is just the average.
+     */
+    public static function basis(Phone $phone, string $score): string
+    {
+        $share = match (true) {
+            $score === 'value' => 1,
+            $score === 'fiveg' => $phone->get('network') === '4G' || $phone->get('bands_5g') !== null ? 1 : 0,
+            default => self::share($phone, self::FACTS[$score]),
+        };
+        return $share >= self::ENOUGH ? 'enough' : ($share > 0 ? 'part' : 'none');
+    }
+
+    /** @param list<string> $facts */
+    private static function share(Phone $phone, array $facts): float
+    {
+        return count(array_filter($facts, fn (string $f) => $phone->get($f) !== null)) / count($facts);
+    }
+
+    /**
      * @param array<string, float|string> $scores one row of Scorer::scoreAll()
      * @return array{best: list<string>, strongest: ?string, weak: ?string} strongest is set only when no score earns "best"
      */
@@ -24,8 +44,7 @@ final class Labels
     {
         $known = [];
         foreach (self::FACTS as $name => $facts) {
-            $have = count(array_filter($facts, fn (string $f) => $phone->get($f) !== null));
-            if ($have / count($facts) >= 0.75) {
+            if (self::share($phone, $facts) >= self::ENOUGH) {
                 $known[$name] = $scores[$name];
             }
         }
