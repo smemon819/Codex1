@@ -1,0 +1,94 @@
+# Phone advisor for Pakistan: version 1 design
+
+Date: 2026-12-24. Status: waiting for owner review.
+
+## Goal
+
+Help people in Pakistan choose a phone by budget and need, in Urdu and English. AI collects and updates the facts. A person approves risky changes, in about 15 minutes a week.
+
+Version 1 covers 30 phones. It starts only if the 10-phone test passes: at least 9 of 10 correct when the owner checks them.
+
+## Not in version 1
+
+User accounts, user reviews, price alerts, shop listings, a PTA tax calculator, an app, and automatic reading of Facebook or Reddit.
+
+## What visitors get
+
+1. **Finder.** Four questions: budget in PKR, main need, must-haves, new or used. The needs are camera, gaming, battery, long life, parents, and student or work.
+2. **Results.** Three groups with up to 3 phones each. The top phone in each group is open; a button shows the others.
+   - Best match: highest score for the chosen need, within budget.
+   - Cheaper choice: costs at least 15% less than the top match.
+   - Longest lasting: highest longevity score, within budget.
+   - A phone appears in one group only. Groups are filled in the order above. If fewer phones qualify, fewer are shown.
+3. **Phone page.** Prices with date, scores, 5G and PTA notes, pros, cons, common issues, "buy if" and "don't buy if", and sources.
+4. **Compare.** 2 or 3 phones side by side.
+5. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Version 1 has no used prices.
+
+English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
+
+## Parts
+
+| Part | Job | Depends on |
+|---|---|---|
+| Phone record | One record per phone holding facts, both languages, sources and dates | Nothing |
+| Collector | Scheduled AI job that reads allowed sites and proposes changes | Phone record format |
+| Checker | Plain code that applies the rules below: publish or hold | Collector output |
+| Scorer | Plain code that calculates scores | Phone record |
+| WordPress plugin | Stores records, shows pages, finder and approval list | Phone record, scorer |
+
+The AI never writes a score and never publishes directly. It proposes a change, and the checker decides.
+
+## Scores
+
+Each score is 0 to 10, worked out against the other phones on the site.
+
+| Score | Inputs |
+|---|---|
+| Camera | Main sensor size, optical stabilisation, ultra-wide lens, video quality, independent review result |
+| Performance | Chip benchmark, RAM, storage type |
+| Battery | Capacity, charging speed, independent battery test |
+| Longevity | Years of updates left, water protection, common issues |
+| 5G | Confirmed bands: n78 and n41 first, then n40 and n28 |
+| Value | Total score compared with shop price |
+
+A missing input lowers the confidence label, not the score. A phone with a confirmed common issue loses 3 longevity points and cannot be the top phone in any group until the issue is marked fixed.
+
+For the chosen need, the matching score counts for 50%. The other scores share the rest equally. "Parents" uses battery and longevity at 25% each. "Student or work" uses value at 50%. "Gaming" uses performance.
+
+## Publishing rules
+
+These include changes learned from the 10-phone test.
+
+1. **Two prices, not one.** Store the list price and the shop price separately. Shop discounts of 7% to 22% are normal, so a gap between them is not an error by itself.
+2. **Price change.** Publish if the same source moved less than 10% since the last check. Otherwise hold.
+3. **Large gap.** Hold if the list and shop prices differ by more than 25%.
+4. **Stock first.** A discontinued or out-of-stock phone never appears in finder results. Its page stays, with a clear label and newer choices.
+5. **Exact variant.** Compare prices only for the same RAM and storage.
+6. **5G.** Say "works on Pakistan's 5G bands" only when the brand's own page lists the bands. Otherwise say "bands not confirmed".
+7. **Common issue.** Needs 5 or more separate owners across 2 or more sources. Repeated copies of one review count once. A person always approves it.
+8. **Shop reviews.** Ignore reviews about delivery or packing. They say nothing about the phone.
+9. **Old prices.** Hide a price that is more than 14 days old.
+10. **Sources.** Every fact has a link and a date. No source means no publishing.
+
+If a run fails, the site keeps its current data and the owner gets an email. Every change keeps the old version for undo. The job stops when it reaches the monthly spending limit.
+
+## Sites the collector reads
+
+Only sites whose robots.txt allows it, and whose terms the owner has checked. Facts are collected; text and photos are not copied. GSMArena is not scraped. YouTube comments come only through the official API, after its storage rules are checked.
+
+## Halal and trust rules
+
+No ads for gambling, dating, alcohol or interest-based loans. No promotion of interest-based instalments. No images of people. Paid placements are labelled and never change a score.
+
+## Testing
+
+- Scorer and checker: automatic tests for each rule above, using the 10 test phones as data.
+- Finder: tests for empty results, one result, and the no-duplicates rule.
+- Pages: checked in both languages on a small phone screen with slow internet.
+- Before launch: 10 real people try the finder.
+
+## Done when
+
+- 30 phones are live in both languages with sources and dates.
+- One full weekly run finishes without help, and held items appear in the approval list.
+- A phone page loads its main content within 3 seconds on a slow 4G test.
