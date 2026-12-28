@@ -35,7 +35,8 @@
     "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
     "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
     "https://www.mi.com/uk/support/faq/details/KA-454961/",
-    "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html"
+    "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+    "https://www.clair.pk/collections/redmi-14c-poco-c75"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -91,6 +92,11 @@
      "wifi_hours": 16.3,
      "max_temp_c": 42.6
     }
+   },
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/redmi-14c-poco-c75",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -129,7 +135,8 @@
     "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
     "https://androidauthority.com/galaxy-a07-one-ui-8-5-lag-touchscreen-issues-3709684",
     "https://www.sammyfans.com/2026/09/10/samsung-galaxy-a07-owners-unhappy-with-one-ui-8-5-performance/",
-    "https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883p3.php"
+    "https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883p3.php",
+    "https://www.clair.pk/collections/samsung-a07"
    ],
    "quick": {
     "screen": "PLS LCD (IPS type), HD+, 90Hz",
@@ -196,6 +203,11 @@
      "video_lines": 1080,
      "updates_until": 2031
     }
+   },
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/samsung-a07",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -231,7 +243,8 @@
    "sources": [
     "https://www.whatmobile.com.pk/Tecno_Spark-40",
     "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
-    "https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php"
+    "https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php",
+    "https://www.clair.pk/collections/tecno-spark-40"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -277,6 +290,11 @@
      "nfc": false,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/tecno-spark-40",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -391,7 +409,8 @@
    "sources": [
     "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
     "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
-    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18"
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+    "https://www.clair.pk/collections/samsung-a18"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 90Hz",
@@ -449,6 +468,11 @@
      "wifi_hours": 13.4,
      "max_temp_c": 43.8
     }
+   },
+   "covers": {
+    "value": 11,
+    "source": "https://www.clair.pk/collections/samsung-a18",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -487,7 +511,8 @@
     "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
     "https://www.phonearena.com/reviews/samsung-galaxy-a26-review_id7069",
     "https://r2.community.samsung.com/t5/Galaxy-A/Battery-draining-on-Samsung-a26-5G/td-p/21012015",
-    "https://r2.community.samsung.com/t5/Galaxy-A/One-ui-7-issues-on-A26-5g-global-version/td-p/19366001"
+    "https://r2.community.samsung.com/t5/Galaxy-A/One-ui-7-issues-on-A26-5g-global-version/td-p/19366001",
+    "https://www.clair.pk/collections/samsung-a26"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
@@ -547,6 +572,11 @@
       "n78"
      ]
     }
+   },
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/samsung-a26",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -583,7 +613,8 @@
     "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
     "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
     "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
-    "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro"
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+    "https://www.clair.pk/collections/redmi-note-15-pro"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
@@ -644,6 +675,11 @@
      "screen_type": "amoled",
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/redmi-note-15-pro",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -680,7 +716,8 @@
     "https://www.vivo.com/pk/products/param/v80-lite-5g",
     "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
     "https://www.whatmobile.com.pk/Vivo_V80-Lite",
-    "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php"
+    "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php",
+    "https://www.clair.pk/collections/vivo-v80-lite"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
@@ -743,6 +780,11 @@
     "gsmarena": {
      "updates_until": 2031
     }
+   },
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/vivo-v80-lite",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -783,7 +825,8 @@
     "https://www.notebookcheck.net/Infinix-Note-60-Pro.1256147.0.html",
     "https://m.gsmarena.com/infinix_note_60_pro-review-2962p3.php",
     "https://www.mysmartprice.com/performance-test/infinix-note-60-pro-5g-620803",
-    "https://www.theweek.in/review/gadgets/2026/05/13/infinix-note-60-pro-review.amp.html"
+    "https://www.theweek.in/review/gadgets/2026/05/13/infinix-note-60-pro-review.amp.html",
+    "https://www.clair.pk/collections/infinix-note-60-note-60-pro"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
@@ -831,6 +874,11 @@
     "gsmarena": {
      "updates_until": 2031
     }
+   },
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/infinix-note-60-note-60-pro",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -869,7 +917,8 @@
     "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
     "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
     "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
-    "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html"
+    "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+    "https://www.clair.pk/collections/samsung-a57"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
@@ -947,6 +996,11 @@
      "wifi_hours": 14.9,
      "max_temp_c": 47.8
     }
+   },
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/samsung-a57",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1074,7 +1128,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/infinix/infinix-smart-20",
-    "https://www.whatmobile.com.pk/Infinix_Smart-20"
+    "https://www.whatmobile.com.pk/Infinix_Smart-20",
+    "https://www.clair.pk/collections/infinix-smart-20"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -1119,6 +1174,11 @@
      "nfc": true,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/infinix-smart-20",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1165,7 +1225,8 @@
     "https://www.notebookcheck.net/Xiaomi-Redmi-15C-4G-smartphone-review-Ideal-second-phone-with-120-Hz-display-audio-jack.1147375.0.html",
     "https://www.mi.com/global/product/redmi-15c/specs/",
     "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15c",
-    "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C"
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
+    "https://www.clair.pk/collections/redmi-15c"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -1217,6 +1278,11 @@
      "memory_card": true,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/redmi-15c",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1261,7 +1327,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/honor/honor-x6c",
-    "https://www.whatmobile.com.pk/Honor_X6C"
+    "https://www.whatmobile.com.pk/Honor_X6C",
+    "https://www.clair.pk/collections/huawei-honor-x6c"
    ],
    "quick": {
     "screen": "LCD, HD+, 120Hz",
@@ -1303,6 +1370,11 @@
      "memory_card": true,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/huawei-honor-x6c",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1345,7 +1417,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/realme/realme-note-70",
-    "https://www.whatmobile.com.pk/Realme_Note-70"
+    "https://www.whatmobile.com.pk/Realme_Note-70",
+    "https://www.clair.pk/collections/realme-note-70"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 90Hz",
@@ -1387,6 +1460,11 @@
      "nfc": false,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/realme-note-70",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1432,7 +1510,8 @@
    "sources": [
     "https://www.vivo.com/pk/products/param/y05",
     "https://priceoye.pk/mobiles/vivo/vivo-y05",
-    "https://www.whatmobile.com.pk/Vivo_Y05"
+    "https://www.whatmobile.com.pk/Vivo_Y05",
+    "https://www.clair.pk/collections/vivo-y05-y05e-y11d"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -1478,6 +1557,11 @@
      "storage_speed": "emmc5.1",
      "water_rating": 65
     }
+   },
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/vivo-y05-y05e-y11d",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1521,7 +1605,8 @@
    "sources": [
     "https://www.notebookcheck.net/The-predecessor-might-actually-be-the-better-choice-Motorola-Moto-G37-Smartphone-Review.1355595.0.html",
     "https://priceoye.pk/mobiles/motorola/motorola-moto-g37-5g",
-    "https://www.whatmobile.com.pk/Motorola_Moto-G37"
+    "https://www.whatmobile.com.pk/Motorola_Moto-G37",
+    "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -1563,6 +1648,11 @@
      "wifi_hours": 17.7,
      "max_temp_c": 41.3
     }
+   },
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1609,7 +1699,8 @@
     "https://www.notebookcheck.net/Samsung-Galaxy-A17-4G-smartphone-test-Unusually-well-equipped-budget-phone.1146414.0.html",
     "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbcpkd/",
     "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17",
-    "https://www.whatmobile.com.pk/Samsung_Galaxy-A17"
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
+    "https://www.clair.pk/collections/samsung-a17"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 90Hz",
@@ -1661,6 +1752,11 @@
      "wifi_hours": 13.0,
      "max_temp_c": 44.9
     }
+   },
+   "covers": {
+    "value": 11,
+    "source": "https://www.clair.pk/collections/samsung-a17",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1703,7 +1799,8 @@
     "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-4G-smartphone-review-Star-of-the-affordable-mid-range-with-HDR-and-huge-battery.1207068.0.html",
     "https://www.mi.com/global/product/redmi-note-15/specs/",
     "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15",
-    "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15"
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
+    "https://www.clair.pk/collections/redmi-note-15"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
@@ -1754,6 +1851,11 @@
      "memory_card": true,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/redmi-note-15",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1796,7 +1898,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro",
-    "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro"
+    "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
+    "https://www.clair.pk/collections/infinix-hot-60-pro"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
@@ -1834,6 +1937,11 @@
      "memory_card": true,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 5,
+    "source": "https://www.clair.pk/collections/infinix-hot-60-pro",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -1876,7 +1984,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/oppo/oppo-a6",
-    "https://www.whatmobile.com.pk/Oppo_A6"
+    "https://www.whatmobile.com.pk/Oppo_A6",
+    "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -1920,6 +2029,11 @@
      "nfc": false,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 4,
+    "source": "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -2046,7 +2160,8 @@
     "https://www.notebookcheck.net/Strong-but-the-competition-isn-t-sleeping-Samsung-Galaxy-A37-5G-review.1328741.0.html",
     "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a37-5g-awesome-graygreen-256gb-sm-a376bdgvpkd/",
     "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a37-5g",
-    "https://www.whatmobile.com.pk/Samsung_Galaxy-A37"
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
+    "https://www.clair.pk/collections/samsung-a37"
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
@@ -2098,6 +2213,11 @@
      "wifi_hours": 18.6,
      "max_temp_c": 43.4
     }
+   },
+   "covers": {
+    "value": 12,
+    "source": "https://www.clair.pk/collections/samsung-a37",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -2141,7 +2261,8 @@
    "sources": [
     "https://www.vivo.com/pk/products/param/v70-fe",
     "https://priceoye.pk/mobiles/vivo/vivo-v70-fe",
-    "https://www.whatmobile.com.pk/Vivo_V70-FE"
+    "https://www.whatmobile.com.pk/Vivo_V70-FE",
+    "https://www.clair.pk/collections/vivo-v70-v70-fe"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
@@ -2193,6 +2314,11 @@
       "n78"
      ]
     }
+   },
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/vivo-v70-v70-fe",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -2401,7 +2527,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/oppo/oppo-reno15",
-    "https://www.whatmobile.com.pk/Oppo_Reno-15"
+    "https://www.whatmobile.com.pk/Oppo_Reno-15",
+    "https://www.clair.pk/collections/oppo-reno-15"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
@@ -2445,6 +2572,11 @@
      "memory_card": false,
      "zoom": true
     }
+   },
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/oppo-reno-15",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -2581,7 +2713,8 @@
    ],
    "sources": [
     "https://priceoye.pk/mobiles/tecno/tecno-spark-50",
-    "https://www.whatmobile.com.pk/Tecno_Spark-50"
+    "https://www.whatmobile.com.pk/Tecno_Spark-50",
+    "https://www.clair.pk/collections/tecno-spark-50"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -2617,6 +2750,11 @@
      "nfc": false,
      "zoom": false
     }
+   },
+   "covers": {
+    "value": 5,
+    "source": "https://www.clair.pk/collections/tecno-spark-50",
+    "checked": "2026-12-28"
    }
   },
   {
@@ -2660,7 +2798,8 @@
    "sources": [
     "https://www.notebookcheck.net/Motorola-Edge-70-Fusion-Review-A-configurable-mid-range-smartphone-with-broad-appeal.1264811.0.html",
     "https://priceoye.pk/mobiles/motorola/motorola-edge-70-fusion",
-    "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion"
+    "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
+    "https://www.clair.pk/collections/motorola-moto-edge-70-fusion"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
@@ -2704,7 +2843,1733 @@
      "wifi_hours": 24.5,
      "max_temp_c": 43.1
     }
+   },
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/motorola-moto-edge-70-fusion",
+    "checked": "2026-12-28"
    }
+  },
+  {
+   "id": "galaxy-a08",
+   "name": "Samsung Galaxy A08",
+   "brand": "Samsung",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Security until 2032 (Samsung)",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "Security updates until September 2032",
+    "Big 6000 mAh battery"
+   ],
+   "cons_en": [
+    "HD+ screen only",
+    "No NFC"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a simple Samsung to keep for many years.",
+   "avoid_en": "You want speed or a sharp screen for this money.",
+   "reports_en": [
+    "Price too high: 3 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "ستمبر 2032 تک سیکیورٹی اپ ڈیٹس",
+    "بڑی 6000 mAh بیٹری"
+   ],
+   "cons_ur": [
+    "اسکرین صرف HD+ ہے",
+    "NFC نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو کئی سال چلانے کے لیے سادہ سام سنگ چاہیے۔",
+   "avoid_ur": "آپ کو اس قیمت میں رفتار یا صاف اسکرین چاہیے۔",
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdpkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A08"
+   ],
+   "quick": {
+    "screen": "PLS LCD (IPS type), HD+, 90Hz",
+    "glass": "Not stated by Samsung",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Basic 50MP camera, no wide lens. No lab test found",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for the features. You pay for long updates",
+    "budget_ur": "خوبیوں کے لحاظ سے مہنگا۔ آپ لمبی اپ ڈیٹس کی قیمت دیتے ہیں"
+   },
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 55999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+     "shop_price": 49995,
+     "stock": "out of stock"
+    },
+    {
+     "size": "4GB + 128GB",
+     "list_price": 67999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08-128GB",
+     "shop_price": 63995,
+     "stock": "in stock"
+    },
+    {
+     "size": "6GB + 128GB",
+     "list_price": 78999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08-6GB",
+     "shop_price": 74495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.362,
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 25,
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
+    },
+    "samsung.com": {
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-a27",
+   "name": "Samsung Galaxy A27 5G",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "Security until 2032 (Samsung)",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "5G bands for Pakistan confirmed by Samsung",
+    "Strong Gorilla Glass Victus+ screen"
+   ],
+   "cons_en": [
+    "Slow 25W charging",
+    "Memory card uses a SIM slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want 5G and updates until July 2032.",
+   "avoid_en": "You want fast charging or two SIMs with a memory card.",
+   "reports_en": [
+    "Slow charging: 1 person on WhatMobile",
+    "Price too high: 2 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "پاکستان کے 5G بینڈز کی سام سنگ نے تصدیق کی",
+    "مضبوط Gorilla Glass Victus+ اسکرین"
+   ],
+   "cons_ur": [
+    "سست 25W چارجنگ",
+    "میموری کارڈ سم کی جگہ لیتا ہے"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو 5G اور جولائی 2032 تک اپ ڈیٹس چاہییں۔",
+   "avoid_ur": "آپ کو تیز چارجنگ یا میموری کارڈ کے ساتھ دو سم چاہییں۔",
+   "reports_ur": [
+    "سست چارجنگ: واٹ موبائل پر 1 شخص",
+    "قیمت زیادہ: واٹ موبائل پر 2 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-light-pink-256gb-sm-a276blijpkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+    "https://www.clair.pk/collections/samsung-a27"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus+",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Steady 50MP camera (OIS) and a wide lens. No lab test found",
+    "camera_ur": "50MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "5000 mAh battery. No lab test found",
+    "battery_time_ur": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good at the shop price, expensive at the list price",
+    "budget_ur": "دکان کی قیمت پر اچھا، لسٹ قیمت پر مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 132500,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+     "shop_price": 105495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.362,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 25,
+     "water_rating": 64,
+     "glass": "victus_plus",
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
+    },
+    "samsung.com": {
+     "updates_until": 2032,
+     "bands_5g": [
+      "n28",
+      "n40",
+      "n41",
+      "n78"
+     ],
+     "nfc": true
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/samsung-a27",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "galaxy-s26",
+   "name": "Samsung Galaxy S26",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "Security until 2033 (Samsung)",
+   "battery": "4300 mAh",
+   "pros_en": [
+    "Small and light flagship with a 3x zoom",
+    "Updates until February 2033"
+   ],
+   "cons_en": [
+    "Slow 25W charging",
+    "Gets hot under full load (lab)"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a small, fast phone for many years.",
+   "avoid_en": "You play heavy games for long, or need fast charging.",
+   "reports_en": [
+    "Samsung Pakistan store: 4.3 out of 5 from only 7 reviews",
+    "No owner reports found on WhatMobile yet"
+   ],
+   "pros_ur": [
+    "چھوٹا اور ہلکا اعلیٰ فون، 3x زوم کے ساتھ",
+    "فروری 2033 تک اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "سست 25W چارجنگ",
+    "زیادہ بوجھ پر کافی گرم ہوتا ہے (لیب)"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو کئی سال کے لیے چھوٹا اور تیز فون چاہیے۔",
+   "avoid_ur": "آپ دیر تک بھاری گیمز کھیلتے ہیں یا تیز چارجنگ چاہتے ہیں۔",
+   "reports_ur": [
+    "سام سنگ پاکستان اسٹور: صرف 7 جائزوں سے 5 میں سے 4.3",
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+    "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-sky-blue-256gb-sm-s942blbopkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-S26"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus 2",
+    "ip": "IP68 (under water)",
+    "camera_en": "Very good, with 3x zoom. Lab score 82%",
+    "camera_ur": "بہت اچھا، 3x زوم کے ساتھ۔ لیب اسکور 82%",
+    "battery_time_en": "17 h 44 min of web browsing (lab). Good for a small phone",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 44 منٹ (لیب)۔ چھوٹے فون کے لیے اچھی",
+    "heat_en": "Up to 45.5°C under full load (lab). Gets hot",
+    "heat_ur": "زیادہ بوجھ پر 45.5 ڈگری تک (لیب)۔ کافی گرم ہوتا ہے",
+    "budget_en": "Expensive, but cheaper at shops than the list price",
+    "budget_ur": "مہنگا، مگر دکانوں پر لسٹ قیمت سے سستا"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 334999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+     "shop_price": 264995,
+     "stock": "out of stock"
+    },
+    {
+     "size": "12GB + 512GB",
+     "list_price": 399999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-512GB",
+     "shop_price": 314995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.641,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "charge_watts": 25,
+     "water_rating": 68,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": true
+    },
+    "samsung.com": {
+     "updates_until": 2033,
+     "bands_5g": [
+      "n28",
+      "n40",
+      "n41",
+      "n78"
+     ]
+    },
+    "notebookcheck": {
+     "storage_speed": "ufs4.0",
+     "glass": "victus2",
+     "camera_review": 8.2,
+     "wifi_hours": 17.7,
+     "max_temp_c": 45.5
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-s26-fe",
+   "name": "Samsung Galaxy S26 FE",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "Security until 2033 (Samsung)",
+   "battery": "4900 mAh",
+   "pros_en": [
+    "Updates until September 2033",
+    "3x zoom camera and full water protection (IP68)"
+   ],
+   "cons_en": [
+    "Only 8GB RAM at this price",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a big Samsung with zoom and very long updates.",
+   "avoid_en": "You need more than 8GB RAM for heavy games.",
+   "reports_en": [
+    "No owner reports found on WhatMobile yet"
+   ],
+   "pros_ur": [
+    "ستمبر 2033 تک اپ ڈیٹس",
+    "3x زوم کیمرا اور پانی سے پورا بچاؤ (IP68)"
+   ],
+   "cons_ur": [
+    "اس قیمت میں صرف 8GB ریم",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو زوم اور بہت لمبی اپ ڈیٹس والا بڑا سام سنگ چاہیے۔",
+   "avoid_ur": "آپ کو بھاری گیمز کے لیے 8GB سے زیادہ ریم چاہیے۔",
+   "reports_ur": [
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+   ],
+   "sources": [
+    "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggpkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus+",
+    "ip": "IP68 (under water)",
+    "camera_en": "Large 50MP sensor with 3x zoom. No lab test found",
+    "camera_ur": "بڑے سینسر والا 50MP کیمرا، 3x زوم کے ساتھ۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "4900 mAh battery. No lab test found",
+    "battery_time_ur": "4900 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Costs less than the S26, with similar long updates",
+    "budget_ur": "S26 سے سستا، اپ ڈیٹس تقریباً اتنی ہی لمبی"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 249999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+     "shop_price": 211995,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 512GB",
+     "list_price": 319999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE-512GB",
+     "shop_price": 273495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs4.0",
+     "sensor_size": 0.637,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "charge_watts": 45,
+     "water_rating": 68,
+     "glass": "victus_plus",
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": true
+    },
+    "samsung.com": {
+     "updates_until": 2033,
+     "bands_5g": [
+      "n28",
+      "n40",
+      "n41",
+      "n78"
+     ]
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-s26-ultra",
+   "name": "Samsung Galaxy S26 Ultra",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "Security until 2033 (Samsung)",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Very high camera score in the lab test",
+    "Updates until February 2033"
+   ],
+   "cons_en": [
+    "Very high price",
+    "Wobbles on a table (lab)"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want the best camera and zoom, and the price is fine.",
+   "avoid_en": "You want a small phone or good value for money.",
+   "reports_en": [
+    "Good phone at its price: 1 person on WhatMobile",
+    "Price too high: 1 person on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "لیب ٹیسٹ میں کیمرے کا بہت اچھا اسکور",
+    "فروری 2033 تک اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "بہت زیادہ قیمت",
+    "میز پر رکھیں تو ہلتا ہے (لیب)"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو بہترین کیمرا اور زوم چاہیے اور قیمت مسئلہ نہیں۔",
+   "avoid_ur": "آپ کو چھوٹا فون یا پیسوں کا اچھا بدلہ چاہیے۔",
+   "reports_ur": [
+    "قیمت کے لحاظ سے اچھا فون: واٹ موبائل پر 1 شخص",
+    "قیمت زیادہ: واٹ موبائل پر 1 شخص (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+    "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-ultra-sm-s948blbopkd/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+    "https://www.clair.pk/collections/samsung-s26-ultra"
+   ],
+   "quick": {
+    "screen": "AMOLED, QHD+, 120Hz",
+    "glass": "Gorilla Armor 2",
+    "ip": "IP68 (under water)",
+    "camera_en": "Excellent, with 3x and 5x zoom. Lab score 88%",
+    "camera_ur": "بہترین، 3x اور 5x زوم کے ساتھ۔ لیب اسکور 88%",
+    "battery_time_en": "17 h 52 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 52 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 43.7°C under full load (lab). Warm",
+    "heat_ur": "زیادہ بوجھ پر 43.7 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Very expensive. Compare shops before you buy",
+    "budget_ur": "بہت مہنگا۔ خریدنے سے پہلے دکانوں کی قیمتیں دیکھیں"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 474999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+     "shop_price": 374495,
+     "stock": "in stock"
+    },
+    {
+     "size": "12GB + 512GB",
+     "list_price": 544999,
+     "list_source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra-512GB",
+     "shop_price": 424495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.769,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "charge_watts": 60,
+     "water_rating": 68,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": true
+    },
+    "samsung.com": {
+     "updates_until": 2033,
+     "bands_5g": [
+      "n28",
+      "n40",
+      "n41",
+      "n78"
+     ]
+    },
+    "notebookcheck": {
+     "storage_speed": "ufs4.0",
+     "camera_review": 8.8,
+     "wifi_hours": 17.9,
+     "max_temp_c": 43.7
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 12,
+    "source": "https://www.clair.pk/collections/samsung-s26-ultra",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "redmi-17-5g",
+   "name": "Xiaomi Redmi 17 5G",
+   "brand": "Xiaomi",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Until 2032 (Notebookcheck)",
+   "battery": "7500 mAh",
+   "pros_en": [
+    "Excellent battery time in the lab test",
+    "Updates until 2032 (Notebookcheck)"
+   ],
+   "cons_en": [
+    "Only 4GB RAM, sometimes stutters (lab)",
+    "HD+ screen only"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "Battery time matters most to you.",
+   "avoid_en": "You play games or keep many apps open.",
+   "reports_en": [
+    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "لیب ٹیسٹ میں بہترین بیٹری ٹائم",
+    "2032 تک اپ ڈیٹس (Notebookcheck)"
+   ],
+   "cons_ur": [
+    "صرف 4GB ریم، کبھی کبھی اٹکتا ہے (لیب)",
+    "اسکرین صرف HD+ ہے"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کے لیے بیٹری ٹائم سب سے اہم ہے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت سی ایپس کھلی رکھتے ہیں۔",
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Average. Weak in low light. Lab score 52%",
+    "camera_ur": "اوسط۔ کم روشنی میں کمزور۔ لیب اسکور 52%",
+    "battery_time_en": "25 h 44 min of web browsing (lab). Excellent",
+    "battery_time_ur": "ویب براؤزنگ پر 25 گھنٹے 44 منٹ (لیب)۔ بہترین",
+    "heat_en": "Up to 39.3°C under full load (lab). Stays fairly cool",
+    "heat_ur": "زیادہ بوجھ پر 39.3 ڈگری تک (لیب)۔ زیادہ گرم نہیں ہوتا",
+    "budget_en": "Fair for 5G and battery, weak for speed",
+    "budget_ur": "5G اور بیٹری کے لحاظ سے مناسب، رفتار میں کمزور"
+   },
+   "variants": [
+    {
+     "size": "4GB + 128GB",
+     "list_price": 72999,
+     "list_source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+     "shop_price": 66495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 45,
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
+    },
+    "notebookcheck": {
+     "updates_until": 2032,
+     "glass": "gorilla7i",
+     "camera_review": 5.2,
+     "wifi_hours": 25.7,
+     "max_temp_c": 39.3
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "redmi-a7",
+   "name": "Xiaomi Redmi A7",
+   "brand": "Xiaomi",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "2 Android upgrades (WhatMobile)",
+   "battery": "5200 mAh",
+   "pros_en": [
+    "Low price for a large 120Hz screen",
+    "Separate memory card slot"
+   ],
+   "cons_en": [
+    "Only 3GB RAM",
+    "Slow 15W charging"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You need a phone only for calls, WhatsApp and light videos.",
+   "avoid_en": "You use many apps at once.",
+   "reports_en": [
+    "No owner reports found on WhatMobile yet"
+   ],
+   "pros_ur": [
+    "بڑی 120Hz اسکرین کم قیمت میں",
+    "میموری کارڈ کی الگ جگہ"
+   ],
+   "cons_ur": [
+    "صرف 3GB ریم",
+    "سست 15W چارجنگ"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو صرف کال، واٹس ایپ اور ہلکی ویڈیو کے لیے فون چاہیے۔",
+   "avoid_ur": "آپ ایک ساتھ کئی ایپس چلاتے ہیں۔",
+   "reports_ur": [
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+    "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "Dust and splash resistant, no IP number",
+    "camera_en": "Basic: one 13MP camera",
+    "camera_ur": "بنیادی: صرف ایک 13MP کیمرا",
+    "battery_time_en": "5200 mAh battery. No lab test found",
+    "battery_time_ur": "5200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Low price, very simple phone",
+    "budget_ur": "کم قیمت، بہت سادہ فون"
+   },
+   "variants": [
+    {
+     "size": "3GB + 64GB",
+     "list_price": 36999,
+     "list_source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+     "shop_price": 33195,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 15,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "poco-c85",
+   "name": "Xiaomi Poco C85",
+   "brand": "Xiaomi",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "8GB RAM and 256GB storage at a low price",
+    "Big 6000 mAh battery"
+   ],
+   "cons_en": [
+    "Slow storage and older chip",
+    "HD+ screen only"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You keep many photos and videos on a small budget.",
+   "avoid_en": "You want a fast phone for games.",
+   "reports_en": [
+    "Works smoothly after the Android 16 update: 1 owner on WhatMobile",
+    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "کم قیمت میں 8GB ریم اور 256GB اسٹوریج",
+    "بڑی 6000 mAh بیٹری"
+   ],
+   "cons_ur": [
+    "سست اسٹوریج اور پرانی چپ",
+    "اسکرین صرف HD+ ہے"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کم بجٹ میں بہت سی تصویریں اور ویڈیوز رکھنا چاہتے ہیں۔",
+   "avoid_ur": "آپ کو گیمز کے لیے تیز فون چاہیے۔",
+   "reports_ur": [
+    "اینڈرائیڈ 16 اپ ڈیٹ کے بعد ٹھیک چلتا ہے: واٹ موبائل پر 1 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+    "https://www.whatmobile.com.pk/Xiaomi_Poco-C85"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Basic 50MP camera, no wide lens. No lab test found",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Much storage for the money, but shops ask more than the list price",
+    "budget_ur": "قیمت کے لحاظ سے زیادہ اسٹوریج، مگر دکانیں لسٹ قیمت سے زیادہ لے رہی ہیں"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 47999,
+     "list_source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+     "shop_price": 52995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "emmc5.1",
+     "sensor_size": 0.362,
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 33,
+     "water_rating": 64,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "vivo-y31d",
+   "name": "vivo Y31d",
+   "brand": "vivo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "7200 mAh",
+   "pros_en": [
+    "Very big 7200 mAh battery",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "HD+ screen only",
+    "No NFC"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You work outdoors and need a big battery and water protection.",
+   "avoid_en": "You want a sharp screen or good photos.",
+   "reports_en": [
+    "Weak camera: 2 people on WhatMobile",
+    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "بہت بڑی 7200 mAh بیٹری",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "اسکرین صرف HD+ ہے",
+    "NFC نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ باہر کام کرتے ہیں اور بڑی بیٹری اور پانی سے بچاؤ چاہتے ہیں۔",
+   "avoid_ur": "آپ کو صاف اسکرین یا اچھی تصویریں چاہییں۔",
+   "reports_ur": [
+    "کمزور کیمرا: واٹ موبائل پر 2 لوگ",
+    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/y31d",
+    "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+    "https://www.whatmobile.com.pk/Vivo_Y31d",
+    "https://www.clair.pk/collections/vivo-y31d"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Basic 50MP camera, no wide lens. 2 people call it weak",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ 2 لوگ اسے کمزور کہتے ہیں",
+    "battery_time_en": "7200 mAh battery. No lab test found",
+    "battery_time_ur": "7200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for an HD+ screen",
+    "budget_ur": "HD+ اسکرین کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 72999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+     "shop_price": 67495,
+     "stock": "out of stock"
+    },
+    {
+     "size": "8GB + 128GB",
+     "list_price": 82999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y31d-8GB",
+     "shop_price": 74495,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 94999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y31d-256GB",
+     "shop_price": 84995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
+    },
+    "vivo.com": {
+     "storage_speed": "ufs2.2",
+     "charge_watts": 44,
+     "water_rating": 69
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 3,
+    "source": "https://www.clair.pk/collections/vivo-y31d",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "vivo-y500",
+   "name": "vivo Y500",
+   "brand": "vivo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "8100 mAh",
+   "pros_en": [
+    "Very big 8100 mAh battery",
+    "Sharp AMOLED screen and full water protection"
+   ],
+   "cons_en": [
+    "No 5G at this price",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a very big battery with a good screen.",
+   "avoid_en": "You want 5G or a fast chip.",
+   "reports_en": [
+    "Weak fingerprint, camera and charging: 1 owner on WhatMobile",
+    "Too expensive without 5G: more than 15 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "بہت بڑی 8100 mAh بیٹری",
+    "صاف AMOLED اسکرین اور پانی سے پورا بچاؤ"
+   ],
+   "cons_ur": [
+    "اس قیمت میں 5G نہیں",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو اچھی اسکرین کے ساتھ بہت بڑی بیٹری چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا تیز چپ چاہیے۔",
+   "reports_ur": [
+    "فنگر پرنٹ، کیمرا اور چارجنگ کمزور: واٹ موبائل پر 1 خریدار",
+    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 15 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/y500",
+    "https://priceoye.pk/mobiles/vivo/vivo-y500",
+    "https://www.whatmobile.com.pk/Vivo_Y500",
+    "https://www.clair.pk/collections/vivo-y500"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP camera, no wide lens. No lab test found",
+    "camera_ur": "50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "8100 mAh battery. No lab test found",
+    "battery_time_ur": "8100 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for a 4G phone",
+    "budget_ur": "4G فون کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 109999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y500",
+     "shop_price": 89995,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 119999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y500-256GB",
+     "shop_price": 105495,
+     "stock": "out of stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 2160,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": false,
+     "zoom": false
+    },
+    "vivo.com": {
+     "storage_speed": "ufs2.2",
+     "charge_watts": 44,
+     "water_rating": 69
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/vivo-y500",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "vivo-v80",
+   "name": "vivo V80 5G",
+   "brand": "vivo",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "4 Android upgrades (WhatMobile)",
+   "battery": "7200 mAh",
+   "pros_en": [
+    "3x zoom and a 50MP selfie camera",
+    "7200 mAh battery with fast 90W charging"
+   ],
+   "cons_en": [
+    "Only 8GB RAM at this price",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You love portraits, zoom photos and selfies.",
+   "avoid_en": "You want the fastest phone for this money.",
+   "reports_en": [
+    "Price too high: 7 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "3x زوم اور 50MP سیلفی کیمرا",
+    "7200 mAh بیٹری اور تیز 90W چارجنگ"
+   ],
+   "cons_ur": [
+    "اس قیمت میں صرف 8GB ریم",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو پورٹریٹ، زوم اور سیلفی کا شوق ہے۔",
+   "avoid_ur": "آپ کو اس قیمت میں تیز ترین فون چاہیے۔",
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر 7 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/v80",
+    "https://priceoye.pk/mobiles/vivo/vivo-v80",
+    "https://www.whatmobile.com.pk/Vivo_V80",
+    "https://www.clair.pk/collections/vivo-v80"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Schott Xensation Core",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Three ZEISS cameras with 3x zoom. No lab test found",
+    "camera_ur": "3x زوم کے ساتھ تین ZEISS کیمرے۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "7200 mAh battery. No lab test found",
+    "battery_time_ur": "7200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive. Several people say 8GB RAM is too little",
+    "budget_ur": "مہنگا۔ کئی لوگوں کے مطابق 8GB ریم کم ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 209999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80",
+     "shop_price": 183495,
+     "stock": "in stock"
+    },
+    {
+     "size": "8GB + 512GB",
+     "list_price": 249999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-512GB",
+     "shop_price": 218995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.641,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": true
+    },
+    "vivo.com": {
+     "storage_speed": "ufs3.1",
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 90,
+     "water_rating": 69,
+     "bands_5g": [
+      "n28",
+      "n40",
+      "n41",
+      "n78"
+     ]
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/vivo-v80",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "infinix-hot-70",
+   "name": "Infinix Hot 70",
+   "brand": "Infinix",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "3 Android upgrades (WhatMobile)",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "Fast 45W charging and NFC",
+    "Separate memory card slot"
+   ],
+   "cons_en": [
+    "HD+ screen only",
+    "No 5G"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want fast charging and covers that are easy to find.",
+   "avoid_en": "You want a sharp screen or 5G.",
+   "reports_en": [
+    "Good battery time and camera: 1 person on WhatMobile",
+    "Price too high: 5 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "تیز 45W چارجنگ اور NFC",
+    "میموری کارڈ کی الگ جگہ"
+   ],
+   "cons_ur": [
+    "اسکرین صرف HD+ ہے",
+    "5G نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو تیز چارجنگ اور آسانی سے ملنے والے کور چاہییں۔",
+   "avoid_ur": "آپ کو صاف اسکرین یا 5G چاہیے۔",
+   "reports_ur": [
+    "اچھا بیٹری ٹائم اور کیمرا: واٹ موبائل پر 1 شخص",
+    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+    "https://www.whatmobile.com.pk/Infinix_Hot-70",
+    "https://www.clair.pk/collections/infinix-hot-70"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "Basic: one 50MP camera",
+    "camera_ur": "بنیادی: صرف ایک 50MP کیمرا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair price, but the screen is only HD+",
+    "budget_ur": "مناسب قیمت، مگر اسکرین صرف HD+ ہے"
+   },
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 64999,
+     "list_source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+     "shop_price": 59795,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1440,
+     "charge_watts": 45,
+     "water_rating": 65,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": true,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 5,
+    "source": "https://www.clair.pk/collections/infinix-hot-70",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "infinix-note-60",
+   "name": "Infinix Note 60",
+   "brand": "Infinix",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades (WhatMobile)",
+   "battery": "6500 mAh",
+   "pros_en": [
+    "Sharp AMOLED screen and a fast chip",
+    "Wireless charging"
+   ],
+   "cons_en": [
+    "No memory card slot",
+    "5G bands not confirmed"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want smooth games and a good screen near Rs 1 lakh.",
+   "avoid_en": "You need full water protection or a memory card.",
+   "reports_en": [
+    "Happy so far: 2 owners on WhatMobile",
+    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "صاف AMOLED اسکرین اور تیز چپ",
+    "وائرلیس چارجنگ"
+   ],
+   "cons_ur": [
+    "میموری کارڈ کی جگہ نہیں",
+    "5G بینڈز کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو تقریباً 1 لاکھ روپے میں ہموار گیمز اور اچھی اسکرین چاہیے۔",
+   "avoid_ur": "آپ کو پانی سے پورا بچاؤ یا میموری کارڈ چاہیے۔",
+   "reports_ur": [
+    "اب تک خوش: واٹ موبائل پر 2 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+    "https://www.whatmobile.com.pk/Infinix_Note-60",
+    "https://www.clair.pk/collections/infinix-note-60-note-60-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Steady 50MP camera (OIS) and a wide lens. No lab test found",
+    "camera_ur": "50MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "6500 mAh battery. No lab test found",
+    "battery_time_ur": "6500 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good features for the price",
+    "budget_ur": "قیمت کے لحاظ سے اچھی خوبیاں"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 114999,
+     "list_source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+     "shop_price": 105995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 45,
+     "water_rating": 64,
+     "glass": "gorilla7i",
+     "screen_type": "amoled",
+     "memory_card": false,
+     "nfc": true,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 6,
+    "source": "https://www.clair.pk/collections/infinix-note-60-note-60-pro",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "spark-50-pro",
+   "name": "Tecno Spark 50 Pro",
+   "brand": "Tecno",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "Fast 60W charging",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "HD+ screen only",
+    "No 5G"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want fast charging and water protection.",
+   "avoid_en": "You want 5G or a sharp screen.",
+   "reports_en": [
+    "Too expensive without 5G: 3 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "تیز 60W چارجنگ",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "اسکرین صرف HD+ ہے",
+    "5G نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو تیز چارجنگ اور پانی سے بچاؤ چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا صاف اسکرین چاہیے۔",
+   "reports_ur": [
+    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+    "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+    "https://www.clair.pk/collections/tecno-spark-50-pro"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "One 50MP camera with a fairly large sensor. No lab test found",
+    "camera_ur": "ایک 50MP کیمرا، سینسر کافی بڑا۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for an HD+ screen",
+    "budget_ur": "HD+ اسکرین کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 77999,
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+     "shop_price": 70395,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.513,
+     "ois": false,
+     "ultrawide": false,
+     "charge_watts": 60,
+     "water_rating": 69,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": true,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 4,
+    "source": "https://www.clair.pk/collections/tecno-spark-50-pro",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "camon-50-pro",
+   "name": "Tecno Camon 50 Pro",
+   "brand": "Tecno",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "3 Android upgrades (WhatMobile)",
+   "battery": "6150 mAh",
+   "pros_en": [
+    "Real 3x zoom camera",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "No 5G at this price",
+    "No 4K video"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You take many photos and do not need 5G.",
+   "avoid_en": "You want 5G or 4K video.",
+   "reports_en": [
+    "Good camera and smooth games: 1 person on WhatMobile",
+    "Too expensive without 5G: more than 15 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "اصلی 3x زوم کیمرا",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "اس قیمت میں 5G نہیں",
+    "4K ویڈیو نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ زیادہ تصویریں لیتے ہیں اور 5G کی ضرورت نہیں۔",
+   "avoid_ur": "آپ کو 5G یا 4K ویڈیو چاہیے۔",
+   "reports_ur": [
+    "اچھا کیمرا اور ہموار گیمز: واٹ موبائل پر 1 شخص",
+    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 15 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+    "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+    "https://www.clair.pk/collections/tecno-camon-50-pro-camon-50-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Large sensor with 3x zoom, but video is only Full HD",
+    "camera_ur": "بڑا سینسر اور 3x زوم، مگر ویڈیو صرف Full HD ہے",
+    "battery_time_en": "6150 mAh battery. No lab test found",
+    "battery_time_ur": "6150 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for a 4G phone",
+    "budget_ur": "4G فون کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 109999,
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+     "shop_price": 101995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.641,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 1080,
+     "charge_watts": 45,
+     "water_rating": 69,
+     "screen_type": "amoled",
+     "nfc": true,
+     "zoom": true
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 5,
+    "source": "https://www.clair.pk/collections/tecno-camon-50-pro-camon-50-pro",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "oppo-a6s",
+   "name": "Oppo A6s",
+   "brand": "Oppo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Big 7000 mAh battery with 80W charging",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "HD+ screen only",
+    "No 5G and no NFC"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a big battery that charges fast.",
+   "avoid_en": "You want a sharp screen for this money.",
+   "reports_en": [
+    "Happy with it: 2 owners on WhatMobile",
+    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "بڑی 7000 mAh بیٹری اور 80W چارجنگ",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "اسکرین صرف HD+ ہے",
+    "5G اور NFC نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو بڑی بیٹری چاہیے جو جلدی چارج ہو۔",
+   "avoid_ur": "آپ کو اس قیمت میں صاف اسکرین چاہیے۔",
+   "reports_ur": [
+    "فون سے خوش: واٹ موبائل پر 2 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+    "https://www.whatmobile.com.pk/Oppo_A6s",
+    "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Basic 50MP camera, no wide lens. No lab test found",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "7000 mAh battery. No lab test. 1 owner says it is good",
+    "battery_time_ur": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق اچھی ہے",
+    "heat_en": "No lab test. 1 owner says no heat problem",
+    "heat_ur": "لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق گرم نہیں ہوتا",
+    "budget_en": "Expensive for an HD+ screen",
+    "budget_ur": "HD+ اسکرین کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 99999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A6s",
+     "shop_price": 91495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 80,
+     "water_rating": 69,
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 4,
+    "source": "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "oppo-reno16f",
+   "name": "Oppo Reno16 F 5G",
+   "brand": "Oppo",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Real 3.5x zoom camera",
+    "Has a memory card slot and full water protection"
+   ],
+   "cons_en": [
+    "High price for 8GB RAM",
+    "5G bands not confirmed"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want zoom photos, selfies and a memory card.",
+   "avoid_en": "You want the fastest phone for this money.",
+   "reports_en": [
+    "Battery drains fast: 1 owner on WhatMobile",
+    "Slow charging, 1 hour 45 minutes: 1 owner on WhatMobile",
+    "Price too high: 5 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "اصلی 3.5x زوم کیمرا",
+    "میموری کارڈ کی جگہ اور پانی سے پورا بچاؤ"
+   ],
+   "cons_ur": [
+    "8GB ریم کے لحاظ سے قیمت زیادہ",
+    "5G بینڈز کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو زوم تصویریں، سیلفی اور میموری کارڈ چاہیے۔",
+   "avoid_ur": "آپ کو اس قیمت میں تیز ترین فون چاہیے۔",
+   "reports_ur": [
+    "بیٹری جلدی ختم: واٹ موبائل پر 1 خریدار",
+    "سست چارجنگ، 1 گھنٹہ 45 منٹ: واٹ موبائل پر 1 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+    "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+    "https://www.clair.pk/collections/oppo-reno-16f"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Crystal Guard",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "3.5x zoom and a 50MP selfie camera. No lab test found",
+    "camera_ur": "3.5x زوم اور 50MP سیلفی کیمرا۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "7000 mAh battery. No lab test. 1 owner says it drains faster than the Reno15 F",
+    "battery_time_ur": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق Reno15 F سے جلدی ختم ہوتی ہے",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive. Several people call it overpriced",
+    "budget_ur": "مہنگا۔ کئی لوگ اسے زیادہ قیمت والا کہتے ہیں"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 179999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+     "shop_price": 150445,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs3.1",
+     "sensor_size": 0.5,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 80,
+     "water_rating": 69,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "nfc": true,
+     "zoom": true
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/oppo-reno-16f",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "realme-16",
+   "name": "Realme 16 5G",
+   "brand": "Realme",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Big 7000 mAh battery in a light phone",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "Only one useful back camera",
+    "5G bands not confirmed"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a light phone with a big battery and good selfies.",
+   "avoid_en": "You want 4K video or a wide camera.",
+   "reports_en": [
+    "Good phone, but the camera is not: 1 person on WhatMobile",
+    "Price too high: 3 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "ہلکے فون میں بڑی 7000 mAh بیٹری",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "پیچھے کام کا صرف ایک کیمرا",
+    "5G بینڈز کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو بڑی بیٹری اور اچھی سیلفی والا ہلکا فون چاہیے۔",
+   "avoid_ur": "آپ کو 4K ویڈیو یا وائیڈ کیمرا چاہیے۔",
+   "reports_ur": [
+    "فون اچھا ہے مگر کیمرا نہیں: واٹ موبائل پر 1 شخص",
+    "قیمت زیادہ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/realme/realme-16-5g",
+    "https://www.whatmobile.com.pk/Realme_16"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "AGC DT-Star D+",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP selfie camera, but no wide lens and no 4K. No lab test found",
+    "camera_ur": "50MP سیلفی کیمرا، مگر وائیڈ لینس اور 4K نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "7000 mAh battery. No lab test found",
+    "battery_time_ur": "7000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for its chip and camera",
+    "budget_ur": "چپ اور کیمرے کے لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 129999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_16",
+     "shop_price": 114995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "sensor_size": 0.341,
+     "ois": false,
+     "ultrawide": false,
+     "video_lines": 1080,
+     "charge_watts": 60,
+     "water_rating": 69,
+     "screen_type": "amoled",
+     "memory_card": true,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "honor-x8d",
+   "name": "Honor X8d",
+   "brand": "Honor",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "AMOLED screen and 7000 mAh battery at this price",
+    "Steady 108MP camera (OIS)"
+   ],
+   "cons_en": [
+    "No 5G",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a good screen and a big battery without 5G.",
+   "avoid_en": "You need 5G or a memory card.",
+   "reports_en": [
+    "Good battery time and smooth: 1 owner on WhatMobile",
+    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "اس قیمت میں AMOLED اسکرین اور 7000 mAh بیٹری",
+    "108MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS)"
+   ],
+   "cons_ur": [
+    "5G نہیں",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو 5G کے بغیر اچھی اسکرین اور بڑی بیٹری چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا میموری کارڈ چاہیے۔",
+   "reports_ur": [
+    "اچھا بیٹری ٹائم اور ہموار: واٹ موبائل پر 1 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/honor/honor-x8d",
+    "https://www.whatmobile.com.pk/Honor_X8d"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "Steady 108MP camera (OIS) and a wide lens, but no 4K video",
+    "camera_ur": "108MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس، مگر 4K ویڈیو نہیں",
+    "battery_time_en": "7000 mAh battery. No lab test. 1 owner says it is good",
+    "battery_time_ur": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق اچھی ہے",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good features for the price",
+    "budget_ur": "قیمت کے لحاظ سے اچھی خوبیاں"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 84999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_X8d",
+     "shop_price": 76995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.599,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 1080,
+     "charge_watts": 45,
+     "water_rating": 65,
+     "screen_type": "amoled",
+     "memory_card": false,
+     "zoom": false
+    }
+   },
+   "checked": "2026-12-28"
   }
  ]
 }

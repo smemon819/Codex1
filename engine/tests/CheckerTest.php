@@ -169,4 +169,12 @@ final class CheckerTest extends TestCase
             self::assertSame(['5G bands must come from the brand site'], Checker::check($bad, $bad)['reasons']);
         }
     }
+
+    public function testCoverCountMustBeARealNumber(): void
+    {
+        $with = fn (mixed $value) => Checker::check(Make::phone('a'), Make::phone('a', ['covers' => $value]))['decision'];
+        self::assertSame('reject', $with(0));
+        self::assertSame('reject', $with('many'));
+        self::assertNotSame('reject', $with(3));
+    }
 }

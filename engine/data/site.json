@@ -68,6 +68,11 @@
                 "value": 42.6,
                 "source": "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/redmi-14c-poco-c75",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -227,7 +232,8 @@
             "https://www.whatmobile.com.pk/Xiaomi_Redmi-14C",
             "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-14c",
             "https://www.mi.com/uk/support/faq/details/KA-454961/",
-            "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html"
+            "https://www.notebookcheck.net/Xiaomi-Redmi-14C-smartphone-review-Budget-phone-with-a-faster-screen-than-the-iPhone.928052.0.html",
+            "https://www.clair.pk/collections/redmi-14c-poco-c75"
         ]
     },
     {
@@ -304,6 +310,11 @@
                 "value": 2031,
                 "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdpkd/",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/samsung-a07",
+                "checked": "2026-12-28"
             }
         },
         "issues": [
@@ -573,7 +584,8 @@
             "https://www.whatmobile.com.pk/Samsung_Galaxy-A07",
             "https://androidauthority.com/galaxy-a07-one-ui-8-5-lag-touchscreen-issues-3709684",
             "https://www.sammyfans.com/2026/09/10/samsung-galaxy-a07-owners-unhappy-with-one-ui-8-5-performance/",
-            "https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883p3.php"
+            "https://www.gsmarena.com/samsung_galaxy_a07_4g-review-2883p3.php",
+            "https://www.clair.pk/collections/samsung-a07"
         ]
     },
     {
@@ -630,6 +642,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Tecno_Spark-40",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/tecno-spark-40",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -742,7 +759,8 @@
         "sources": [
             "https://www.whatmobile.com.pk/Tecno_Spark-40",
             "https://priceoye.pk/mobiles/tecno/tecno-spark-40",
-            "https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php"
+            "https://www.gsmarena.com/tecno_spark_40_4g-reviews-13984.php",
+            "https://www.clair.pk/collections/tecno-spark-40"
         ]
     },
     {
@@ -991,6 +1009,11 @@
                 "value": 43.8,
                 "source": "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 11,
+                "source": "https://www.clair.pk/collections/samsung-a18",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -1147,7 +1170,8 @@
         "sources": [
             "https://www.notebookcheck.net/Samsung-Galaxy-A18-4G-smartphone-review-A-very-affordable-phone-with-an-AMOLED-screen-and-a-wide-angle-camera.1473088.0.html",
             "https://www.whatmobile.com.pk/Samsung_Galaxy-A18",
-            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18"
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a18",
+            "https://www.clair.pk/collections/samsung-a18"
         ]
     },
     {
@@ -1229,6 +1253,11 @@
                 ],
                 "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a26-5g-white-256gb-sm-a266bzwjpkd/",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/samsung-a26",
+                "checked": "2026-12-28"
             }
         },
         "issues": [
@@ -1356,7 +1385,8 @@
             "https://www.whatmobile.com.pk/Samsung_Galaxy-A26",
             "https://www.phonearena.com/reviews/samsung-galaxy-a26-review_id7069",
             "https://r2.community.samsung.com/t5/Galaxy-A/Battery-draining-on-Samsung-a26-5G/td-p/21012015",
-            "https://r2.community.samsung.com/t5/Galaxy-A/One-ui-7-issues-on-A26-5g-global-version/td-p/19366001"
+            "https://r2.community.samsung.com/t5/Galaxy-A/One-ui-7-issues-on-A26-5g-global-version/td-p/19366001",
+            "https://www.clair.pk/collections/samsung-a26"
         ]
     },
     {
@@ -1443,6 +1473,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/redmi-note-15-pro",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -1634,7 +1669,8 @@
             "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-Pro-smartphone-review-Pro-even-without-5G.1243402.0.html",
             "https://www.mi.com/global/product/redmi-note-15-pro/specs/",
             "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15-pro",
-            "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro"
+            "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15-Pro",
+            "https://www.clair.pk/collections/redmi-note-15-pro"
         ]
     },
     {
@@ -1721,6 +1757,11 @@
                 "value": 2031,
                 "source": "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/vivo-v80-lite",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -1894,7 +1935,8 @@
             "https://www.vivo.com/pk/products/param/v80-lite-5g",
             "https://priceoye.pk/mobiles/vivo/vivo-v80-lite-5g",
             "https://www.whatmobile.com.pk/Vivo_V80-Lite",
-            "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php"
+            "https://www.gsmarena.com/vivo_v80_lite_5g-14863.php",
+            "https://www.clair.pk/collections/vivo-v80-lite"
         ]
     },
     {
@@ -1971,6 +2013,11 @@
                 "value": 2031,
                 "source": "https://www.gsmarena.com/infinix_note_60_pro-review-2962.php",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/infinix-note-60-note-60-pro",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -2100,7 +2147,8 @@
             "https://www.notebookcheck.net/Infinix-Note-60-Pro.1256147.0.html",
             "https://m.gsmarena.com/infinix_note_60_pro-review-2962p3.php",
             "https://www.mysmartprice.com/performance-test/infinix-note-60-pro-5g-620803",
-            "https://www.theweek.in/review/gadgets/2026/05/13/infinix-note-60-pro-review.amp.html"
+            "https://www.theweek.in/review/gadgets/2026/05/13/infinix-note-60-pro-review.amp.html",
+            "https://www.clair.pk/collections/infinix-note-60-note-60-pro"
         ]
     },
     {
@@ -2202,6 +2250,11 @@
                 "value": 47.8,
                 "source": "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/samsung-a57",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -2461,7 +2514,8 @@
             "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a57-5g-awesome-navy-256gb-sm-a576bdbppkd/",
             "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a57-5g",
             "https://www.whatmobile.com.pk/Samsung_Galaxy-A57",
-            "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html"
+            "https://www.notebookcheck.net/Samsung-Galaxy-A57-5G-Review-The-new-mid-range-favorite.1340192.0.html",
+            "https://www.clair.pk/collections/samsung-a57"
         ]
     },
     {
@@ -2772,6 +2826,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Infinix_Smart-20",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/infinix-smart-20",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -2935,7 +2994,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/infinix/infinix-smart-20",
-            "https://www.whatmobile.com.pk/Infinix_Smart-20"
+            "https://www.whatmobile.com.pk/Infinix_Smart-20",
+            "https://www.clair.pk/collections/infinix-smart-20"
         ]
     },
     {
@@ -3022,6 +3082,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/redmi-15c",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -3207,7 +3272,8 @@
             "https://www.notebookcheck.net/Xiaomi-Redmi-15C-4G-smartphone-review-Ideal-second-phone-with-120-Hz-display-audio-jack.1147375.0.html",
             "https://www.mi.com/global/product/redmi-15c/specs/",
             "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15c",
-            "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C"
+            "https://www.whatmobile.com.pk/Xiaomi_Redmi-15C",
+            "https://www.clair.pk/collections/redmi-15c"
         ]
     },
     {
@@ -3264,6 +3330,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Honor_X6C",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/huawei-honor-x6c",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -3431,7 +3502,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/honor/honor-x6c",
-            "https://www.whatmobile.com.pk/Honor_X6C"
+            "https://www.whatmobile.com.pk/Honor_X6C",
+            "https://www.clair.pk/collections/huawei-honor-x6c"
         ]
     },
     {
@@ -3488,6 +3560,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Realme_Note-70",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/realme-note-70",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -3661,7 +3738,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/realme/realme-note-70",
-            "https://www.whatmobile.com.pk/Realme_Note-70"
+            "https://www.whatmobile.com.pk/Realme_Note-70",
+            "https://www.clair.pk/collections/realme-note-70"
         ]
     },
     {
@@ -3728,6 +3806,11 @@
                 "value": 65,
                 "source": "https://www.vivo.com/pk/products/param/y05",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/vivo-y05-y05e-y11d",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -3904,7 +3987,8 @@
         "sources": [
             "https://www.vivo.com/pk/products/param/y05",
             "https://priceoye.pk/mobiles/vivo/vivo-y05",
-            "https://www.whatmobile.com.pk/Vivo_Y05"
+            "https://www.whatmobile.com.pk/Vivo_Y05",
+            "https://www.clair.pk/collections/vivo-y05-y05e-y11d"
         ]
     },
     {
@@ -3986,6 +4070,11 @@
                 "value": 41.3,
                 "source": "https://www.notebookcheck.net/The-predecessor-might-actually-be-the-better-choice-Motorola-Moto-G37-Smartphone-Review.1355595.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -4096,7 +4185,8 @@
         "sources": [
             "https://www.notebookcheck.net/The-predecessor-might-actually-be-the-better-choice-Motorola-Moto-G37-Smartphone-Review.1355595.0.html",
             "https://priceoye.pk/mobiles/motorola/motorola-moto-g37-5g",
-            "https://www.whatmobile.com.pk/Motorola_Moto-G37"
+            "https://www.whatmobile.com.pk/Motorola_Moto-G37",
+            "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
         ]
     },
     {
@@ -4183,6 +4273,11 @@
                 "value": 44.9,
                 "source": "https://www.notebookcheck.net/Samsung-Galaxy-A17-4G-smartphone-test-Unusually-well-equipped-budget-phone.1146414.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 11,
+                "source": "https://www.clair.pk/collections/samsung-a17",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -4376,7 +4471,8 @@
             "https://www.notebookcheck.net/Samsung-Galaxy-A17-4G-smartphone-test-Unusually-well-equipped-budget-phone.1146414.0.html",
             "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a17-light-blue-128gb-sm-a175flbcpkd/",
             "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17",
-            "https://www.whatmobile.com.pk/Samsung_Galaxy-A17"
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-A17",
+            "https://www.clair.pk/collections/samsung-a17"
         ]
     },
     {
@@ -4458,6 +4554,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/redmi-note-15",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -4639,7 +4740,8 @@
             "https://www.notebookcheck.net/Xiaomi-Redmi-Note-15-4G-smartphone-review-Star-of-the-affordable-mid-range-with-HDR-and-huge-battery.1207068.0.html",
             "https://www.mi.com/global/product/redmi-note-15/specs/",
             "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-15",
-            "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15"
+            "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-15",
+            "https://www.clair.pk/collections/redmi-note-15"
         ]
     },
     {
@@ -4711,6 +4813,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/infinix-hot-60-pro",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -4836,7 +4943,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro",
-            "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro"
+            "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro",
+            "https://www.clair.pk/collections/infinix-hot-60-pro"
         ]
     },
     {
@@ -4903,6 +5011,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Oppo_A6",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -5076,7 +5189,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/oppo/oppo-a6",
-            "https://www.whatmobile.com.pk/Oppo_A6"
+            "https://www.whatmobile.com.pk/Oppo_A6",
+            "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k"
         ]
     },
     {
@@ -5365,6 +5479,11 @@
                 "value": 43.4,
                 "source": "https://www.notebookcheck.net/Strong-but-the-competition-isn-t-sleeping-Samsung-Galaxy-A37-5G-review.1328741.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 12,
+                "source": "https://www.clair.pk/collections/samsung-a37",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -5490,7 +5609,8 @@
             "https://www.notebookcheck.net/Strong-but-the-competition-isn-t-sleeping-Samsung-Galaxy-A37-5G-review.1328741.0.html",
             "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a37-5g-awesome-graygreen-256gb-sm-a376bdgvpkd/",
             "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a37-5g",
-            "https://www.whatmobile.com.pk/Samsung_Galaxy-A37"
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-A37",
+            "https://www.clair.pk/collections/samsung-a37"
         ]
     },
     {
@@ -5567,6 +5687,11 @@
                 ],
                 "source": "https://www.vivo.com/pk/products/param/v70-fe",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/vivo-v70-v70-fe",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -5741,7 +5866,8 @@
         "sources": [
             "https://www.vivo.com/pk/products/param/v70-fe",
             "https://priceoye.pk/mobiles/vivo/vivo-v70-fe",
-            "https://www.whatmobile.com.pk/Vivo_V70-FE"
+            "https://www.whatmobile.com.pk/Vivo_V70-FE",
+            "https://www.clair.pk/collections/vivo-v70-v70-fe"
         ]
     },
     {
@@ -6184,6 +6310,11 @@
                 "value": true,
                 "source": "https://www.whatmobile.com.pk/Oppo_Reno-15",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/oppo-reno-15",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -6343,7 +6474,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/oppo/oppo-reno15",
-            "https://www.whatmobile.com.pk/Oppo_Reno-15"
+            "https://www.whatmobile.com.pk/Oppo_Reno-15",
+            "https://www.clair.pk/collections/oppo-reno-15"
         ]
     },
     {
@@ -6616,6 +6748,11 @@
                 "value": false,
                 "source": "https://www.whatmobile.com.pk/Tecno_Spark-50",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/tecno-spark-50",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -6741,7 +6878,8 @@
         },
         "sources": [
             "https://priceoye.pk/mobiles/tecno/tecno-spark-50",
-            "https://www.whatmobile.com.pk/Tecno_Spark-50"
+            "https://www.whatmobile.com.pk/Tecno_Spark-50",
+            "https://www.clair.pk/collections/tecno-spark-50"
         ]
     },
     {
@@ -6833,6 +6971,11 @@
                 "value": 43.1,
                 "source": "https://www.notebookcheck.net/Motorola-Edge-70-Fusion-Review-A-configurable-mid-range-smartphone-with-broad-appeal.1264811.0.html",
                 "checked": "2026-12-24"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/motorola-moto-edge-70-fusion",
+                "checked": "2026-12-28"
             }
         },
         "issues": [],
@@ -6943,7 +7086,4188 @@
         "sources": [
             "https://www.notebookcheck.net/Motorola-Edge-70-Fusion-Review-A-configurable-mid-range-smartphone-with-broad-appeal.1264811.0.html",
             "https://priceoye.pk/mobiles/motorola/motorola-edge-70-fusion",
-            "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion"
+            "https://www.whatmobile.com.pk/Motorola_Edge-70-Fusion",
+            "https://www.clair.pk/collections/motorola-moto-edge-70-fusion"
+        ]
+    },
+    {
+        "id": "galaxy-a08",
+        "name": "Samsung Galaxy A08",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdpkd/",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 55999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 49995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 49995,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 51999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-a08-4gb-64gb/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 67999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08-128GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 63995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 63995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 62999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-a08-4gb-128gb/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 78999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A08-6GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 74495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 74495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 72999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-a08-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Security updates until September 2032",
+                    "Big 6000 mAh battery"
+                ],
+                "cons": [
+                    "HD+ screen only",
+                    "No NFC"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Price too high: 3 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want a simple Samsung to keep for many years.",
+                "avoid": "You want speed or a sharp screen for this money.",
+                "camera": "Basic 50MP camera, no wide lens. No lab test found",
+                "battery_time": "6000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for the features. You pay for long updates",
+                "screen": "PLS LCD (IPS type), HD+, 90Hz",
+                "glass": "Not stated by Samsung",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "6000 mAh",
+                "updates": "Security until 2032 (Samsung)"
+            },
+            "ur": {
+                "pros": [
+                    "ستمبر 2032 تک سیکیورٹی اپ ڈیٹس",
+                    "بڑی 6000 mAh بیٹری"
+                ],
+                "cons": [
+                    "اسکرین صرف HD+ ہے",
+                    "NFC نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "قیمت زیادہ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو کئی سال چلانے کے لیے سادہ سام سنگ چاہیے۔",
+                "avoid": "آپ کو اس قیمت میں رفتار یا صاف اسکرین چاہیے۔",
+                "camera": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "خوبیوں کے لحاظ سے مہنگا۔ آپ لمبی اپ ڈیٹس کی قیمت دیتے ہیں",
+                "screen": "PLS LCD (IPS type), HD+, 90Hz",
+                "glass": "سام سنگ نے نہیں بتایا",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "6000 mAh",
+                "updates": "سیکیورٹی 2032 تک (سام سنگ)"
+            }
+        },
+        "sources": [
+            "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdpkd/",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a08",
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-A08"
+        ]
+    },
+    {
+        "id": "galaxy-a27",
+        "name": "Samsung Galaxy A27 5G",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus_plus",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-light-pink-256gb-sm-a276blijpkd/",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-light-pink-256gb-sm-a276blijpkd/",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-light-pink-256gb-sm-a276blijpkd/",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/samsung-a27",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 132500,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 105495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 105495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 119999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-a27-5g-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 109000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-a27-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "5G bands for Pakistan confirmed by Samsung",
+                    "Strong Gorilla Glass Victus+ screen"
+                ],
+                "cons": [
+                    "Slow 25W charging",
+                    "Memory card uses a SIM slot"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Slow charging: 1 person on WhatMobile",
+                    "Price too high: 2 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want 5G and updates until July 2032.",
+                "avoid": "You want fast charging or two SIMs with a memory card.",
+                "camera": "Steady 50MP camera (OIS) and a wide lens. No lab test found",
+                "battery_time": "5000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Good at the shop price, expensive at the list price",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus+",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "5000 mAh",
+                "updates": "Security until 2032 (Samsung)"
+            },
+            "ur": {
+                "pros": [
+                    "پاکستان کے 5G بینڈز کی سام سنگ نے تصدیق کی",
+                    "مضبوط Gorilla Glass Victus+ اسکرین"
+                ],
+                "cons": [
+                    "سست 25W چارجنگ",
+                    "میموری کارڈ سم کی جگہ لیتا ہے"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "سست چارجنگ: واٹ موبائل پر 1 شخص",
+                    "قیمت زیادہ: واٹ موبائل پر 2 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو 5G اور جولائی 2032 تک اپ ڈیٹس چاہییں۔",
+                "avoid": "آپ کو تیز چارجنگ یا میموری کارڈ کے ساتھ دو سم چاہییں۔",
+                "camera": "50MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "دکان کی قیمت پر اچھا، لسٹ قیمت پر مہنگا",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus+",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "5000 mAh",
+                "updates": "سیکیورٹی 2032 تک (سام سنگ)"
+            }
+        },
+        "sources": [
+            "https://www.samsung.com/pk/smartphones/galaxy-a/galaxy-a27-5g-light-pink-256gb-sm-a276blijpkd/",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a27-fiveg",
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-A27",
+            "https://www.clair.pk/collections/samsung-a27"
+        ]
+    },
+    {
+        "id": "galaxy-s26",
+        "name": "Samsung Galaxy S26",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4300,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2033,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-sky-blue-256gb-sm-s942blbopkd/",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-sky-blue-256gb-sm-s942blbopkd/",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus2",
+                "source": "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 8.2,
+                "source": "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17.7,
+                "source": "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 45.5,
+                "source": "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 334999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 264995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 264995,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 301999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26974/Samsung-Galaxy-S26-12GB-RAM-256GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 284199,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 399999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-512GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 314995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 314995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 349999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26975/Samsung-Galaxy-S26-12GB-RAM-512GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 334999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-12gb-512gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 329695,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Small and light flagship with a 3x zoom",
+                    "Updates until February 2033"
+                ],
+                "cons": [
+                    "Slow 25W charging",
+                    "Gets hot under full load (lab)"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Samsung Pakistan store: 4.3 out of 5 from only 7 reviews",
+                    "No owner reports found on WhatMobile yet"
+                ],
+                "buy": "You want a small, fast phone for many years.",
+                "avoid": "You play heavy games for long, or need fast charging.",
+                "camera": "Very good, with 3x zoom. Lab score 82%",
+                "battery_time": "17 h 44 min of web browsing (lab). Good for a small phone",
+                "heat": "Up to 45.5°C under full load (lab). Gets hot",
+                "budget": "Expensive, but cheaper at shops than the list price",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP68 (under water)",
+                "battery": "4300 mAh",
+                "updates": "Security until 2033 (Samsung)"
+            },
+            "ur": {
+                "pros": [
+                    "چھوٹا اور ہلکا اعلیٰ فون، 3x زوم کے ساتھ",
+                    "فروری 2033 تک اپ ڈیٹس"
+                ],
+                "cons": [
+                    "سست 25W چارجنگ",
+                    "زیادہ بوجھ پر کافی گرم ہوتا ہے (لیب)"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "سام سنگ پاکستان اسٹور: صرف 7 جائزوں سے 5 میں سے 4.3",
+                    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+                ],
+                "buy": "آپ کو کئی سال کے لیے چھوٹا اور تیز فون چاہیے۔",
+                "avoid": "آپ دیر تک بھاری گیمز کھیلتے ہیں یا تیز چارجنگ چاہتے ہیں۔",
+                "camera": "بہت اچھا، 3x زوم کے ساتھ۔ لیب اسکور 82%",
+                "battery_time": "ویب براؤزنگ پر 17 گھنٹے 44 منٹ (لیب)۔ چھوٹے فون کے لیے اچھی",
+                "heat": "زیادہ بوجھ پر 45.5 ڈگری تک (لیب)۔ کافی گرم ہوتا ہے",
+                "budget": "مہنگا، مگر دکانوں پر لسٹ قیمت سے سستا",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP68 (پانی کے اندر)",
+                "battery": "4300 mAh",
+                "updates": "سیکیورٹی 2033 تک (سام سنگ)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Exynos-and-more-battery-power-make-it-a-star-Samsung-Galaxy-S26-review.1284566.0.html",
+            "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-sky-blue-256gb-sm-s942blbopkd/",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26",
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-S26"
+        ]
+    },
+    {
+        "id": "galaxy-s26-fe",
+        "name": "Samsung Galaxy S26 FE",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4900,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.637,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus_plus",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2033,
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggpkd/",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggpkd/",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 249999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 211995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 211995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 234998,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-fe-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 237000,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-fe/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 319999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE-512GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 273495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 273495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 304998,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-fe-8gb-512gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 300000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-fe/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Updates until September 2033",
+                    "3x zoom camera and full water protection (IP68)"
+                ],
+                "cons": [
+                    "Only 8GB RAM at this price",
+                    "No memory card slot"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "No owner reports found on WhatMobile yet"
+                ],
+                "buy": "You want a big Samsung with zoom and very long updates.",
+                "avoid": "You need more than 8GB RAM for heavy games.",
+                "camera": "Large 50MP sensor with 3x zoom. No lab test found",
+                "battery_time": "4900 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Costs less than the S26, with similar long updates",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus+",
+                "ip": "IP68 (under water)",
+                "battery": "4900 mAh",
+                "updates": "Security until 2033 (Samsung)"
+            },
+            "ur": {
+                "pros": [
+                    "ستمبر 2033 تک اپ ڈیٹس",
+                    "3x زوم کیمرا اور پانی سے پورا بچاؤ (IP68)"
+                ],
+                "cons": [
+                    "اس قیمت میں صرف 8GB ریم",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+                ],
+                "buy": "آپ کو زوم اور بہت لمبی اپ ڈیٹس والا بڑا سام سنگ چاہیے۔",
+                "avoid": "آپ کو بھاری گیمز کے لیے 8GB سے زیادہ ریم چاہیے۔",
+                "camera": "بڑے سینسر والا 50MP کیمرا، 3x زوم کے ساتھ۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "4900 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "S26 سے سستا، اپ ڈیٹس تقریباً اتنی ہی لمبی",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus+",
+                "ip": "IP68 (پانی کے اندر)",
+                "battery": "4900 mAh",
+                "updates": "سیکیورٹی 2033 تک (سام سنگ)"
+            }
+        },
+        "sources": [
+            "https://www.samsung.com/pk/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggpkd/",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-fe",
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-FE"
+        ]
+    },
+    {
+        "id": "galaxy-s26-ultra",
+        "name": "Samsung Galaxy S26 Ultra",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.769,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 60,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2033,
+                "source": "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-ultra-sm-s948blbopkd/",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-ultra-sm-s948blbopkd/",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 8.8,
+                "source": "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17.9,
+                "source": "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 43.7,
+                "source": "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 12,
+                "source": "https://www.clair.pk/collections/samsung-s26-ultra",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 474999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 374495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 374495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 407999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26972/Samsung-Galaxy-S26-Ultra-12GB-RAM-256GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 379999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-ultra-12gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 389295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-ultra-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 544999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra-512GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 424495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 424495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 464999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26973/Samsung-Galaxy-S26-Ultra-12GB-RAM-512GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 438999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-ultra-12gb-512gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 439295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-ultra-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Very high camera score in the lab test",
+                    "Updates until February 2033"
+                ],
+                "cons": [
+                    "Very high price",
+                    "Wobbles on a table (lab)"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Good phone at its price: 1 person on WhatMobile",
+                    "Price too high: 1 person on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want the best camera and zoom, and the price is fine.",
+                "avoid": "You want a small phone or good value for money.",
+                "camera": "Excellent, with 3x and 5x zoom. Lab score 88%",
+                "battery_time": "17 h 52 min of web browsing (lab). Good",
+                "heat": "Up to 43.7°C under full load (lab). Warm",
+                "budget": "Very expensive. Compare shops before you buy",
+                "screen": "AMOLED, QHD+, 120Hz",
+                "glass": "Gorilla Armor 2",
+                "ip": "IP68 (under water)",
+                "battery": "5000 mAh",
+                "updates": "Security until 2033 (Samsung)"
+            },
+            "ur": {
+                "pros": [
+                    "لیب ٹیسٹ میں کیمرے کا بہت اچھا اسکور",
+                    "فروری 2033 تک اپ ڈیٹس"
+                ],
+                "cons": [
+                    "بہت زیادہ قیمت",
+                    "میز پر رکھیں تو ہلتا ہے (لیب)"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "قیمت کے لحاظ سے اچھا فون: واٹ موبائل پر 1 شخص",
+                    "قیمت زیادہ: واٹ موبائل پر 1 شخص (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو بہترین کیمرا اور زوم چاہیے اور قیمت مسئلہ نہیں۔",
+                "avoid": "آپ کو چھوٹا فون یا پیسوں کا اچھا بدلہ چاہیے۔",
+                "camera": "بہترین، 3x اور 5x زوم کے ساتھ۔ لیب اسکور 88%",
+                "battery_time": "ویب براؤزنگ پر 17 گھنٹے 52 منٹ (لیب)۔ اچھی",
+                "heat": "زیادہ بوجھ پر 43.7 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "بہت مہنگا۔ خریدنے سے پہلے دکانوں کی قیمتیں دیکھیں",
+                "screen": "AMOLED, QHD+, 120Hz",
+                "glass": "Gorilla Armor 2",
+                "ip": "IP68 (پانی کے اندر)",
+                "battery": "5000 mAh",
+                "updates": "سیکیورٹی 2033 تک (سام سنگ)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Blocks-prying-eyes-Samsung-Galaxy-S26-Ultra-review.1278349.0.html",
+            "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-ultra-sm-s948blbopkd/",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-ultra",
+            "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Ultra",
+            "https://www.clair.pk/collections/samsung-s26-ultra"
+        ]
+    },
+    {
+        "id": "redmi-17-5g",
+        "name": "Xiaomi Redmi 17 5G",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7500,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 5.2,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 25.7,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 39.3,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 72999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 66495,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 66495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 61499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/xiaomi-redmi-17-5g-4gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 72999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/redmi-17-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Excellent battery time in the lab test",
+                    "Updates until 2032 (Notebookcheck)"
+                ],
+                "cons": [
+                    "Only 4GB RAM, sometimes stutters (lab)",
+                    "HD+ screen only"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "Battery time matters most to you.",
+                "avoid": "You play games or keep many apps open.",
+                "camera": "Average. Weak in low light. Lab score 52%",
+                "battery_time": "25 h 44 min of web browsing (lab). Excellent",
+                "heat": "Up to 39.3°C under full load (lab). Stays fairly cool",
+                "budget": "Fair for 5G and battery, weak for speed",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "7500 mAh",
+                "updates": "Until 2032 (Notebookcheck)"
+            },
+            "ur": {
+                "pros": [
+                    "لیب ٹیسٹ میں بہترین بیٹری ٹائم",
+                    "2032 تک اپ ڈیٹس (Notebookcheck)"
+                ],
+                "cons": [
+                    "صرف 4GB ریم، کبھی کبھی اٹکتا ہے (لیب)",
+                    "اسکرین صرف HD+ ہے"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کے لیے بیٹری ٹائم سب سے اہم ہے۔",
+                "avoid": "آپ گیمز کھیلتے ہیں یا بہت سی ایپس کھلی رکھتے ہیں۔",
+                "camera": "اوسط۔ کم روشنی میں کمزور۔ لیب اسکور 52%",
+                "battery_time": "ویب براؤزنگ پر 25 گھنٹے 44 منٹ (لیب)۔ بہترین",
+                "heat": "زیادہ بوجھ پر 39.3 ڈگری تک (لیب)۔ زیادہ گرم نہیں ہوتا",
+                "budget": "5G اور بیٹری کے لحاظ سے مناسب، رفتار میں کمزور",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "7500 mAh",
+                "updates": "2032 تک (Notebookcheck)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Xiaomi-Redmi-17-5G-smartphone-review-The-affordable-mobile-phone-with-a-monster-battery.1436146.0.html",
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17-5g",
+            "https://www.whatmobile.com.pk/Xiaomi_Redmi-17-5G"
+        ]
+    },
+    {
+        "id": "redmi-a7",
+        "name": "Xiaomi Redmi A7",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5200,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "3GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 36999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 33195,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 3,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 33195,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 36999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/redmi-a7-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Low price for a large 120Hz screen",
+                    "Separate memory card slot"
+                ],
+                "cons": [
+                    "Only 3GB RAM",
+                    "Slow 15W charging"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "No owner reports found on WhatMobile yet"
+                ],
+                "buy": "You need a phone only for calls, WhatsApp and light videos.",
+                "avoid": "You use many apps at once.",
+                "camera": "Basic: one 13MP camera",
+                "battery_time": "5200 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Low price, very simple phone",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "Dust and splash resistant, no IP number",
+                "battery": "5200 mAh",
+                "updates": "2 Android upgrades (WhatMobile)"
+            },
+            "ur": {
+                "pros": [
+                    "بڑی 120Hz اسکرین کم قیمت میں",
+                    "میموری کارڈ کی الگ جگہ"
+                ],
+                "cons": [
+                    "صرف 3GB ریم",
+                    "سست 15W چارجنگ"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+                ],
+                "buy": "آپ کو صرف کال، واٹس ایپ اور ہلکی ویڈیو کے لیے فون چاہیے۔",
+                "avoid": "آپ ایک ساتھ کئی ایپس چلاتے ہیں۔",
+                "camera": "بنیادی: صرف ایک 13MP کیمرا",
+                "battery_time": "5200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "کم قیمت، بہت سادہ فون",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "گرد اور چھینٹوں سے بچاؤ، IP نمبر نہیں بتایا گیا",
+                "battery": "5200 mAh",
+                "updates": "2 اینڈرائیڈ اپ گریڈ (WhatMobile)"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-a7",
+            "https://www.whatmobile.com.pk/Xiaomi_Redmi-A7"
+        ]
+    },
+    {
+        "id": "poco-c85",
+        "name": "Xiaomi Poco C85",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6000,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 33,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 47999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Poco-C85",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 52995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 52995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 55999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/xiaomi-poco-c85-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 54999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/poco-c85-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "8GB RAM and 256GB storage at a low price",
+                    "Big 6000 mAh battery"
+                ],
+                "cons": [
+                    "Slow storage and older chip",
+                    "HD+ screen only"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Works smoothly after the Android 16 update: 1 owner on WhatMobile",
+                    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You keep many photos and videos on a small budget.",
+                "avoid": "You want a fast phone for games.",
+                "camera": "Basic 50MP camera, no wide lens. No lab test found",
+                "battery_time": "6000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Much storage for the money, but shops ask more than the list price",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "6000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "کم قیمت میں 8GB ریم اور 256GB اسٹوریج",
+                    "بڑی 6000 mAh بیٹری"
+                ],
+                "cons": [
+                    "سست اسٹوریج اور پرانی چپ",
+                    "اسکرین صرف HD+ ہے"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "اینڈرائیڈ 16 اپ ڈیٹ کے بعد ٹھیک چلتا ہے: واٹ موبائل پر 1 خریدار",
+                    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کم بجٹ میں بہت سی تصویریں اور ویڈیوز رکھنا چاہتے ہیں۔",
+                "avoid": "آپ کو گیمز کے لیے تیز فون چاہیے۔",
+                "camera": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "قیمت کے لحاظ سے زیادہ اسٹوریج، مگر دکانیں لسٹ قیمت سے زیادہ لے رہی ہیں",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "6000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-c85",
+            "https://www.whatmobile.com.pk/Xiaomi_Poco-C85"
+        ]
+    },
+    {
+        "id": "vivo-y31d",
+        "name": "vivo Y31d",
+        "brand": "vivo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7200,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.vivo.com/pk/products/param/y31d",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 44,
+                "source": "https://www.vivo.com/pk/products/param/y31d",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.vivo.com/pk/products/param/y31d",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/vivo-y31d",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 72999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 67495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 67495,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 69499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-y31d-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 67999,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 82999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y31d-8GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 74495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 74495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 76499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-y31d-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 74999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 94999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y31d-256GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 84995,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 84995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 84999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Very big 7200 mAh battery",
+                    "Full water protection (IP68/IP69)"
+                ],
+                "cons": [
+                    "HD+ screen only",
+                    "No NFC"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Weak camera: 2 people on WhatMobile",
+                    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You work outdoors and need a big battery and water protection.",
+                "avoid": "You want a sharp screen or good photos.",
+                "camera": "Basic 50MP camera, no wide lens. 2 people call it weak",
+                "battery_time": "7200 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for an HD+ screen",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "7200 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "بہت بڑی 7200 mAh بیٹری",
+                    "پانی سے پورا بچاؤ (IP68/IP69)"
+                ],
+                "cons": [
+                    "اسکرین صرف HD+ ہے",
+                    "NFC نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "کمزور کیمرا: واٹ موبائل پر 2 لوگ",
+                    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ باہر کام کرتے ہیں اور بڑی بیٹری اور پانی سے بچاؤ چاہتے ہیں۔",
+                "avoid": "آپ کو صاف اسکرین یا اچھی تصویریں چاہییں۔",
+                "camera": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ 2 لوگ اسے کمزور کہتے ہیں",
+                "battery_time": "7200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "HD+ اسکرین کے لحاظ سے مہنگا",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "7200 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://www.vivo.com/pk/products/param/y31d",
+            "https://priceoye.pk/mobiles/vivo/vivo-y31d",
+            "https://www.whatmobile.com.pk/Vivo_Y31d",
+            "https://www.clair.pk/collections/vivo-y31d"
+        ]
+    },
+    {
+        "id": "vivo-y500",
+        "name": "vivo Y500",
+        "brand": "vivo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 8100,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.vivo.com/pk/products/param/y500",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 44,
+                "source": "https://www.vivo.com/pk/products/param/y500",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.vivo.com/pk/products/param/y500",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/vivo-y500",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 109999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y500",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 89995,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 89995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 99999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-y500-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 94999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y500-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 119999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y500-256GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 105495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 105495,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y500",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 108999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y500-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Very big 8100 mAh battery",
+                    "Sharp AMOLED screen and full water protection"
+                ],
+                "cons": [
+                    "No 5G at this price",
+                    "No memory card slot"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Weak fingerprint, camera and charging: 1 owner on WhatMobile",
+                    "Too expensive without 5G: more than 15 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want a very big battery with a good screen.",
+                "avoid": "You want 5G or a fast chip.",
+                "camera": "50MP camera, no wide lens. No lab test found",
+                "battery_time": "8100 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for a 4G phone",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Not found",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "8100 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "بہت بڑی 8100 mAh بیٹری",
+                    "صاف AMOLED اسکرین اور پانی سے پورا بچاؤ"
+                ],
+                "cons": [
+                    "اس قیمت میں 5G نہیں",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "فنگر پرنٹ، کیمرا اور چارجنگ کمزور: واٹ موبائل پر 1 خریدار",
+                    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 15 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو اچھی اسکرین کے ساتھ بہت بڑی بیٹری چاہیے۔",
+                "avoid": "آپ کو 5G یا تیز چپ چاہیے۔",
+                "camera": "50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "8100 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "4G فون کے لحاظ سے مہنگا",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "8100 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://www.vivo.com/pk/products/param/y500",
+            "https://priceoye.pk/mobiles/vivo/vivo-y500",
+            "https://www.whatmobile.com.pk/Vivo_Y500",
+            "https://www.clair.pk/collections/vivo-y500"
+        ]
+    },
+    {
+        "id": "vivo-v80",
+        "name": "vivo V80 5G",
+        "brand": "vivo",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7200,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 90,
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.vivo.com/pk/products/param/v80",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/vivo-v80",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 209999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_V80",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 183495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 183495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 199999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-v80-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 249999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_V80-512GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 218995,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 218995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-v80",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 234999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-v80-8gb-512gb/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "3x zoom and a 50MP selfie camera",
+                    "7200 mAh battery with fast 90W charging"
+                ],
+                "cons": [
+                    "Only 8GB RAM at this price",
+                    "No memory card slot"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Price too high: 7 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You love portraits, zoom photos and selfies.",
+                "avoid": "You want the fastest phone for this money.",
+                "camera": "Three ZEISS cameras with 3x zoom. No lab test found",
+                "battery_time": "7200 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive. Several people say 8GB RAM is too little",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Schott Xensation Core",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "7200 mAh",
+                "updates": "4 Android upgrades (WhatMobile)"
+            },
+            "ur": {
+                "pros": [
+                    "3x زوم اور 50MP سیلفی کیمرا",
+                    "7200 mAh بیٹری اور تیز 90W چارجنگ"
+                ],
+                "cons": [
+                    "اس قیمت میں صرف 8GB ریم",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "قیمت زیادہ: واٹ موبائل پر 7 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو پورٹریٹ، زوم اور سیلفی کا شوق ہے۔",
+                "avoid": "آپ کو اس قیمت میں تیز ترین فون چاہیے۔",
+                "camera": "3x زوم کے ساتھ تین ZEISS کیمرے۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "7200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "مہنگا۔ کئی لوگوں کے مطابق 8GB ریم کم ہے",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Schott Xensation Core",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "7200 mAh",
+                "updates": "4 اینڈرائیڈ اپ گریڈ (WhatMobile)"
+            }
+        },
+        "sources": [
+            "https://www.vivo.com/pk/products/param/v80",
+            "https://priceoye.pk/mobiles/vivo/vivo-v80",
+            "https://www.whatmobile.com.pk/Vivo_V80",
+            "https://www.clair.pk/collections/vivo-v80"
+        ]
+    },
+    {
+        "id": "infinix-hot-70",
+        "name": "Infinix Hot 70",
+        "brand": "Infinix",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6000,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/infinix-hot-70",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 64999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Hot-70",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 59795,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 59795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 62999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/infinix-hot-70-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 60299,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/infinix-hot-70-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Fast 45W charging and NFC",
+                    "Separate memory card slot"
+                ],
+                "cons": [
+                    "HD+ screen only",
+                    "No 5G"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Good battery time and camera: 1 person on WhatMobile",
+                    "Price too high: 5 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want fast charging and covers that are easy to find.",
+                "avoid": "You want a sharp screen or 5G.",
+                "camera": "Basic: one 50MP camera",
+                "battery_time": "6000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Fair price, but the screen is only HD+",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP65 (dust and water jets)",
+                "battery": "6000 mAh",
+                "updates": "3 Android upgrades (WhatMobile)"
+            },
+            "ur": {
+                "pros": [
+                    "تیز 45W چارجنگ اور NFC",
+                    "میموری کارڈ کی الگ جگہ"
+                ],
+                "cons": [
+                    "اسکرین صرف HD+ ہے",
+                    "5G نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "اچھا بیٹری ٹائم اور کیمرا: واٹ موبائل پر 1 شخص",
+                    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو تیز چارجنگ اور آسانی سے ملنے والے کور چاہییں۔",
+                "avoid": "آپ کو صاف اسکرین یا 5G چاہیے۔",
+                "camera": "بنیادی: صرف ایک 50MP کیمرا",
+                "battery_time": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "مناسب قیمت، مگر اسکرین صرف HD+ ہے",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP65 (گرد اور پانی کی دھار)",
+                "battery": "6000 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ (WhatMobile)"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/infinix/infinix-hot-70",
+            "https://www.whatmobile.com.pk/Infinix_Hot-70",
+            "https://www.clair.pk/collections/infinix-hot-70"
+        ]
+    },
+    {
+        "id": "infinix-note-60",
+        "name": "Infinix Note 60",
+        "brand": "Infinix",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 6,
+                "source": "https://www.clair.pk/collections/infinix-note-60-note-60-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 114999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Note-60",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 105995,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 105995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 104999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/27016/Infinix-Note-60-8GB-Ram-256GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 108499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/infinix-note-60-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 103999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/infinix-note-60/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Sharp AMOLED screen and a fast chip",
+                    "Wireless charging"
+                ],
+                "cons": [
+                    "No memory card slot",
+                    "5G bands not confirmed"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Happy so far: 2 owners on WhatMobile",
+                    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want smooth games and a good screen near Rs 1 lakh.",
+                "avoid": "You need full water protection or a memory card.",
+                "camera": "Steady 50MP camera (OIS) and a wide lens. No lab test found",
+                "battery_time": "6500 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Good features for the price",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "6500 mAh",
+                "updates": "3 Android upgrades (WhatMobile)"
+            },
+            "ur": {
+                "pros": [
+                    "صاف AMOLED اسکرین اور تیز چپ",
+                    "وائرلیس چارجنگ"
+                ],
+                "cons": [
+                    "میموری کارڈ کی جگہ نہیں",
+                    "5G بینڈز کی تصدیق نہیں ہوئی"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "اب تک خوش: واٹ موبائل پر 2 خریدار",
+                    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو تقریباً 1 لاکھ روپے میں ہموار گیمز اور اچھی اسکرین چاہیے۔",
+                "avoid": "آپ کو پانی سے پورا بچاؤ یا میموری کارڈ چاہیے۔",
+                "camera": "50MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "6500 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "قیمت کے لحاظ سے اچھی خوبیاں",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "6500 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ (WhatMobile)"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/infinix/infinix-note-60",
+            "https://www.whatmobile.com.pk/Infinix_Note-60",
+            "https://www.clair.pk/collections/infinix-note-60-note-60-pro"
+        ]
+    },
+    {
+        "id": "spark-50-pro",
+        "name": "Tecno Spark 50 Pro",
+        "brand": "Tecno",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6000,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.513,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 60,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/tecno-spark-50-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 77999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 70395,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 70395,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 77999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-spark-50-pro-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 70195,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-spark-50-pro-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Fast 60W charging",
+                    "Full water protection (IP68/IP69)"
+                ],
+                "cons": [
+                    "HD+ screen only",
+                    "No 5G"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Too expensive without 5G: 3 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want fast charging and water protection.",
+                "avoid": "You want 5G or a sharp screen.",
+                "camera": "One 50MP camera with a fairly large sensor. No lab test found",
+                "battery_time": "6000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for an HD+ screen",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "6000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "تیز 60W چارجنگ",
+                    "پانی سے پورا بچاؤ (IP68/IP69)"
+                ],
+                "cons": [
+                    "اسکرین صرف HD+ ہے",
+                    "5G نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو تیز چارجنگ اور پانی سے بچاؤ چاہیے۔",
+                "avoid": "آپ کو 5G یا صاف اسکرین چاہیے۔",
+                "camera": "ایک 50MP کیمرا، سینسر کافی بڑا۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "HD+ اسکرین کے لحاظ سے مہنگا",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "6000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/tecno/tecno-spark-50-pro",
+            "https://www.whatmobile.com.pk/Tecno_Spark-50-Pro",
+            "https://www.clair.pk/collections/tecno-spark-50-pro"
+        ]
+    },
+    {
+        "id": "camon-50-pro",
+        "name": "Tecno Camon 50 Pro",
+        "brand": "Tecno",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6150,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/tecno-camon-50-pro-camon-50-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 109999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 101995,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 101995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 109999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-camon-50-pro-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 101795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-camon-50-pro-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Real 3x zoom camera",
+                    "Full water protection (IP68/IP69)"
+                ],
+                "cons": [
+                    "No 5G at this price",
+                    "No 4K video"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Good camera and smooth games: 1 person on WhatMobile",
+                    "Too expensive without 5G: more than 15 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You take many photos and do not need 5G.",
+                "avoid": "You want 5G or 4K video.",
+                "camera": "Large sensor with 3x zoom, but video is only Full HD",
+                "battery_time": "6150 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for a 4G phone",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Not found",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "6150 mAh",
+                "updates": "3 Android upgrades (WhatMobile)"
+            },
+            "ur": {
+                "pros": [
+                    "اصلی 3x زوم کیمرا",
+                    "پانی سے پورا بچاؤ (IP68/IP69)"
+                ],
+                "cons": [
+                    "اس قیمت میں 5G نہیں",
+                    "4K ویڈیو نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "اچھا کیمرا اور ہموار گیمز: واٹ موبائل پر 1 شخص",
+                    "5G کے بغیر بہت مہنگا: واٹ موبائل پر 15 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ زیادہ تصویریں لیتے ہیں اور 5G کی ضرورت نہیں۔",
+                "avoid": "آپ کو 5G یا 4K ویڈیو چاہیے۔",
+                "camera": "بڑا سینسر اور 3x زوم، مگر ویڈیو صرف Full HD ہے",
+                "battery_time": "6150 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "4G فون کے لحاظ سے مہنگا",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "6150 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ (WhatMobile)"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/tecno/tecno-camon-50-pro",
+            "https://www.whatmobile.com.pk/Tecno_Camon-50-Pro",
+            "https://www.clair.pk/collections/tecno-camon-50-pro-camon-50-pro"
+        ]
+    },
+    {
+        "id": "oppo-a6s",
+        "name": "Oppo A6s",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 80,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6s",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 91495,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 91495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 93499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/oppo-a6s-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 91295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6s-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Big 7000 mAh battery with 80W charging",
+                    "Full water protection (IP68/IP69)"
+                ],
+                "cons": [
+                    "HD+ screen only",
+                    "No 5G and no NFC"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Happy with it: 2 owners on WhatMobile",
+                    "Price too high: 6 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want a big battery that charges fast.",
+                "avoid": "You want a sharp screen for this money.",
+                "camera": "Basic 50MP camera, no wide lens. No lab test found",
+                "battery_time": "7000 mAh battery. No lab test. 1 owner says it is good",
+                "heat": "No lab test. 1 owner says no heat problem",
+                "budget": "Expensive for an HD+ screen",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "7000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "بڑی 7000 mAh بیٹری اور 80W چارجنگ",
+                    "پانی سے پورا بچاؤ (IP68/IP69)"
+                ],
+                "cons": [
+                    "اسکرین صرف HD+ ہے",
+                    "5G اور NFC نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "فون سے خوش: واٹ موبائل پر 2 خریدار",
+                    "قیمت زیادہ: واٹ موبائل پر 6 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو بڑی بیٹری چاہیے جو جلدی چارج ہو۔",
+                "avoid": "آپ کو اس قیمت میں صاف اسکرین چاہیے۔",
+                "camera": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق اچھی ہے",
+                "heat": "لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق گرم نہیں ہوتا",
+                "budget": "HD+ اسکرین کے لحاظ سے مہنگا",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "7000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/oppo/oppo-a6s",
+            "https://www.whatmobile.com.pk/Oppo_A6s",
+            "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k"
+        ]
+    },
+    {
+        "id": "oppo-reno16f",
+        "name": "Oppo Reno16 F 5G",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.5,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 80,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/oppo-reno-16f",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 179999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 150445,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 150445,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 164999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/27104/OPPO-Reno-16F-8GB-RAM-256GB-Storage-PTA-APPROVED.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 149999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/oppo-reno-16f-5g-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 150245,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-reno-16-f-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Real 3.5x zoom camera",
+                    "Has a memory card slot and full water protection"
+                ],
+                "cons": [
+                    "High price for 8GB RAM",
+                    "5G bands not confirmed"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Battery drains fast: 1 owner on WhatMobile",
+                    "Slow charging, 1 hour 45 minutes: 1 owner on WhatMobile",
+                    "Price too high: 5 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want zoom photos, selfies and a memory card.",
+                "avoid": "You want the fastest phone for this money.",
+                "camera": "3.5x zoom and a 50MP selfie camera. No lab test found",
+                "battery_time": "7000 mAh battery. No lab test. 1 owner says it drains faster than the Reno15 F",
+                "heat": "No lab test found",
+                "budget": "Expensive. Several people call it overpriced",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Crystal Guard",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "7000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "اصلی 3.5x زوم کیمرا",
+                    "میموری کارڈ کی جگہ اور پانی سے پورا بچاؤ"
+                ],
+                "cons": [
+                    "8GB ریم کے لحاظ سے قیمت زیادہ",
+                    "5G بینڈز کی تصدیق نہیں ہوئی"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "بیٹری جلدی ختم: واٹ موبائل پر 1 خریدار",
+                    "سست چارجنگ، 1 گھنٹہ 45 منٹ: واٹ موبائل پر 1 خریدار",
+                    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو زوم تصویریں، سیلفی اور میموری کارڈ چاہیے۔",
+                "avoid": "آپ کو اس قیمت میں تیز ترین فون چاہیے۔",
+                "camera": "3.5x زوم اور 50MP سیلفی کیمرا۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق Reno15 F سے جلدی ختم ہوتی ہے",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "مہنگا۔ کئی لوگ اسے زیادہ قیمت والا کہتے ہیں",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Crystal Guard",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "7000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/oppo/oppo-reno-16f-5g",
+            "https://www.whatmobile.com.pk/Oppo_Reno-16F",
+            "https://www.clair.pk/collections/oppo-reno-16f"
+        ]
+    },
+    {
+        "id": "realme-16",
+        "name": "Realme 16 5G",
+        "brand": "Realme",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.341,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 60,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_16",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 129999,
+                        "source": "https://www.whatmobile.com.pk/Realme_16",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 114995,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/realme/realme-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-16-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 114995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/realme/realme-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 114795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/realme-16-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Big 7000 mAh battery in a light phone",
+                    "Full water protection (IP68/IP69)"
+                ],
+                "cons": [
+                    "Only one useful back camera",
+                    "5G bands not confirmed"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Good phone, but the camera is not: 1 person on WhatMobile",
+                    "Price too high: 3 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want a light phone with a big battery and good selfies.",
+                "avoid": "You want 4K video or a wide camera.",
+                "camera": "50MP selfie camera, but no wide lens and no 4K. No lab test found",
+                "battery_time": "7000 mAh battery. No lab test found",
+                "heat": "No lab test found",
+                "budget": "Expensive for its chip and camera",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "AGC DT-Star D+",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "7000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "ہلکے فون میں بڑی 7000 mAh بیٹری",
+                    "پانی سے پورا بچاؤ (IP68/IP69)"
+                ],
+                "cons": [
+                    "پیچھے کام کا صرف ایک کیمرا",
+                    "5G بینڈز کی تصدیق نہیں ہوئی"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "فون اچھا ہے مگر کیمرا نہیں: واٹ موبائل پر 1 شخص",
+                    "قیمت زیادہ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو بڑی بیٹری اور اچھی سیلفی والا ہلکا فون چاہیے۔",
+                "avoid": "آپ کو 4K ویڈیو یا وائیڈ کیمرا چاہیے۔",
+                "camera": "50MP سیلفی کیمرا، مگر وائیڈ لینس اور 4K نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "battery_time": "7000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "چپ اور کیمرے کے لحاظ سے مہنگا",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "AGC DT-Star D+",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "7000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/realme/realme-16-5g",
+            "https://www.whatmobile.com.pk/Realme_16"
+        ]
+    },
+    {
+        "id": "honor-x8d",
+        "name": "Honor X8d",
+        "brand": "Honor",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.599,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 84999,
+                        "source": "https://www.whatmobile.com.pk/Honor_X8d",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 76995,
+                        "source": "https://priceoye.pk/mobiles/honor/honor-x8d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/honor/honor-x8d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/honor/honor-x8d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/honor/honor-x8d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 76995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/honor/honor-x8d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 78999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/honor-x8d-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 76999,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/honor-x8d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "AMOLED screen and 7000 mAh battery at this price",
+                    "Steady 108MP camera (OIS)"
+                ],
+                "cons": [
+                    "No 5G",
+                    "No memory card slot"
+                ],
+                "issues": "No common issue found. Very few owner reports so far.",
+                "reports": [
+                    "Good battery time and smooth: 1 owner on WhatMobile",
+                    "Price too high: 4 people on WhatMobile (opinions, not faults)"
+                ],
+                "buy": "You want a good screen and a big battery without 5G.",
+                "avoid": "You need 5G or a memory card.",
+                "camera": "Steady 108MP camera (OIS) and a wide lens, but no 4K video",
+                "battery_time": "7000 mAh battery. No lab test. 1 owner says it is good",
+                "heat": "No lab test found",
+                "budget": "Good features for the price",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP65 (dust and water jets)",
+                "battery": "7000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "اس قیمت میں AMOLED اسکرین اور 7000 mAh بیٹری",
+                    "108MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS)"
+                ],
+                "cons": [
+                    "5G نہیں",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+                "reports": [
+                    "اچھا بیٹری ٹائم اور ہموار: واٹ موبائل پر 1 خریدار",
+                    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
+                ],
+                "buy": "آپ کو 5G کے بغیر اچھی اسکرین اور بڑی بیٹری چاہیے۔",
+                "avoid": "آپ کو 5G یا میموری کارڈ چاہیے۔",
+                "camera": "108MP کیمرا جو ہاتھ ہلنے پر بھی سنبھالتا ہے (OIS) اور وائیڈ لینس، مگر 4K ویڈیو نہیں",
+                "battery_time": "7000 mAh بیٹری۔ لیب ٹیسٹ نہیں ملا۔ 1 خریدار کے مطابق اچھی ہے",
+                "heat": "کوئی لیب ٹیسٹ نہیں ملا",
+                "budget": "قیمت کے لحاظ سے اچھی خوبیاں",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP65 (گرد اور پانی کی دھار)",
+                "battery": "7000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://priceoye.pk/mobiles/honor/honor-x8d",
+            "https://www.whatmobile.com.pk/Honor_X8d"
         ]
     }
 ]

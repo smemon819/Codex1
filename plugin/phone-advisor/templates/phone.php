@@ -3,7 +3,7 @@
  * One phone. Variables come from View::phone().
  *
  * @var array $row @var array $text @var array $blocks @var array $gone @var ?array $deal @var array $scores @var array $labels
- * @var string $five @var ?string $schema @var string $lang @var callable $t @var PhoneAdvisor\Phone $main @var callable $known
+ * @var string $five @var ?string $schema @var string $lang @var callable $t @var PhoneAdvisor\Phone $main @var callable $known @var callable $accessories
  */
 defined('ABSPATH') || exit;
 
@@ -25,6 +25,7 @@ $facts = [
     'budget' => esc_html($text['budget']), 'camera' => esc_html($text['camera']), 'battery_time' => esc_html($text['battery_time']), 'heat' => esc_html($text['heat']),
     'five' => esc_html($t($five)), 'glass' => View::ltr($text['glass']), 'ip' => View::ltr($text['ip']), 'screen' => View::ltr($text['screen']),
     'battery' => View::ltr($text['battery']), 'updates' => View::ltr($text['updates']), 'memory_card' => esc_html($t($known($main, 'memory_card'))), 'nfc' => esc_html($t($known($main, 'nfc'))),
+    'accessories' => $accessories($main),
 ];
 ?>
 <?php require __DIR__ . '/nav.php' ?>
@@ -81,6 +82,7 @@ $facts = [
         <tr><th scope="row"><?= esc_html($t($key)) ?></th><td><?= $html // Escaped above. ?></td></tr>
         <?php endforeach ?>
     </table>
+    <p class="pa-note"><?= esc_html($t('covers_note')) ?></p>
 </section>
 
 <section>
@@ -106,6 +108,7 @@ $facts = [
 <section class="pa-used">
     <h2><?= esc_html($t('used_box')) ?></h2>
     <p><?php if ($prices = array_filter(array_column($blocks, 'price'))): ?><?= esc_html($t('used_box_new', ['price' => $t('rs', ['n' => number_format(min($prices))])])) ?> <?php endif ?><?= esc_html($t('used_box_text')) ?></p>
+    <p><?= esc_html($t('used_box_pta')) ?> <a href="<?= esc_url(Router::url('used', $lang)) ?>#pta"><?= esc_html($t('used_pta')) ?></a></p>
     <p><a href="<?= esc_url(Router::url('used', $lang)) ?>"><?= esc_html($t('used_check')) ?></a></p>
     <ul class="pa-ranges">
         <?php foreach (View::usedLinks($row['name']) as $word => $url): ?><li><a href="<?= esc_url($url) ?>" rel="nofollow noopener" target="_blank"><?= esc_html($t($word)) ?></a></li><?php endforeach ?>

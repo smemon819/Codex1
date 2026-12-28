@@ -26,7 +26,7 @@ The job reads price and stock from the shops you switch on. It uses no AI and co
 
    `*/10 21-23 * * * wp phone-advisor collect prices --path=/path/to/site`
 
-Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 30 phones on a site with visitors.
+Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 49 phones on a site with visitors.
 
 What happens to a price:
 

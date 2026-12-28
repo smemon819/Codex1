@@ -7,6 +7,8 @@ $pilot = json_decode(file_get_contents($argv[1]), true, flags: JSON_THROW_ON_ERR
 $shops = json_decode(file_get_contents($argv[2]), true, flags: JSON_THROW_ON_ERROR);
 $records = [];
 foreach ($pilot['phones'] as $p) {
+    // Phones added later carry their own date.
+    $date = $p['checked'] ?? $pilot['checked'];
     $from = function (string $site) use ($p): string {
         foreach ($p['sources'] as $url) {
             if (str_contains($url, $site)) {
@@ -15,17 +17,17 @@ foreach ($pilot['phones'] as $p) {
         }
         throw new RuntimeException("{$p['id']} has no source on $site");
     };
-    $fact = fn (mixed $value, string $site): array => ['value' => $value, 'source' => $from($site), 'checked' => $pilot['checked']];
+    $fact = fn (mixed $value, string $site): array => ['value' => $value, 'source' => $from($site), 'checked' => $date];
     $variants = [];
     foreach ($p['variants'] as $v) {
         sscanf($v['size'], '%dGB + %dGB', $ram, $storage);
         // PriceOye states "PTA Approved" on its product pages.
-        $offers = [['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $pilot['checked']]];
+        $offers = [['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $date]];
         foreach ($shops['offers'][$p['id']][$v['size']] ?? [] as $offer) {
             $offers[] = $offer + ['checked' => $shops['checked']];
         }
         $variants[] = ['variant' => $v['size'], 'facts' => [
-            'list_price' => ['value' => $v['list_price'], 'source' => $v['list_source'], 'checked' => $pilot['checked']],
+            'list_price' => ['value' => $v['list_price'], 'source' => $v['list_source'], 'checked' => $date],
             'shop_price' => $fact($v['shop_price'], 'priceoye'),
             'stock' => $fact($stock[$v['stock']], 'priceoye'),
             'ram_gb' => $fact($ram, 'priceoye'),
@@ -40,6 +42,9 @@ foreach ($pilot['phones'] as $p) {
         foreach ($values as $name => $value) {
             $facts[$name] = $fact($value, $site);
         }
+    }
+    if (isset($p['covers'])) {
+        $facts['covers'] = $p['covers'];
     }
     // Common issues the owner approved on 2026-12-24.
     $issues = match ($p['id']) {

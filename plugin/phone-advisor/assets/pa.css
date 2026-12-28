@@ -48,6 +48,16 @@
 .pa-two{display:grid;gap:0 32px}
 .pa-buy,.pa-skip{border-inline-start:4px solid var(--good);padding-inline-start:14px}
 .pa-skip{border-color:var(--bad)}
+.pa .pa-types{display:grid;gap:18px;margin-block:14px}
+.pa-types>div{border-inline-start:4px solid var(--bad);padding-inline-start:14px}
+.pa-types>.pa-type-ok{border-color:var(--good)}
+.pa-types>.pa-type-non{border-color:var(--tag)}
+.pa .pa-types dt{font-weight:700;font-size:1.1rem;display:flex;flex-wrap:wrap;gap:0 12px;align-items:baseline}
+.pa .pa-types dt b{font-size:.95rem;color:var(--bad)}
+.pa .pa-types .pa-type-ok b{color:var(--good)}
+.pa .pa-types .pa-type-non b{color:var(--ink)}
+.pa .pa-types dd{margin:4px 0 0}
+.pa-facts td small,.pa-compare td small{color:var(--soft)}
 .pa-sources{display:flex;flex-wrap:wrap;gap:4px 18px}
 .pa .pa-list{display:grid;gap:0;margin-block-start:20px}
 .pa-list li{border-block-start:1px solid var(--line);padding-block:14px}

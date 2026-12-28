@@ -1,4 +1,4 @@
-// Tests the public pages of a test site with the 30 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
+// Tests the public pages of a test site with the 49 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
 const { chromium } = require('playwright');
 const [base = 'http://localhost:8099', shots] = process.argv.slice(2);
 let failed = 0;
@@ -12,7 +12,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const list = await (await page.request.get(`${base}/phones/`)).text();
   const listed = [...new Set([...list.matchAll(/\/phones\/([a-z0-9-]+)\//g)].map(m => m[1]))];
   const gone = ['redmi-14c', 'spark-40', 'galaxy-a26'];
-  ok('the list has only phones a shop has', listed.length === 27 && !gone.some(id => listed.includes(id)), listed.length);
+  ok('the list has only phones a shop has', listed.length === 46 && !gone.some(id => listed.includes(id)), listed.length);
 
   const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone].map(id => `phones/${id}/`)];
   for (const path of paths) {
@@ -89,13 +89,13 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   ok('unconfirmed phones are counted, not hidden in silence', /\d+ more phones? may match/.test(await page.innerText('.pa-count')));
   for (const bad of ['min=abc', 'sort=x', 'f[]=x', 'brand=a', 'q[]=1', 'ram[]=8', 'ram=7', 'max=-5', 'brand[][]=a', 'q=%FF%FE']) {
     const status = await open(`phones/?${bad}`);
-    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 27, `${status} ${(await cards()).length}`);
+    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 46, `${status} ${(await cards()).length}`);
   }
   ok('search by name', (await names('phones/?q=redmi+note+15')).every(id => id.startsWith('redmi-note-15')) && (await cards()).length === 3);
-  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'redmi-a7-pro' && (await cards()).length === 27);
+  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'redmi-a7' && (await cards()).length === 46);
   await open('phones/?q=achi+battery');
   const scores = await page.$$eval('.pa-list li b', l => l.map(b => +b.innerText));
-  ok('search "achi battery" puts the best battery first', scores.length === 27 && scores[0] > scores[5], scores);
+  ok('search "achi battery" puts the best battery first', scores.length === 46 && scores[0] > scores[5], scores);
   await open(`ur/phones/?q=${encodeURIComponent('سام سنگ 80 ہزار')}`);
   found = await cards();
   ok('search in Urdu with a budget', found.length > 0 && found.every(c => c.id.startsWith('galaxy-') && c.price <= 80000), JSON.stringify(found));
@@ -127,8 +127,8 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   }
   await open('find-a-phone/?budget=5000&need=camera');
   ok('a very low budget says why', (await page.innerText('.pa-group')).includes('No phone we can recommend'));
-  await open('find-a-phone/?budget=80000&need=camera');
-  ok('an empty group names the phone above', (await page.innerText('.pa-group >> nth=2')).includes('Already shown above: Xiaomi Redmi Note 15'));
+  await open('find-a-phone/?budget=60000&need=camera');
+  ok('an empty group names the phone above', (await page.innerText('.pa-group >> nth=2')).includes('Already shown above: Xiaomi Redmi 15C'));
   await open('find-a-phone/?budget=40000&need=camera');
   ok('no promise is invented', (await page.innerText('.pa-group >> nth=2')).includes('confirmed update promise'));
   await open('find-a-phone/?budget=abc&need=camera');
@@ -158,8 +158,17 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   ok('the dial code keeps its order in Urdu', (await page.$$eval('.pa-tick bdi[dir=ltr]', l => l.filter(e => e.innerText === '*#06#').length)) === 2);
   await open('used-phone-checklist/');
   ok('the checklist can be ticked', (await page.$$('.pa-tick input')).length === 23);
+  const types = await page.$$eval('.pa-types > div', l => l.map(e => e.querySelector('dt').innerText.replace(/\s+/g, ' ')));
+  ok('four PTA types, and CPID says do not buy', types.length === 4 && /^CPID or patched.*do not buy/i.test(types[1]), types);
   await page.click('.pa-tick label >> nth=0');
   ok('a tap ticks a point', await page.isChecked('.pa-tick input >> nth=0'));
+
+  // Covers and PTA type.
+  const covers = async (id) => { await open(`phones/${id}/`); return page.$$eval('.pa tr', l => (l.find(e => e.innerText.startsWith('Covers and accessories')) || { innerText: '' }).innerText.replace(/\s+/g, ' ')); };
+  ok('many covers are easy to find', /Easy to find.*at least 12 covers.*clair\.pk.*28 December 2026/.test(await covers('galaxy-s26-ultra')), await covers('galaxy-s26-ultra'));
+  ok('one cover is not easy', /Few choices.* 1 cover /.test(await covers('vivo-v80')), await covers('vivo-v80'));
+  ok('no list means not known', /Not known/.test(await covers('galaxy-s26')), await covers('galaxy-s26'));
+  ok('a used phone starts with the PTA question', (await page.$$('.pa-used a[href$="/used-phone-checklist/#pta"]')).length === 1);
 
   // Compare.
   await open('compare-phones/?a=galaxy-a57&b=galaxy-a57');
@@ -170,6 +179,9 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const score = (name) => page.$$eval('.pa-compare tbody', (all, n) => { const i = all.findIndex(b => b.querySelector('.pa-head')); return [...all.slice(i).find(b => b.innerText.startsWith(n)).querySelectorAll('td')].map(td => td.innerText + (td.querySelector('.pa-win') ? ' WIN' : '')); }, name);
   const heat = await score('Staying cool');
   ok('a phone without a heat test cannot win on heat', JSON.stringify(heat) === JSON.stringify(['0.2', 'Not known', '4.1 WIN']), heat);
+  await open('compare-phones/?a=galaxy-s26&b=vivo-v80&c=galaxy-a37');
+  const battery = await score('Battery');
+  ok('no winner when a phone with fewer facts shows a higher score', parseFloat(battery[1]) > parseFloat(battery[2]) && !battery.join().includes('WIN'), battery);
   await open('ur/compare-phones/?a=galaxy-a57&b=honor-x9d');
   ok('Urdu table lines do not overlap', await page.$eval('.pa-compare td', e => { const c = getComputedStyle(e); return parseFloat(c.lineHeight) / parseFloat(c.fontSize) >= 2; }));
   ok('single lines between rows', await page.$eval('.pa-compare tbody + tbody', e => getComputedStyle(e).borderTopWidth) === '0px');
@@ -178,7 +190,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
 
   for (const bad of ['phones/nope/', 'ur/phones/nope/', 'phones/%3Cscript%3E/']) ok(`${bad} is not found`, (await page.request.get(`${base}/${bad}`)).status() === 404);
   const map = await (await page.request.get(`${base}/wp-sitemap-phones-1.xml`)).text();
-  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 68, map.slice(0, 200));
+  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 106, map.slice(0, 200));
   ok('no script errors', errors.length === 0, errors);
 
   if (shots) {

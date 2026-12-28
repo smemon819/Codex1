@@ -16,13 +16,13 @@ TEXT = {
         "s_star": "* This shop does not say on its page if the phone is PTA approved. Ask before you buy.", "s_none": "Not in stock at the shops we checked.", "brand": "Samsung store",
         "facts": "Quick facts", "budget": "Budget", "camera": "Camera", "battery_time": "Battery time", "heat": "Heat",
         "five": "5G in Pakistan", "glass": "Screen glass", "ip": "Water and dust (IP)", "screen": "Screen type",
-        "battery": "Battery size", "updates": "Updates", "pros": "Pros", "cons": "Cons", "issues": "Common issues",
+        "battery": "Battery size", "covers": "Covers in one online shop", "covers_n": "At least {n} in stock", "covers_no": "Not known", "date": "Checked {date}", "updates": "Updates", "pros": "Pros", "cons": "Cons", "issues": "Common issues",
         "reports": "User reports", "buy": "Buy if", "avoid": "Don't buy if", "sources": "Sources",
         "4g": "4G only", "5g_yes": "Yes, bands confirmed", "5g_unknown": "Yes, but bands not confirmed",
         "ok": "Passed all automatic checks", "hold": "Needs approval", "gap": "{size}: prices differ by {gap:.0f}%",
         "gone": "not in stock at any shop", "bands": "5G bands not found", "issue": "new common issue",
         "deal": "Better deal: {big} costs only Rs {extra:,} more than {small}.",
-        "intro": "Checked {date}. {ok} of {all} phones passed every automatic check.",
+        "intro": "{ok} of {all} phones passed every automatic check.",
         "how": 'Compare the prices, quick facts and issues with what you know. "Lab" means Notebookcheck, which tests every phone the same way. Do not compare battery hours from different testers.',
     },
     "ur": {
@@ -31,13 +31,13 @@ TEXT = {
         "s_star": "* اس دکان کے صفحے پر نہیں لکھا کہ فون PTA سے منظور شدہ ہے۔ خریدنے سے پہلے پوچھ لیں۔", "s_none": "جن دکانوں کو ہم نے دیکھا، ان میں دستیاب نہیں۔", "brand": "سام سنگ اسٹور",
         "facts": "اہم باتیں", "budget": "بجٹ", "camera": "کیمرا", "battery_time": "بیٹری ٹائم", "heat": "گرم ہونا",
         "five": "پاکستان میں 5G", "glass": "اسکرین کا شیشہ", "ip": "پانی اور گرد (IP)", "screen": "اسکرین کی قسم",
-        "battery": "بیٹری کا سائز", "updates": "اپ ڈیٹس", "pros": "خوبیاں", "cons": "خامیاں", "issues": "عام مسائل",
+        "battery": "بیٹری کا سائز", "covers": "ایک آن لائن دکان پر کور", "covers_n": "کم از کم {n} موجود", "covers_no": "معلوم نہیں", "date": "جانچ کی تاریخ: {date}", "updates": "اپ ڈیٹس", "pros": "خوبیاں", "cons": "خامیاں", "issues": "عام مسائل",
         "reports": "صارفین کی رائے", "buy": "کب خریدیں", "avoid": "کب نہ خریدیں", "sources": "ذرائع",
         "4g": "نہیں، صرف 4G", "5g_yes": "ہاں، بینڈز کی تصدیق ہو گئی", "5g_unknown": "ہاں، مگر بینڈز کی تصدیق نہیں ہوئی",
         "ok": "تمام خودکار جانچ میں کامیاب", "hold": "آپ کی منظوری ضروری ہے", "gap": "{size}: قیمتوں میں {gap:.0f}% فرق",
         "gone": "کسی دکان میں دستیاب نہیں", "bands": "5G بینڈز معلوم نہیں ہوئے", "issue": "نیا عام مسئلہ",
         "deal": "بہتر سودا: {big} کی قیمت {small} سے صرف {extra:,} روپے زیادہ ہے۔",
-        "intro": "جانچ کی تاریخ: {date}۔ {all} میں سے {ok} فون تمام خودکار جانچ میں کامیاب رہے۔",
+        "intro": "{all} میں سے {ok} فون تمام خودکار جانچ میں کامیاب رہے۔",
         "how": "قیمتیں، اہم باتیں اور مسائل اپنی معلومات سے ملا کر دیکھیں۔ لیب سے مراد Notebookcheck ہے، جو ہر فون کو ایک ہی طریقے سے جانچتا ہے۔ مختلف اداروں کے بیٹری کے گھنٹوں کا آپس میں مقابلہ نہ کریں۔",
     },
 }
@@ -139,6 +139,7 @@ def facts(p, t, lang):
     rows.append((t["five"], e(five)))
     rows += [(t[k], value(q[k], lang)) for k in ("glass", "ip", "screen")]
     rows += [(t[k], value(p[k], lang)) for k in ("battery", "updates")]
+    rows.append((t["covers"], e(t["covers_n"].format(n=p["covers"]["value"]) if "covers" in p else t["covers_no"])))
     return '<table class="facts">' + "".join(f"<tr><th>{e(a)}</th><td>{b}</td></tr>" for a, b in rows) + "</table>"
 
 
@@ -157,7 +158,7 @@ for lang, t in TEXT.items():
         sep = "; " if lang == "en" else "؛ "
         status = f'<p class="hold">{t["hold"]}: {e(sep.join(r))}</p>' if r else f'<p class="ok">{t["ok"]}</p>'
         links = " · ".join(f'<a href="{e(s)}">{e(urlparse(s).netloc.removeprefix("www."))}</a>' for s in p["sources"])
-        cards.append(f"""<article id="{p['id']}"><h2>{n}. <bdi>{e(p['name'])}</bdi></h2>{status}
+        cards.append(f"""<article id="{p['id']}"><h2>{n}. <bdi>{e(p['name'])}</bdi></h2><p class="src">{t['date'].format(date='<bdi>' + p.get('checked', data['checked']) + '</bdi>')}</p>{status}
 <h3>{t['sizes']}</h3>{sizes(p, t, lang)}{deal(p, t)}{shops(p, t)}<h3>{t['facts']}</h3>{facts(p, t, lang)}
 <h3>{t['pros']}</h3>{ul(p[f'pros_{lang}'])}<h3>{t['cons']}</h3>{ul(p[f'cons_{lang}'])}
 <h3>{t['issues']}</h3><p>{e(p[f'issues_{lang}'])}</p><h3>{t['reports']}</h3>{ul(p[f'reports_{lang}'])}
@@ -165,7 +166,7 @@ for lang, t in TEXT.items():
 <p class="src">{t['sources']}: {links}</p></article>""")
     passed = sum(not reasons(p, t) for p in data["phones"])
     other = "ur" if lang == "en" else "en"
-    intro = t["intro"].format(date=f'<bdi>{e(data["checked"])}</bdi>', ok=passed, all=len(data["phones"]))
+    intro = t["intro"].format(ok=passed, all=len(data["phones"]))
     page = f"""<!DOCTYPE html><html lang="{lang}" dir="{'rtl' if lang == 'ur' else 'ltr'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{t['title']}</title><style>{CSS}</style></head><body><main>
 <h1>{t['title']}</h1><p><a href="report-{other}.html" lang="{other}">{t['other']}</a></p><p>{intro}</p><p>{t['how']}</p>{''.join(cards)}</main></body></html>"""
     (here / f"report-{lang}.html").write_text(page, encoding="utf-8")

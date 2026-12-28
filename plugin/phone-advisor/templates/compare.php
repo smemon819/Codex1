@@ -2,7 +2,7 @@
 /**
  * Two or three phones side by side.
  *
- * @var array $columns @var bool $ignored @var array $names @var callable $known @var string $lang @var bool $inside @var callable $t
+ * @var array $columns @var bool $ignored @var array $names @var callable $known @var callable $accessories @var string $lang @var bool $inside @var callable $t
  */
 defined('ABSPATH') || exit;
 
@@ -16,9 +16,10 @@ require __DIR__ . '/nav.php';
 $text = fn (string $key): array => array_map(fn (array $c): string => View::ltr($c['row']['text'][$lang][$key]), $columns);
 $fact = fn (string $key): array => array_map(fn (array $c): string => esc_html($t($known($c['main'], $key))), $columns);
 $score = function (string $name) use ($columns, $t): array {
-    // Only scores with enough facts behind them can win, and only against each other.
+    // Only scores with enough facts behind them can win. If a phone with fewer facts shows a higher number, nobody wins.
     $fair = array_map(fn (array $c) => $c['scores'][$name], array_filter($columns, fn (array $c) => Labels::basis($c['main'], $name) === 'enough'));
-    $top = count($fair) > 1 && min($fair) < max($fair) ? max($fair) : null;
+    $shown = array_map(fn (array $c) => $c['scores'][$name], array_filter($columns, fn (array $c) => Labels::basis($c['main'], $name) !== 'none'));
+    $top = count($fair) > 1 && min($fair) < max($fair) && max($fair) === max($shown) ? max($fair) : null;
     return array_map(fn (array $c, int $i): string => Labels::basis($c['main'], $name) === 'none' ? esc_html($t('no_facts'))
         : (isset($fair[$i]) && $fair[$i] === $top ? '<b class="pa-win">' : '<b>') . number_format($c['scores'][$name], 1) . '</b>', $columns, array_keys($columns));
 };
@@ -42,7 +43,7 @@ $score = function (string $name) use ($columns, $t): array {
         'budget' => $text('budget'), 'camera' => $text('camera'), 'battery_time' => $text('battery_time'), 'heat' => $text('heat'),
         'five' => array_map(fn (array $c): string => esc_html($t($c['five'])), $columns),
         'screen' => $text('screen'), 'glass' => $text('glass'), 'ip' => $text('ip'), 'battery' => $text('battery'), 'updates' => $text('updates'),
-        'memory_card' => $fact('memory_card'), 'nfc' => $fact('nfc'), 'buy' => $text('buy'), 'avoid' => $text('avoid'),
+        'memory_card' => $fact('memory_card'), 'nfc' => $fact('nfc'), 'accessories' => array_map(fn (array $c): string => $accessories($c['main']), $columns), 'buy' => $text('buy'), 'avoid' => $text('avoid'),
     ];
 ?>
 <table class="pa-compare">

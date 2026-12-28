@@ -31,7 +31,7 @@ python3 -m zipfile -e "$here/../dist/phone-advisor.zip" "$content/plugins/"
 printf '%s\n' '<?php' '$f = __DIR__ . parse_url($_SERVER["REQUEST_URI"], PHP_URL_PATH);' 'if (is_file($f)) { return false; }' '$_SERVER["SCRIPT_NAME"] = "/index.php";' 'require __DIR__ . "/index.php";' > "$site/wp/router.php"
 
 wp config create --dbname=test --dbuser=test --dbpass=test --skip-check --extra-php <<'PHP'
-define('PHONE_ADVISOR_TODAY', '2026-12-24');
+define('PHONE_ADVISOR_TODAY', '2026-12-28');
 define('WP_HTTP_BLOCK_EXTERNAL', true);
 define('DISABLE_WP_CRON', true);
 PHP

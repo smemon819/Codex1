@@ -822,6 +822,516 @@
      "url": "https://www.shophive.com/motorola-edge-70-fusion-5g-12gb-256gb/"
     }
    ]
+  },
+  "galaxy-a27": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 119999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a27-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 109000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-a27-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "galaxy-s26": {
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 301999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26974/Samsung-Galaxy-S26-12GB-RAM-256GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 284199,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "mega",
+     "price": 349999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26975/Samsung-Galaxy-S26-12GB-RAM-512GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 334999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-12gb-512gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 329695,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "galaxy-s26-ultra": {
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 407999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26972/Samsung-Galaxy-S26-Ultra-12GB-RAM-256GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 379999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-ultra-12gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 389295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-ultra-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "mega",
+     "price": 464999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26973/Samsung-Galaxy-S26-Ultra-12GB-RAM-512GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 438999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-ultra-12gb-512gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 439295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-ultra-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "galaxy-s26-fe": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 234998,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-fe-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 237000,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-fe/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 512GB": [
+    {
+     "shop": "shophive",
+     "price": 304998,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-fe-8gb-512gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 300000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-fe/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "redmi-17-5g": {
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 61499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-17-5g-4gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 72999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-17-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "redmi-a7": {
+   "3GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 36999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-a7-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "poco-c85": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 55999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-poco-c85-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 54999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/poco-c85-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-y31d": {
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 69499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y31d-6gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 67999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 76499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y31d-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 74999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 84999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y31-d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-y500": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 99999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y500-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 94999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y500-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 108999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y500-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "infinix-hot-70": {
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 62999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-hot-70-6gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 60299,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-hot-70-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "infinix-note-60": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 104999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27016/Infinix-Note-60-8GB-Ram-256GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 108499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-note-60-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 103999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-note-60/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "spark-50-pro": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 77999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-50-pro-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 70195,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-50-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "camon-50-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 109999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-camon-50-pro-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 101795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-camon-50-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-a6s": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 93499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6s-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 91295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6s-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-reno16f": {
+   "8GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 164999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27104/OPPO-Reno-16F-8GB-RAM-256GB-Storage-PTA-APPROVED.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 149999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-reno-16f-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 150245,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-reno-16-f-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-16": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 114795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-16-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "honor-x8d": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 78999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x8d-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 76999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x8d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "galaxy-a08": {
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 62999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a08-4gb-128gb/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 51999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a08-4gb-64gb/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 72999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-a08-6gb-128gb/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-v80": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 199999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-8gb-256gb/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 512GB": [
+    {
+     "shop": "shophive",
+     "price": 234999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-8gb-512gb/",
+     "checked": "2026-12-28"
+    }
+   ]
   }
  },
  "held": [

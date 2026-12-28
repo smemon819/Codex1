@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. They wait for the owner's check.
 
 ## Goal
 
@@ -30,10 +30,11 @@ User accounts, user reviews, price alerts, selling phones, a PTA tax calculator,
    - Features: 5G, 5G bands confirmed, AMOLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), under-water rating (IP67 or better), 5 more years of updates. Only phones in stock are listed.
    - Sort by price, newest, or any score.
    - A fact we have not confirmed never matches a feature filter. The page says how many phones were left out for this reason.
+   - Every phone page and the compare page say if covers are easy to find. The number is how many covers for that exact model Clair.pk had in stock, with the date: 5 or more is easy, 1 to 4 is few choices, no list is not known. Clair.pk is read by hand, not every night.
    - Memory card, NFC, zoom and screen type must be stored as facts before these filters are built.
 5. **"Best for" labels.** Each phone shows up to 3 labels, such as "Best for battery" or "Best for long life", and one "Not good for" label. When no score is high enough, it shows its "Strongest point" instead. Labels come from the scores by a fixed rule, never from AI. A phone earns a label only when its score is at least 7 and that score's facts are known.
-6. **Compare.** 2 or 3 phones side by side. The best score is marked only among phones with enough facts. A score with no facts shows "Not known", here and on every other page, and sorts last.
-7. **Used phone checklist.** One page in each language. Choosing "used" in the finder shows this checklist beside the results. Buttons on each phone page open a search on OLX and Facebook Marketplace. No used prices are shown, because OLX's terms ban collecting data from its ads.
+6. **Compare.** 2 or 3 phones side by side. The best score is marked only among phones with enough facts, and not at all when a phone with fewer facts shows a higher score. A score with no facts shows "Not known", here and on every other page, and sorts last.
+7. **Used phone checklist.** One page in each language. It first explains the four types of used phone: PTA approved (best), CPID or patched (do not buy, the IMEI was changed), non-PTA (check the tax) and network locked or JV (better to avoid). This belongs to one handset, not to a model, so it is never stored as a phone fact. Choosing "used" in the finder shows this checklist beside the results. Buttons on each phone page open a search on OLX and Facebook Marketplace. No used prices are shown, because OLX's terms ban collecting data from its ads.
 8. **Shop prices.** Each size shows only the shops that have it in stock, cheapest first, with the price, date and link. Shops read: PriceOye, Mega.pk, Techroid, Shophive, Advance Telecom and the Samsung Store. A shop without stock is hidden. So is a shop whose stock we cannot check: Daraz (its terms ban using its prices), Mistore and Telemart (they block automated visits) and Bawany Mobile (no prices). Non-PTA offers are never shown. A shop that does not state PTA approval is shown with a note, and its price is never used by the finder or called the lowest. The phone list hides phones that no shop has. Nothing is collected from OLX or Facebook.
 
 Each language has its own separate page, never both on one page. A link at the top switches to the same phone in the other language. English pages are at `/phones/<id>/` and Urdu pages at `/ur/phones/<id>/`, linked with hreflang. Urdu pages are right to left. Search also accepts Roman Urdu words from a fixed word list.
@@ -101,7 +102,7 @@ No ads for gambling, dating, alcohol or interest-based loans. No promotion of in
 
 ## Testing
 
-- Scorer and checker: automatic tests for each rule above, using the 30 collected phones as data.
+- Scorer and checker: automatic tests for each rule above, using the 49 collected phones as data.
 - Finder: tests for empty results, one result, and the no-duplicates rule.
 - Pages: checked in both languages on a small phone screen with slow internet.
 - Before launch: 10 real people try the finder.

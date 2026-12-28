@@ -14,6 +14,9 @@ use PhoneAdvisor\Search;
 /** Prepares the data of a page and draws its template. */
 final class View
 {
+    /** From this many covers in stock at one shop, a phone counts as easy to find covers for. */
+    private const MANY_COVERS = 5;
+
     /** Today in the site's time zone. Test sites can fix the date in wp-config.php. */
     public static function today(): \DateTimeImmutable
     {
@@ -35,7 +38,7 @@ final class View
             'phone' => self::phone($rows[$id], $phones[$id], $scores, $lang),
             'list' => self::list($rows, $phones, $scores, Request::list($query, self::brands($rows))),
             'finder' => self::finder($rows, $phones, $scores, Request::finder($query, self::brands($rows))),
-            'compare' => self::compare($rows, $phones, $scores, Request::compare($query, $rows)),
+            'compare' => self::compare($rows, $phones, $scores, Request::compare($query, $rows), $lang),
             'used' => [],
         };
         return self::template($page, $data + ['t' => $t, 'lang' => $lang, 'page' => $page, 'id' => $id, 'inside' => $inside]);
@@ -122,6 +125,7 @@ final class View
             'deal' => self::deal($blocks),
             'main' => $main,
             'known' => self::known(...),
+            'accessories' => fn (Phone $phone): string => self::accessories($phone, $lang),
             'scores' => $scores[$main->id],
             'labels' => Labels::pick($main, $scores[$main->id]),
             'five' => self::fiveG($main),
@@ -150,6 +154,20 @@ final class View
             false => 'no',
             default => 'unknown',
         };
+    }
+
+    /**
+     * How easy it is to find a cover for this model: how many one shop had in stock, with the shop and the date. Escaped.
+     */
+    private static function accessories(Phone $phone, string $lang): string
+    {
+        $fact = $phone->facts['covers'] ?? null;
+        if ($fact === null) {
+            return esc_html(Words::get('covers_unknown', $lang));
+        }
+        $word = $fact['value'] >= self::MANY_COVERS ? 'covers_easy' : ($fact['value'] > 1 ? 'covers_few' : 'covers_one');
+        $shop = '<a href="' . esc_url($fact['source']) . '" rel="nofollow noopener" target="_blank"><bdi dir="ltr">' . esc_html(preg_replace('/^www\./', '', (string) wp_parse_url($fact['source'], PHP_URL_HOST))) . '</bdi></a>';
+        return esc_html(Words::get($word, $lang, ['n' => $fact['value']])) . ' <small>' . $shop . ' · ' . esc_html(Words::get('checked', $lang, ['date' => Words::date($fact['checked'], $lang)])) . '</small>';
     }
 
     /**
@@ -238,7 +256,7 @@ final class View
      * @param array{ids: list<string>, ignored: bool} $asked from Request::compare()
      * @return array<string, mixed>
      */
-    private static function compare(array $rows, array $phones, array $scores, array $asked): array
+    private static function compare(array $rows, array $phones, array $scores, array $asked, string $lang): array
     {
         $columns = [];
         foreach ($asked['ids'] as $id) {
@@ -248,7 +266,7 @@ final class View
         }
         $names = array_column($rows, 'name', 'id');
         natcasesort($names);
-        return ['columns' => $columns, 'ignored' => $asked['ignored'], 'names' => $names, 'known' => self::known(...)];
+        return ['columns' => $columns, 'ignored' => $asked['ignored'], 'names' => $names, 'known' => self::known(...), 'accessories' => fn (Phone $phone): string => self::accessories($phone, $lang)];
     }
 
     /** @param list<Phone> $sizes */

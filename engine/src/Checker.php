@@ -16,7 +16,7 @@ final class Checker
     private const RANGES = [
         'ram_gb' => [1, 32], 'storage_gb' => [8, 2048], 'battery_mah' => [2000, 15000], 'charge_watts' => [5, 300],
         'sensor_size' => [0.1, 1.2], 'video_lines' => [480, 4320], 'benchmark' => [50000, 10000000], 'camera_review' => [0, 10],
-        'wifi_hours' => [1, 80], 'max_temp_c' => [20, 70], 'updates_until' => [2020, 2050], 'water_rating' => [50, 69],
+        'wifi_hours' => [1, 80], 'max_temp_c' => [20, 70], 'updates_until' => [2020, 2050], 'water_rating' => [50, 69], 'covers' => [1, 500],
     ];
 
     /** @return array{decision: 'publish'|'hold'|'reject', reasons: list<string>} */
