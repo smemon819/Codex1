@@ -1,6 +1,6 @@
 # Phone Advisor plugin
 
-Phone pages, a filtered list with search, a finder, a compare page and a used phone checklist in English and Urdu. Prices come only from shops that have the phone in stock.
+Phone pages, a filtered list with search, a finder, a compare page and a used phone checklist in Urdu and English. Prices come only from shops that have the phone in stock.
 
 ## Install
 
@@ -8,10 +8,10 @@ Phone pages, a filtered list with search, a finder, a compare page and a used ph
 2. In WordPress, open Plugins, Add New, Upload Plugin, and choose the zip. It needs PHP 8.3.
 3. Set Settings, Permalinks to "Post name".
 4. Load the 110 phones in the plugin with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
-5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. Urdu pages start with `/ur/`.
+5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. These are the Urdu pages, the main language. The English pages start with `/en/`.
 6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked), History (undo) and Collector (nightly prices).
 
-To put the list or finder inside an Elementor page, use a Shortcode widget with `[phone_list lang="ur"]` or `[phone_finder lang="en"]`.
+To put the list or finder inside an Elementor page, use a Shortcode widget with `[phone_list]` or `[phone_finder]`. They are in Urdu. Add `lang="en"` for English: `[phone_finder lang="en"]`.
 
 `--approve` publishes everything in the file, so use it only for phones a person has checked.
 

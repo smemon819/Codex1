@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 namespace PhoneAdvisor\Wp;
 
-/** Public addresses. Every page exists once in English and once in Urdu, under /ur/. */
+/** Public addresses. Urdu is the main language, at the plain address. The English copy of every page is under /en/. */
 final class Router
 {
     /** Page => address without the language part. */
@@ -30,7 +30,7 @@ final class Router
 
     public static function addRules(): void
     {
-        foreach (['en' => '', 'ur' => 'ur/'] as $lang => $prefix) {
+        foreach (['ur' => '', 'en' => 'en/'] as $lang => $prefix) {
             add_rewrite_rule("^{$prefix}phones/([a-z0-9-]+)/?$", "index.php?pa_page=phone&pa_lang=$lang&pa_id=\$matches[1]", 'top');
             foreach (self::PAGES as $page => $slug) {
                 add_rewrite_rule("^{$prefix}$slug/?$", "index.php?pa_page=$page&pa_lang=$lang", 'top');
@@ -41,7 +41,7 @@ final class Router
     public static function url(string $page, string $lang, string $id = ''): string
     {
         $path = $page === 'phone' ? "phones/$id" : self::PAGES[$page];
-        return home_url(($lang === 'ur' ? '/ur/' : '/') . "$path/");
+        return home_url(($lang === 'en' ? '/en/' : '/') . "$path/");
     }
 
     public static function attributes(string $html): string
@@ -67,15 +67,18 @@ final class Router
         }
     }
 
-    /** For Elementor or any page: [phone_finder lang="ur"] or [phone_list lang="ur"]. The form opens the full page. */
+    /** For Elementor or any page: [phone_finder] or [phone_list] in Urdu, and [phone_finder lang="en"] in English. The form opens the full page. */
     private static function shortcode(string $page, array $atts): string
     {
         wp_enqueue_style('phone-advisor');
-        $lang = ($atts['lang'] ?? '') === 'ur' ? 'ur' : 'en';
+        $lang = ($atts['lang'] ?? '') === 'en' ? 'en' : 'ur';
         return '<div class="pa" lang="' . $lang . '" dir="' . ($lang === 'ur' ? 'rtl' : 'ltr') . '">' . View::render($page, $lang, Store::all(), '', true) . '</div>';
     }
 
-    /** Tells Google which page is for which language. */
+    /**
+     * Tells Google which page is for which language. Urdu is the default for everyone else.
+     * Each language names itself as canonical: an English page that named the Urdu one would drop out of Google.
+     */
     public static function links(): void
     {
         $page = get_query_var('pa_page');
@@ -84,7 +87,7 @@ final class Router
         }
         $id = get_query_var('pa_id');
         printf("<link rel=\"canonical\" href=\"%s\">\n", esc_url(self::url($page, get_query_var('pa_lang'), $id)));
-        foreach (['en-PK' => 'en', 'ur-PK' => 'ur', 'x-default' => 'en'] as $code => $lang) {
+        foreach (['ur-PK' => 'ur', 'en-PK' => 'en', 'x-default' => 'ur'] as $code => $lang) {
             printf("<link rel=\"alternate\" hreflang=\"%s\" href=\"%s\">\n", $code, esc_url(self::url($page, $lang, $id)));
         }
         if (get_query_var('pa_lang') === 'ur') {

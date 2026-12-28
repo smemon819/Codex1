@@ -5,7 +5,7 @@ let failed = 0;
 
 (async () => {
   const browser = await chromium.launch();
-  for (const path of ['phones/galaxy-a57/', 'ur/phones/galaxy-a57/', 'ur/phones/', 'ur/used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera']) {
+  for (const path of ['en/phones/galaxy-a57/', 'phones/galaxy-a57/', 'phones/', 'used-phone-checklist/', 'en/find-a-phone/?budget=80000&need=camera']) {
     const page = await (await browser.newContext({ viewport: { width: 360, height: 800 } })).newPage();
     const cdp = await page.context().newCDPSession(page);
     await cdp.send('Network.enable');
@@ -23,7 +23,7 @@ let failed = 0;
     const font = sizes.filter(s => s[1] === 'Font').reduce((n, s) => n + s[2], 0);
     // Our share: the page part we print, our stylesheet and no scripts. The rest belongs to WordPress and the theme.
     const own = m.own + sizes.filter(s => s[0].includes('/plugins/phone-advisor/') && s[1] !== 'Font').reduce((n, s) => n + s[2], 0);
-    if (path.startsWith('ur/') !== font > 0) { failed++; console.log('FAIL  the Urdu font belongs on Urdu pages only'); }
+    if (path.startsWith('en/') === font > 0) { failed++; console.log('FAIL  the Urdu font belongs on Urdu pages only'); }
     const broken = sizes.filter(s => /\.(css|js)\//.test(s[0]));
     if (broken.length) { failed++; console.log('FAIL  missing file', broken[0][0]); }
     const total = sizes.reduce((n, s) => n + s[2], 0);

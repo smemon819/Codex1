@@ -19,7 +19,7 @@ const ok = (name, pass, detail = '') => { console.log(pass ? 'ok   ' : 'FAIL ', 
   const post = (page, form) => page.request.post(`${base}/wp-admin/admin-post.php`, { form: { action: 'phone_advisor', ...form }, maxRedirects: 0 });
   const [admin, editor] = await Promise.all([login('admin'), login('editor')]);
   const visitor = await (await browser.newContext()).newPage();
-  const price = async () => { await visitor.goto(`${base}/phones/redmi-note-15/`); return visitor.innerText('.pa-size'); };
+  const price = async () => { await visitor.goto(`${base}/en/phones/redmi-note-15/`); return visitor.innerText('.pa-size'); };
   const notice = () => admin.innerText('.pa-admin .notice');
 
   await admin.goto(screen);
