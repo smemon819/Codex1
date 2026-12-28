@@ -18,25 +18,37 @@ foreach ($pilot['phones'] as $p) {
         throw new RuntimeException("{$p['id']} has no source on $site");
     };
     $fact = fn (mixed $value, string $site): array => ['value' => $value, 'source' => $from($site), 'checked' => $date];
+    // The site that gave the network and battery. A phone with no WhatMobile page takes them from its lab review.
+    $specs = $p['specs_from'] ?? (str_contains(implode(' ', $p['sources']), 'whatmobile') ? 'whatmobile' : 'notebookcheck');
     $variants = [];
     foreach ($p['variants'] as $v) {
         sscanf($v['size'], '%dGB + %dGB', $ram, $storage);
-        // PriceOye states "PTA Approved" on its product pages.
-        $offers = [['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $date]];
+        $offers = [];
+        if (isset($v['shop_price'])) {
+            // PriceOye states "PTA Approved" on its product pages.
+            $offers[] = ['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $date];
+        }
         foreach ($shops['offers'][$p['id']][$v['size']] ?? [] as $offer) {
             $offers[] = $offer + ['checked' => $shops['checked']];
         }
+        $main = $offers[0] ?? throw new RuntimeException("{$p['id']} {$v['size']} has no offer");
+        if (!isset($v['shop_price'])) {
+            // No PriceOye page was read for this size. Another shop sets the price: in stock first, then PTA approved, then cheapest.
+            $rank = fn (array $o): array => [$o['stock'] !== 'in_stock', $o['pta'] !== true, $o['price']];
+            foreach ($offers as $offer) {
+                $main = $rank($offer) < $rank($main) ? $offer : $main;
+            }
+        }
+        $shopFact = fn (mixed $value): array => ['value' => $value, 'source' => $main['url'], 'checked' => $main['checked']];
         $variants[] = ['variant' => $v['size'], 'facts' => [
             'list_price' => ['value' => $v['list_price'], 'source' => $v['list_source'], 'checked' => $date],
-            'shop_price' => $fact($v['shop_price'], 'priceoye'),
-            'stock' => $fact($stock[$v['stock']], 'priceoye'),
+            'shop_price' => $shopFact($main['price']),
+            'stock' => $shopFact($main['stock']),
             // iPhone shop pages give only the storage.
-            'ram_gb' => $fact($ram, $p['brand'] === 'Apple' ? 'whatmobile' : 'priceoye'),
-            'storage_gb' => $fact($storage, 'priceoye'),
+            'ram_gb' => $p['brand'] === 'Apple' ? $fact($ram, $specs) : $shopFact($ram),
+            'storage_gb' => $shopFact($storage),
         ], 'offers' => $offers];
     }
-    // A phone with no WhatMobile page takes these two from its lab review.
-    $specs = str_contains(implode(' ', $p['sources']), 'whatmobile') ? 'whatmobile' : 'notebookcheck';
     $facts = [
         'network' => $fact($p['net'], $specs),
         'battery_mah' => $fact((int) $p['battery'], $specs),

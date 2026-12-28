@@ -1,4 +1,4 @@
-// Tests the public pages of a test site with the 90 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
+// Tests the public pages of a test site with the 110 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
 const { chromium } = require('playwright');
 const [base = 'http://localhost:8099', shots] = process.argv.slice(2);
 let failed = 0;
@@ -12,9 +12,11 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const list = await (await page.request.get(`${base}/phones/`)).text();
   const listed = [...new Set([...list.matchAll(/\/phones\/([a-z0-9-]+)\//g)].map(m => m[1]))];
   const gone = ['redmi-14c', 'spark-40', 'galaxy-a26'];
-  ok('the list has only phones a shop has', listed.length === 87 && !gone.some(id => listed.includes(id)), listed.length);
+  // In stock only at a shop that does not state PTA approval: they have a page but are not in the list.
+  const unstated = ['honor-x9e-pro', 'honor-x9e-s', 'oppo-a6s-pro', 'oppo-a7-pro', 'oppo-reno15-f', 'realme-c75x', 'spark-40-pro', 'vivo-v80-fe', 'vivo-y05e'];
+  ok('the list has only phones a shop has', listed.length === 98 && ![...gone, ...unstated].some(id => listed.includes(id)), listed.length);
 
-  const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone].map(id => `phones/${id}/`)];
+  const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone, ...unstated].map(id => `phones/${id}/`)];
   for (const path of paths) {
     for (const lang of ['en', 'ur']) {
       const url = `${base}/${lang === 'ur' ? 'ur/' : ''}${path}`;
@@ -65,6 +67,10 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
     await page.goto(`${base}/phones/${id}/`);
     ok(`${id} shows no shop`, (await page.$$('.pa-size')).length === 0 && (await page.innerText('.pa-prices')).includes('No shop we check'));
   }
+  for (const id of unstated) {
+    await page.goto(`${base}/phones/${id}/`);
+    ok(`${id} shows its shop but no lowest price`, (await page.innerText('.pa-prices')).includes('Shophive') && !(await page.innerText('.pa-prices')).includes('Lowest'));
+  }
   await page.goto(`${base}/phones/galaxy-a57/`);
   const schema = JSON.parse(await page.textContent('.pa script[type="application/ld+json"]'));
   ok('facts for Google', schema.offers.length === 3 && schema.offers[2].lowPrice === 201999 && !('aggregateRating' in schema), JSON.stringify(schema));
@@ -89,13 +95,13 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   ok('unconfirmed phones are counted, not hidden in silence', /\d+ more phones? may match/.test(await page.innerText('.pa-count')));
   for (const bad of ['min=abc', 'sort=x', 'f[]=x', 'brand=a', 'q[]=1', 'ram[]=8', 'ram=7', 'max=-5', 'brand[][]=a', 'q=%FF%FE']) {
     const status = await open(`phones/?${bad}`);
-    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 87, `${status} ${(await cards()).length}`);
+    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 98, `${status} ${(await cards()).length}`);
   }
   ok('search by name', (await names('phones/?q=redmi+note+15')).every(id => id.startsWith('redmi-note-15')) && (await cards()).length === 3);
-  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'itel-a100c' && (await cards()).length === 87);
+  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'itel-a100c' && (await cards()).length === 98);
   await open('phones/?q=achi+battery');
   const scores = await page.$$eval('.pa-list li b', l => l.map(b => +b.innerText));
-  ok('search "achi battery" puts the best battery first', scores.length === 87 && scores[0] > scores[5], scores);
+  ok('search "achi battery" puts the best battery first', scores.length === 98 && scores[0] > scores[5], scores);
   await open(`ur/phones/?q=${encodeURIComponent('سام سنگ 80 ہزار')}`);
   found = await cards();
   ok('search in Urdu with a budget', found.length > 0 && found.every(c => c.id.startsWith('galaxy-') && c.price <= 80000), JSON.stringify(found));
@@ -190,7 +196,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
 
   for (const bad of ['phones/nope/', 'ur/phones/nope/', 'phones/%3Cscript%3E/']) ok(`${bad} is not found`, (await page.request.get(`${base}/${bad}`)).status() === 404);
   const map = await (await page.request.get(`${base}/wp-sitemap-phones-1.xml`)).text();
-  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 188, map.slice(0, 200));
+  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 228, map.slice(0, 200));
   ok('no script errors', errors.length === 0, errors);
 
   if (shots) {

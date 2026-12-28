@@ -10,7 +10,7 @@ use PhoneAdvisor\Phone;
 use PhoneAdvisor\Scorer;
 use PHPUnit\Framework\TestCase;
 
-/** Runs the engine on the 90 collected phones. */
+/** Runs the engine on the 110 collected phones. */
 final class PilotTest extends TestCase
 {
     /** @return list<Phone> */
@@ -22,7 +22,7 @@ final class PilotTest extends TestCase
 
     public function testNoPilotRecordIsRejected(): void
     {
-        self::assertCount(127, self::phones());
+        self::assertCount(151, self::phones());
         foreach (self::phones() as $phone) {
             self::assertSame('hold', Checker::check(null, $phone)['decision'], $phone->id);
         }
@@ -41,7 +41,7 @@ final class PilotTest extends TestCase
             $count += count($phone->offers);
             self::assertSame([], array_merge(...array_map(Offers::errors(...), $phone->offers)), $phone->id);
         }
-        self::assertSame(331, $count);
+        self::assertSame(365, $count);
         $prices = array_combine(array_column(self::phones(), 'id'), array_map(fn (Phone $p) => [$p->get('shop_price'), $p->get('stock')], self::phones()));
         self::assertSame([201999, 'in_stock'], $prices['galaxy-a57-12-512']);
         self::assertSame([47999, 'in_stock'], $prices['itel-city-300i-6-128']);

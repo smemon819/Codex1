@@ -59,7 +59,7 @@ def value(text, lang):
 
 
 def gap(p, v):
-    price = best(p, v) or v["shop_price"]
+    price = best(p, v) or v.get("shop_price") or live(p, v)[0]["price"]
     return abs(v["list_price"] - price) / v["list_price"] * 100
 
 
@@ -106,7 +106,8 @@ SHOPS = {"priceoye": "PriceOye", "mega": "Mega.pk", "techroid": "Techroid", "sho
 
 def live(p, v):
     """Offers with stock for one size, cheapest first."""
-    rows = [{"shop": "priceoye", "price": v["shop_price"], "stock": v["stock"].replace(" ", "_"), "pta": True, "url": next(u for u in p["sources"] if "priceoye" in u)}]
+    # No PriceOye price means its page was not read for this size.
+    rows = [] if "shop_price" not in v else [{"shop": "priceoye", "price": v["shop_price"], "stock": v["stock"].replace(" ", "_"), "pta": True, "url": next(u for u in p["sources"] if "priceoye" in u)}]
     rows += offers["offers"].get(p["id"], {}).get(v["size"], [])
     return sorted((o for o in rows if o["stock"] == "in_stock"), key=lambda o: (o["price"], o["shop"]))
 

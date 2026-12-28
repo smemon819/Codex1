@@ -8058,6 +8058,1577 @@
     }
    },
    "checked": "2026-12-28"
+  },
+  {
+   "id": "honor-x9e-pro",
+   "name": "Honor X9e Pro 5G",
+   "brand": "Honor",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "11000 mAh",
+   "pros_en": [
+    "Very big 11000 mAh battery in a slim body",
+    "Strong protection from water and dust"
+   ],
+   "cons_en": [
+    "No memory card slot",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want the biggest battery and a tough phone.",
+   "avoid_en": "You need a memory card or a strong wide camera.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "پتلی باڈی میں بہت بڑی 11000 mAh بیٹری",
+    "پانی اور گرد سے مضبوط بچاؤ"
+   ],
+   "cons_ur": [
+    "میموری کارڈ کی جگہ نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو سب سے بڑی بیٹری اور مضبوط فون چاہیے۔",
+   "avoid_ur": "آپ کو میموری کارڈ یا اچھا وائیڈ کیمرا چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/honor-x9e-pro-5g-8gb-256gb/",
+    "https://propakistani.pk/2026/09/25/honor-x9e-pro-has-crazy-11k-mah-battery-hdr-brightness-of-10k-nits/",
+    "https://priceoye.pk/mobiles/honor/honor-x9e-pro",
+    "https://www.whatmobile.com.pk/Honor_X9e-Pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "108MP main camera with OIS and 4K video, and a small 5MP wide lens",
+    "camera_ur": "OIS اور 4K ویڈیو کے ساتھ 108MP مین کیمرا، اور چھوٹا 5MP وائیڈ لینس",
+    "battery_time_en": "11000 mAh battery. No lab test found",
+    "battery_time_ur": "11000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "You pay mainly for the very big battery",
+    "budget_ur": "قیمت زیادہ تر بہت بڑی بیٹری کی ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 154999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-Pro"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "ois": true,
+     "ultrawide": true,
+     "sensor_size": 0.599,
+     "video_lines": 2160,
+     "charge_watts": 80,
+     "water_rating": 69,
+     "nfc": true
+    },
+    "propakistani": {
+     "memory_card": false
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive"
+  },
+  {
+   "id": "honor-x9e-s",
+   "name": "Honor X9e s 5G",
+   "brand": "Honor",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "8560 mAh",
+   "pros_en": [
+    "Big battery and fast 80W charging",
+    "Strong protection from water and drops"
+   ],
+   "cons_en": [
+    "Camera details not confirmed",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a tough 5G phone with a big battery.",
+   "avoid_en": "The camera matters most to you.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بڑی بیٹری اور تیز 80W چارجنگ",
+    "پانی اور گرنے سے مضبوط بچاؤ"
+   ],
+   "cons_ur": [
+    "کیمرے کی تفصیل کی تصدیق نہیں ہوئی",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو بڑی بیٹری والا مضبوط 5G فون چاہیے۔",
+   "avoid_ur": "آپ کے لیے کیمرا سب سے اہم ہے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/honor-x9e-s-5g-8gb-256gb/",
+    "https://priceoye.pk/mobiles/honor/honor-x9e-s-5g",
+    "https://www.whatmobile.com.pk/Honor_X9e-s"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Not confirmed: the shop page gives both 50MP and 108MP for the main camera",
+    "camera_ur": "تصدیق نہیں ہوئی: دکان کے صفحے پر مین کیمرا 50MP بھی لکھا ہے اور 108MP بھی",
+    "battery_time_en": "8560 mAh battery. No lab test found",
+    "battery_time_ur": "8560 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Cheaper than the X9e Pro, with a smaller battery",
+    "budget_ur": "X9e Pro سے سستا، مگر بیٹری چھوٹی"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 134999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-s"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 80,
+     "water_rating": 69,
+     "nfc": true
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive"
+  },
+  {
+   "id": "oppo-a6s-pro",
+   "name": "Oppo A6s Pro",
+   "brand": "Oppo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "7000 mAh battery and fast 80W charging",
+    "Strong protection from water, and a 120Hz AMOLED screen"
+   ],
+   "cons_en": [
+    "No 5G and no wide camera",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want big battery, fast charging and water protection.",
+   "avoid_en": "You want 5G at this price.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "7000 mAh بیٹری اور تیز 80W چارجنگ",
+    "پانی سے مضبوط بچاؤ، اور 120Hz AMOLED اسکرین"
+   ],
+   "cons_ur": [
+    "5G نہیں اور وائیڈ کیمرا نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو بڑی بیٹری، تیز چارجنگ اور پانی سے بچاؤ چاہیے۔",
+   "avoid_ur": "آپ اس قیمت میں 5G چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/oppo-a6s-pro-8gb-256gb/",
+    "https://priceoye.pk/mobiles/oppo/oppo-a6s-pro",
+    "https://www.whatmobile.com.pk/Oppo_A6s-Pro",
+    "https://www.clair.pk/collections/oppo-a6s-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP69 (strong water jets)",
+    "camera_en": "50MP main camera. The second 2MP camera adds little, and there is no wide lens",
+    "camera_ur": "50MP مین کیمرا۔ دوسرا 2MP کیمرا زیادہ کام کا نہیں، اور وائیڈ لینس نہیں",
+    "battery_time_en": "7000 mAh battery. No lab test found",
+    "battery_time_ur": "7000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "High price for a phone without 5G",
+    "budget_ur": "5G کے بغیر فون کے لیے قیمت زیادہ ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 119999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A6s-Pro"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 80,
+     "water_rating": 69,
+     "ultrawide": false
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive",
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/oppo-a6s-pro",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "oppo-a7-pro",
+   "name": "Oppo A7 Pro 5G",
+   "brand": "Oppo",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "8000 mAh",
+   "pros_en": [
+    "Very big 8000 mAh battery",
+    "Wide 50MP front camera for group selfies"
+   ],
+   "cons_en": [
+    "No wide camera on the back",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a tough 5G phone with very long battery.",
+   "avoid_en": "You want the best camera or speed for your money.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت بڑی 8000 mAh بیٹری",
+    "گروپ سیلفی کے لیے وائیڈ 50MP فرنٹ کیمرا"
+   ],
+   "cons_ur": [
+    "پیچھے وائیڈ کیمرا نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو بہت بڑی بیٹری والا مضبوط 5G فون چاہیے۔",
+   "avoid_ur": "آپ کو پیسوں کے بدلے بہترین کیمرا یا رفتار چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/oppo-a7-pro-5g-8gb-256gb/",
+    "https://www.notebookcheck.net/Oppo-A7-Pro-Reviews-and-Specs.1476611.0.html",
+    "https://www.notebookcheck.net/Oppo-officially-releases-8-000mAh-phone-globally-with-120Hz-AMOLED-display.1403889.0.html",
+    "https://priceoye.pk/mobiles/oppo/oppo-a7-pro-5g",
+    "https://www.whatmobile.com.pk/Oppo_A7-Pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP main camera and no wide lens on the back. The 50MP front camera is wide",
+    "camera_ur": "50MP مین کیمرا، پیچھے وائیڈ لینس نہیں۔ سامنے کا 50MP کیمرا وائیڈ ہے",
+    "battery_time_en": "8000 mAh battery. No lab test found",
+    "battery_time_ur": "8000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive for a phone with only one useful back camera",
+    "budget_ur": "پیچھے صرف ایک کام کا کیمرا ہے، اس لحاظ سے مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 139999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 159999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro-256GB"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 45,
+     "water_rating": 69
+    },
+    "Oppo-officially-releases": {
+     "ultrawide": false,
+     "nfc": true,
+     "storage_speed": "ufs2.2"
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive"
+  },
+  {
+   "id": "oppo-reno15-f",
+   "name": "Oppo Reno15 F 5G",
+   "brand": "Oppo",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Fast 80W charging and a big battery",
+    "Wide camera and strong protection from water"
+   ],
+   "cons_en": [
+    "Shops give different battery sizes, so check the box",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a 5G phone with a wide camera and fast charging.",
+   "avoid_en": "You want a lab tested phone or strong gaming.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "تیز 80W چارجنگ اور بڑی بیٹری",
+    "وائیڈ کیمرا اور پانی سے مضبوط بچاؤ"
+   ],
+   "cons_ur": [
+    "دکانیں بیٹری کا سائز الگ الگ لکھتی ہیں، اس لیے ڈبہ دیکھیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو وائیڈ کیمرے اور تیز چارجنگ والا 5G فون چاہیے۔",
+   "avoid_ur": "آپ لیب ٹیسٹ والا فون یا تیز گیمنگ چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/oppo-reno-15f-5g-8gb-256gb/",
+    "https://priceoye.pk/mobiles/oppo/oppo-reno-15f",
+    "https://www.whatmobile.com.pk/Oppo_Reno-15F",
+    "https://www.clair.pk/collections/oppo-reno-15f"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP69 (strong water jets)",
+    "camera_en": "50MP main camera with a wide lens. The 2MP camera adds little",
+    "camera_ur": "وائیڈ لینس کے ساتھ 50MP مین کیمرا۔ 2MP کیمرا زیادہ کام کا نہیں",
+    "battery_time_en": "7000 mAh battery (Shophive). Techroid says 6500 mAh. No lab test found",
+    "battery_time_ur": "7000 mAh بیٹری (Shophive)۔ Techroid کے مطابق 6500 mAh۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Middle price for a 5G phone with a wide camera",
+    "budget_ur": "وائیڈ کیمرے والے 5G فون کے لیے درمیانی قیمت"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 134999,
+     "list_source": "https://www.whatmobile.com.pk/Oppo_Reno-15F"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 80,
+     "ultrawide": true,
+     "water_rating": 69
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive",
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/oppo-reno-15f",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "realme-c75x",
+   "name": "Realme C75x",
+   "brand": "Realme",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5600 mAh",
+   "pros_en": [
+    "Strong protection from water, rare at this price",
+    "Fast 45W charging and a memory card slot"
+   ],
+   "cons_en": [
+    "Weak camera and average speed (reviews)",
+    "Low screen sharpness (HD+)"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You need a cheap phone that survives water.",
+   "avoid_en": "You care about photos or games.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "پانی سے مضبوط بچاؤ، جو اس قیمت میں کم ملتا ہے",
+    "تیز 45W چارجنگ اور میموری کارڈ کی جگہ"
+   ],
+   "cons_ur": [
+    "کمزور کیمرا اور اوسط رفتار (ریویوز)",
+    "اسکرین کم شارپ ہے (HD+)"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو سستا فون چاہیے جو پانی برداشت کرے۔",
+   "avoid_ur": "آپ کے لیے تصاویر یا گیمز اہم ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Realme-C75x.1071801.0.html",
+    "https://www.shophive.com/realme-c75x-8gb-128gb/",
+    "https://priceoye.pk/mobiles/realme/realme-c75x",
+    "https://www.whatmobile.com.pk/Realme_C75x-8GB"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP main camera. Reviewers call the photos weak",
+    "camera_ur": "50MP مین کیمرا۔ ریویو کرنے والے تصاویر کو کمزور کہتے ہیں",
+    "battery_time_en": "5600 mAh battery. No lab test found",
+    "battery_time_ur": "5600 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair for 8GB RAM and strong water protection",
+    "budget_ur": "8GB ریم اور پانی سے مضبوط بچاؤ کے لحاظ سے مناسب"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 54999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_C75x-8GB"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false
+    },
+    "shophive": {
+     "charge_watts": 45,
+     "water_rating": 69
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
+  },
+  {
+   "id": "realme-note-60x",
+   "name": "Realme Note 60x",
+   "brand": "Realme",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Low price",
+    "Separate memory card slot, up to 2TB"
+   ],
+   "cons_en": [
+    "Slow phone with a poor camera (reviews)",
+    "No fingerprint sensor, and slow 10W charging"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You need a cheap phone for calls and WhatsApp.",
+   "avoid_en": "You play games or take many photos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کم قیمت",
+    "میموری کارڈ کی جگہ، 2TB تک"
+   ],
+   "cons_ur": [
+    "سست فون اور کمزور کیمرا (ریویوز)",
+    "فنگر پرنٹ سینسر نہیں، اور سست 10W چارجنگ"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کال اور واٹس ایپ کے لیے سستا فون چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Realme-Note-60x.983451.0.html",
+    "https://www.notebookcheck.net/Realme-Note-60x-debuts-as-a-new-entry-level-smartphone-with-Unisoc-T612-processor.930232.0.html",
+    "https://www.shophive.com/realme-note-60x-4gb-64gb/",
+    "https://priceoye.pk/mobiles/realme/realme-note-60x",
+    "https://www.whatmobile.com.pk/Realme_Note-60x"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "IP54 (light splashes)",
+    "camera_en": "Basic 8MP camera. Reviewers call it poor",
+    "camera_ur": "سادہ 8MP کیمرا۔ ریویو کرنے والے اسے کمزور کہتے ہیں",
+    "battery_time_en": "5000 mAh battery. No lab test found",
+    "battery_time_ur": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Low price, for basic use only",
+    "budget_ur": "کم قیمت، صرف سادہ استعمال کے لیے"
+   },
+   "variants": [
+    {
+     "size": "3GB + 64GB",
+     "list_price": 33999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x"
+    },
+    {
+     "size": "4GB + 64GB",
+     "list_price": 38999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x-4GB"
+    }
+   ],
+   "facts": {
+    "Note-60x.983451": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "nfc": false
+    },
+    "debuts-as": {
+     "water_rating": 54,
+     "charge_watts": 10
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "Note-60x.983451"
+  },
+  {
+   "id": "spark-40-pro",
+   "name": "Tecno Spark 40 Pro",
+   "brand": "Tecno",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5200 mAh",
+   "pros_en": [
+    "Sharp 144Hz AMOLED screen",
+    "NFC, 45W charging and 256GB storage"
+   ],
+   "cons_en": [
+    "No 5G",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a sharp, smooth screen at a middle price.",
+   "avoid_en": "You need 5G or a tested camera.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "شارپ 144Hz AMOLED اسکرین",
+    "NFC، 45W چارجنگ اور 256GB اسٹوریج"
+   ],
+   "cons_ur": [
+    "5G نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو درمیانی قیمت میں شارپ اور ہموار اسکرین چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا ٹیسٹ شدہ کیمرا چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/tecno-spark-40-pro-8gb-256gb/",
+    "https://priceoye.pk/mobiles/tecno/tecno-spark-40-pro",
+    "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro",
+    "https://www.clair.pk/collections/tecno-spark-40-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "50MP main camera. No lab camera test",
+    "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
+    "battery_time_en": "5200 mAh battery. No lab test found",
+    "battery_time_ur": "5200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good screen for the price, but no 5G",
+    "budget_ur": "قیمت کے لحاظ سے اچھی اسکرین، مگر 5G نہیں"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 78999,
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 45,
+     "water_rating": 64,
+     "nfc": true
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive",
+   "covers": {
+    "value": 4,
+    "source": "https://www.clair.pk/collections/tecno-spark-40-pro",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "spark-40-pro-plus",
+   "name": "Tecno Spark 40 Pro+",
+   "brand": "Tecno",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5200 mAh",
+   "pros_en": [
+    "Wireless charging (30W), rare at this price",
+    "Curved 144Hz AMOLED screen"
+   ],
+   "cons_en": [
+    "No 5G",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want wireless charging without a high price.",
+   "avoid_en": "You need 5G or a tested camera.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "وائرلیس چارجنگ (30W)، جو اس قیمت میں کم ملتی ہے",
+    "کناروں سے مڑی ہوئی 144Hz AMOLED اسکرین"
+   ],
+   "cons_ur": [
+    "5G نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو زیادہ قیمت کے بغیر وائرلیس چارجنگ چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا ٹیسٹ شدہ کیمرا چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/tecno-spark-40-pro-plus-8gb-256gb/",
+    "https://priceoye.pk/mobiles/tecno/tecno-spark-40-pro-plus",
+    "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro-Plus",
+    "https://www.clair.pk/collections/tecno-spark-40-pro-plus"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "50MP main camera. No lab camera test",
+    "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
+    "battery_time_en": "5200 mAh battery. No lab test found",
+    "battery_time_ur": "5200 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair if you want wireless charging",
+    "budget_ur": "اگر وائرلیس چارجنگ چاہیے تو مناسب"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 84999,
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro-Plus"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "amoled",
+     "charge_watts": 45,
+     "water_rating": 64,
+     "nfc": true
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive",
+   "covers": {
+    "value": 4,
+    "source": "https://www.clair.pk/collections/tecno-spark-40-pro-plus",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "vivo-v80-fe",
+   "name": "vivo V80 FE 5G",
+   "brand": "vivo",
+   "net": "5G",
+   "bands5g": "n28, n40, n41, n78 confirmed",
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Good camera set with OIS and a wide lens",
+    "7000 mAh battery and very fast 90W charging"
+   ],
+   "cons_en": [
+    "No memory card slot",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want good cameras, fast charging and full 5G bands.",
+   "avoid_en": "You need a memory card or a lower price.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "OIS اور وائیڈ لینس کے ساتھ اچھے کیمرے",
+    "7000 mAh بیٹری اور بہت تیز 90W چارجنگ"
+   ],
+   "cons_ur": [
+    "میموری کارڈ کی جگہ نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو اچھے کیمرے، تیز چارجنگ اور مکمل 5G بینڈز چاہئیں۔",
+   "avoid_ur": "آپ کو میموری کارڈ یا کم قیمت چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/v80-fe",
+    "https://www.shophive.com/vivo-v80-fe-8gb-256gb/",
+    "https://priceoye.pk/mobiles/vivo/vivo-v80-fe",
+    "https://www.whatmobile.com.pk/Vivo_V80-FE"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP main camera with OIS and 4K video, and a 50MP wide lens",
+    "camera_ur": "OIS اور 4K ویڈیو کے ساتھ 50MP مین کیمرا، اور 50MP وائیڈ لینس",
+    "battery_time_en": "7000 mAh battery. No lab test found",
+    "battery_time_ur": "7000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "High price, but good cameras and charging",
+    "budget_ur": "قیمت زیادہ، مگر کیمرے اور چارجنگ اچھی"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 159999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE"
+    },
+    {
+     "size": "8GB + 256GB",
+     "list_price": 179999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE-256GB"
+    }
+   ],
+   "facts": {
+    "vivo.com": {
+     "screen_type": "amoled",
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 90,
+     "water_rating": 69,
+     "nfc": true,
+     "memory_card": false,
+     "storage_speed": "ufs3.1",
+     "bands_5g": [
+      "n1",
+      "n2",
+      "n3",
+      "n5",
+      "n7",
+      "n8",
+      "n20",
+      "n25",
+      "n28",
+      "n38",
+      "n40",
+      "n41",
+      "n48",
+      "n66",
+      "n75",
+      "n77",
+      "n78"
+     ]
+    },
+    "shophive": {
+     "sensor_size": 0.641
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "vivo.com"
+  },
+  {
+   "id": "vivo-y05e",
+   "name": "vivo Y05e",
+   "brand": "vivo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5150 mAh",
+   "pros_en": [
+    "Memory card slot, up to 2TB",
+    "Android 16, the new version"
+   ],
+   "cons_en": [
+    "Slow storage and only 64GB",
+    "Basic camera, and slow 15W charging"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a simple phone for parents or calls.",
+   "avoid_en": "You play games or take many photos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "میموری کارڈ کی جگہ، 2TB تک",
+    "نیا Android 16"
+   ],
+   "cons_ur": [
+    "سست اسٹوریج اور صرف 64GB",
+    "سادہ کیمرا، اور سست 15W چارجنگ"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو والدین یا کال کے لیے سادہ فون چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/y05e",
+    "https://www.shophive.com/vivo-y05e-4gb-64gb/",
+    "https://priceoye.pk/mobiles/vivo/vivo-y05e",
+    "https://www.whatmobile.com.pk/Vivo_Y05e",
+    "https://www.clair.pk/collections/vivo-y05e"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Basic 8MP camera",
+    "camera_ur": "سادہ 8MP کیمرا",
+    "battery_time_en": "5150 mAh battery. No lab test found",
+    "battery_time_ur": "5150 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair for basic use",
+    "budget_ur": "سادہ استعمال کے لیے مناسب"
+   },
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 41999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y05e"
+    }
+   ],
+   "facts": {
+    "vivo.com": {
+     "screen_type": "lcd",
+     "charge_watts": 15,
+     "water_rating": 64,
+     "nfc": false,
+     "memory_card": true,
+     "storage_speed": "emmc5.1",
+     "ultrawide": false
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "vivo.com",
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/vivo-y05e",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "honor-x5c",
+   "name": "Honor X5c",
+   "brand": "Honor",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5260 mAh",
+   "pros_en": [
+    "Low price with a fingerprint sensor",
+    "Memory card slot, up to 1TB"
+   ],
+   "cons_en": [
+    "Only 64GB storage, and an HD+ screen",
+    "Water protection not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You need a cheap phone for calls and WhatsApp.",
+   "avoid_en": "You play games or keep many videos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کم قیمت میں فنگر پرنٹ سینسر",
+    "میموری کارڈ کی جگہ، 1TB تک"
+   ],
+   "cons_ur": [
+    "صرف 64GB اسٹوریج، اور HD+ اسکرین",
+    "پانی سے بچاؤ کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کال اور واٹس ایپ کے لیے سستا فون چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت ویڈیوز رکھتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.shophive.com/honor-x5c-4gb-64gb/",
+    "https://techroid.com/product/honor-x5c-price-in-pakistan/",
+    "https://priceoye.pk/mobiles/honor/honor-x5c",
+    "https://www.whatmobile.com.pk/Honor_X5c"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "Not found",
+    "camera_en": "Basic 13MP camera",
+    "camera_ur": "سادہ 13MP کیمرا",
+    "battery_time_en": "5260 mAh battery. No lab test found",
+    "battery_time_ur": "5260 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Low price, for basic use",
+    "budget_ur": "کم قیمت، سادہ استعمال کے لیے"
+   },
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 36999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_X5c"
+    }
+   ],
+   "facts": {
+    "shophive": {
+     "screen_type": "lcd",
+     "memory_card": true
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "shophive"
+  },
+  {
+   "id": "honor-x5c-plus",
+   "name": "Honor X5c Plus",
+   "brand": "Honor",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5260 mAh",
+   "pros_en": [
+    "128GB storage at a low price",
+    "50MP main camera and a memory card slot"
+   ],
+   "cons_en": [
+    "HD+ screen and a slow chip for games",
+    "Water protection not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want 128GB storage for a low price.",
+   "avoid_en": "You play games.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کم قیمت میں 128GB اسٹوریج",
+    "50MP مین کیمرا اور میموری کارڈ کی جگہ"
+   ],
+   "cons_ur": [
+    "HD+ اسکرین اور گیمز کے لیے سست چپ",
+    "پانی سے بچاؤ کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کم قیمت میں 128GB اسٹوریج چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://techroid.com/product/honor-x5c-plus-price-in-pakistan/",
+    "https://www.notebookcheck.net/Honor-X5c-Plus.1245738.0.html",
+    "https://priceoye.pk/mobiles/honor/honor-x5c-plus",
+    "https://www.whatmobile.com.pk/Honor_X5c-Plus"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "Not found",
+    "camera_en": "50MP main camera. No lab camera test",
+    "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
+    "battery_time_en": "5260 mAh battery. No lab test found",
+    "battery_time_ur": "5260 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good storage for a low price",
+    "budget_ur": "کم قیمت میں اچھی اسٹوریج"
+   },
+   "variants": [
+    {
+     "size": "4GB + 128GB",
+     "list_price": 39999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_X5c-Plus"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "lcd",
+     "memory_card": true
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
+  },
+  {
+   "id": "itel-a200",
+   "name": "itel A200",
+   "brand": "itel",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "128GB storage at a low price",
+    "Smooth 120Hz screen"
+   ],
+   "cons_en": [
+    "Basic camera, and slow 15W charging",
+    "Water protection and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a cheap phone with enough storage.",
+   "avoid_en": "You play games or take many photos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کم قیمت میں 128GB اسٹوریج",
+    "ہموار 120Hz اسکرین"
+   ],
+   "cons_ur": [
+    "سادہ کیمرا، اور سست 15W چارجنگ",
+    "پانی سے بچاؤ اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کافی اسٹوریج والا سستا فون چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://techroid.com/product/itel-a200/",
+    "https://priceoye.pk/mobiles/itel/itel-a200"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "Not found",
+    "camera_en": "Basic 13MP camera",
+    "camera_ur": "سادہ 13MP کیمرا",
+    "battery_time_en": "5000 mAh battery. No lab test found",
+    "battery_time_ur": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Low price for 128GB storage",
+    "budget_ur": "128GB اسٹوریج کے لحاظ سے کم قیمت"
+   },
+   "variants": [
+    {
+     "size": "4GB + 128GB",
+     "list_price": 36999,
+     "list_source": "https://priceoye.pk/mobiles/itel/itel-a200"
+    }
+   ],
+   "facts": {
+    "techroid": {
+     "screen_type": "lcd",
+     "charge_watts": 15
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "techroid"
+  },
+  {
+   "id": "itel-a200-plus",
+   "name": "itel A200 Plus",
+   "brand": "itel",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "6000 mAh battery at a very low price",
+    "128GB storage"
+   ],
+   "cons_en": [
+    "Only 3GB RAM, with the light Android Go version",
+    "Water protection and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want long battery for calls at the lowest price.",
+   "avoid_en": "You use many apps together.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت کم قیمت میں 6000 mAh بیٹری",
+    "128GB اسٹوریج"
+   ],
+   "cons_ur": [
+    "صرف 3GB ریم، ہلکے Android Go کے ساتھ",
+    "پانی سے بچاؤ اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو سب سے کم قیمت میں کال کے لیے لمبی بیٹری چاہیے۔",
+   "avoid_ur": "آپ ایک ساتھ بہت ایپس چلاتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://techroid.com/product/itel-a200-plus-price-in-pakistan/",
+    "https://priceoye.pk/mobiles/itel/itel-a200-plus",
+    "https://www.whatmobile.com.pk/itel_A200-Plus"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "Not found",
+    "camera_en": "Basic 13MP camera",
+    "camera_ur": "سادہ 13MP کیمرا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Very low price for 128GB storage",
+    "budget_ur": "128GB اسٹوریج کے لحاظ سے بہت کم قیمت"
+   },
+   "variants": [
+    {
+     "size": "3GB + 128GB",
+     "list_price": 31999,
+     "list_source": "https://www.whatmobile.com.pk/itel_A200-Plus"
+    }
+   ],
+   "facts": {
+    "techroid": {
+     "screen_type": "lcd"
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "techroid"
+  },
+  {
+   "id": "realme-c100x",
+   "name": "Realme C100x",
+   "brand": "Realme",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "8000 mAh",
+   "pros_en": [
+    "Very big 8000 mAh battery and 45W charging",
+    "Memory card slot and headphone jack"
+   ],
+   "cons_en": [
+    "Slow chip, not for heavy games (reviews)",
+    "No 5G, and an HD+ screen"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want about two days of battery at a low price.",
+   "avoid_en": "You play heavy games or want a sharp screen.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت بڑی 8000 mAh بیٹری اور 45W چارجنگ",
+    "میموری کارڈ اور ہیڈفون کی جگہ"
+   ],
+   "cons_ur": [
+    "سست چپ، بھاری گیمز کے لیے نہیں (ریویوز)",
+    "5G نہیں، اور HD+ اسکرین"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کم قیمت میں تقریباً دو دن کی بیٹری چاہیے۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا شارپ اسکرین چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Realme-C100x-Reviews-and-Specs.1391633.0.html",
+    "https://techroid.com/product/realme-c100x-price-in-pakistan/",
+    "https://priceoye.pk/mobiles/realme/realme-c100x",
+    "https://www.whatmobile.com.pk/Realme_C100x"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "50MP main camera. No lab camera test",
+    "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
+    "battery_time_en": "8000 mAh battery. No lab test found",
+    "battery_time_ur": "8000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Good price for a very big battery",
+    "budget_ur": "بہت بڑی بیٹری کے لحاظ سے اچھی قیمت"
+   },
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 74999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_C100x"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "lcd",
+     "memory_card": true,
+     "charge_watts": 45,
+     "water_rating": 64
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
+  },
+  {
+   "id": "vivo-y32",
+   "name": "vivo Y32",
+   "brand": "vivo",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "8000 mAh",
+   "pros_en": [
+    "Very big 8000 mAh battery",
+    "Strong protection from water, and a memory card slot"
+   ],
+   "cons_en": [
+    "No 5G, no NFC and an HD+ screen",
+    "No lab test yet, and update years not confirmed"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You work outside and need long battery.",
+   "avoid_en": "You want a sharp screen or 5G.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت بڑی 8000 mAh بیٹری",
+    "پانی سے مضبوط بچاؤ، اور میموری کارڈ کی جگہ"
+   ],
+   "cons_ur": [
+    "5G نہیں، NFC نہیں اور HD+ اسکرین",
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ باہر کام کرتے ہیں اور لمبی بیٹری چاہیے۔",
+   "avoid_ur": "آپ شارپ اسکرین یا 5G چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.vivo.com/pk/products/param/y32",
+    "https://techroid.com/product/vivo-y32/",
+    "https://priceoye.pk/mobiles/vivo/vivo-y32",
+    "https://www.whatmobile.com.pk/Vivo_Y32"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "50MP main camera. The 2MP camera adds little, and there is no wide lens",
+    "camera_ur": "50MP مین کیمرا۔ 2MP کیمرا زیادہ کام کا نہیں، اور وائیڈ لینس نہیں",
+    "battery_time_en": "8000 mAh battery. No lab test found",
+    "battery_time_ur": "8000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair for the big battery and water protection",
+    "budget_ur": "بڑی بیٹری اور پانی سے بچاؤ کے لحاظ سے مناسب"
+   },
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 82999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32"
+    },
+    {
+     "size": "6GB + 256GB",
+     "list_price": 99999,
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32-256GB"
+    }
+   ],
+   "facts": {
+    "vivo.com": {
+     "screen_type": "lcd",
+     "charge_watts": 44,
+     "water_rating": 69,
+     "memory_card": true,
+     "nfc": false,
+     "ultrawide": false
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "vivo.com"
+  },
+  {
+   "id": "iphone-17",
+   "name": "Apple iPhone 17",
+   "brand": "Apple",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "3692 mAh",
+   "pros_en": [
+    "Very fast, with a bright 120Hz screen (lab)",
+    "Very good battery and cameras (lab)"
+   ],
+   "cons_en": [
+    "No zoom lens and no memory card slot",
+    "Gets warm under heavy load: 45.3°C (lab)"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a new iPhone in a normal size.",
+   "avoid_en": "You want a zoom camera or a lower price.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت تیز، روشن 120Hz اسکرین کے ساتھ (لیب)",
+    "بہت اچھی بیٹری اور کیمرے (لیب)"
+   ],
+   "cons_ur": [
+    "زوم لینس نہیں اور میموری کارڈ کی جگہ نہیں",
+    "زیادہ بوجھ پر گرم: 45.3 ڈگری (لیب)"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو عام سائز کا نیا iPhone چاہیے۔",
+   "avoid_ur": "آپ کو زوم کیمرا یا کم قیمت چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Apple-iPhone-17-smartphone-review-The-best-iPhone-of-the-year-is-unbelievably-close-to-an-iPhone-Pro.1129296.0.html",
+    "https://priceoye.pk/mobiles/apple/apple-iphone-17",
+    "https://www.whatmobile.com.pk/Apple_iPhone-17-512GB",
+    "https://www.clair.pk/collections/iphone-17"
+   ],
+   "quick": {
+    "screen": "OLED, 1206 x 2622, 120Hz",
+    "glass": "Ceramic Shield 2",
+    "ip": "IP68 (under water)",
+    "camera_en": "Very good: two 48MP cameras with OIS, but no zoom lens. Lab score 79%",
+    "camera_ur": "بہت اچھا: OIS کے ساتھ دو 48MP کیمرے، مگر زوم لینس نہیں۔ لیب اسکور 79%",
+    "battery_time_en": "20 h 3 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 20 گھنٹے 3 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 45.3°C under full load (lab). Gets warm",
+    "heat_ur": "زیادہ بوجھ پر 45.3 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Very expensive in the 512GB size",
+    "budget_ur": "512GB والے سائز میں بہت مہنگا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 512GB",
+     "list_price": 482499,
+     "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-17-512GB",
+     "shop_price": 513695,
+     "stock": "out of stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true,
+     "water_rating": 68,
+     "charge_watts": 40,
+     "storage_speed": "nvme",
+     "camera_review": 7.9,
+     "wifi_hours": 20.1,
+     "max_temp_c": 45.3
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck",
+   "covers": {
+    "value": 2,
+    "source": "https://www.clair.pk/collections/iphone-17",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "infinix-hot-60-pro-plus",
+   "name": "Infinix Hot 60 Pro+",
+   "brand": "Infinix",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Up to 3 Android upgrades (PriceOye)",
+   "battery": "5160 mAh",
+   "pros_en": [
+    "Very thin and light (155 g)",
+    "Sharp 144Hz AMOLED screen with Gorilla Glass 7i"
+   ],
+   "cons_en": [
+    "No 5G and no memory card slot",
+    "No lab test yet"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a thin phone with a sharp screen.",
+   "avoid_en": "You need 5G or a memory card.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت پتلا اور ہلکا (155 گرام)",
+    "Gorilla Glass 7i کے ساتھ شارپ 144Hz AMOLED اسکرین"
+   ],
+   "cons_ur": [
+    "5G نہیں اور میموری کارڈ کی جگہ نہیں",
+    "ابھی لیب ٹیسٹ نہیں ہوا"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو شارپ اسکرین والا پتلا فون چاہیے۔",
+   "avoid_ur": "آپ کو 5G یا میموری کارڈ چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro-plus",
+    "https://www.clair.pk/collections/infinix-hot-60-pro-plus"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "50MP main camera. No lab camera test",
+    "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
+    "battery_time_en": "5160 mAh battery. No lab test found",
+    "battery_time_ur": "5160 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Middle price with a good screen and storage",
+    "budget_ur": "اچھی اسکرین اور اسٹوریج کے ساتھ درمیانی قیمت"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 84999,
+     "list_source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro-plus",
+     "shop_price": 86995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "priceoye": {
+     "screen_type": "amoled",
+     "water_rating": 65,
+     "nfc": true,
+     "memory_card": false,
+     "glass": "gorilla7i"
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "priceoye",
+   "covers": {
+    "value": 7,
+    "source": "https://www.clair.pk/collections/infinix-hot-60-pro-plus",
+    "checked": "2026-12-28"
+   }
+  },
+  {
+   "id": "honor-play-20c",
+   "name": "Honor Play 20C",
+   "brand": "Honor",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "6000 mAh",
+   "pros_en": [
+    "6000 mAh battery at a low price",
+    "Small second screen on the back"
+   ],
+   "cons_en": [
+    "Only 64GB storage, and slow 15W charging",
+    "No 5G and no NFC"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a cheap phone with long battery.",
+   "avoid_en": "You play games or keep many videos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کم قیمت میں 6000 mAh بیٹری",
+    "پیچھے چھوٹی دوسری اسکرین"
+   ],
+   "cons_ur": [
+    "صرف 64GB اسٹوریج، اور سست 15W چارجنگ",
+    "5G نہیں اور NFC نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو لمبی بیٹری والا سستا فون چاہیے۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت ویڈیوز رکھتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Honor-confirms-smartphone-with-rear-display-for-global-market.1417217.0.html",
+    "https://priceoye.pk/mobiles/honor/honor-play-20c",
+    "https://www.whatmobile.com.pk/Honor_Play-20C"
+   ],
+   "quick": {
+    "screen": "LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "IP52 (light splashes)",
+    "camera_en": "Basic 13MP camera",
+    "camera_ur": "سادہ 13MP کیمرا",
+    "battery_time_en": "6000 mAh battery. No lab test found",
+    "battery_time_ur": "6000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair for basic use, with a big battery",
+    "budget_ur": "سادہ استعمال کے لیے مناسب، بڑی بیٹری کے ساتھ"
+   },
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 36999,
+     "list_source": "https://www.whatmobile.com.pk/Honor_Play-20C",
+     "shop_price": 36695,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "lcd",
+     "charge_watts": 15,
+     "water_rating": 52,
+     "memory_card": true
+    },
+    "priceoye": {
+     "video_lines": 1080,
+     "nfc": false
+    }
+   },
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   }
  ]
 }

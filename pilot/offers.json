@@ -1908,6 +1908,341 @@
      "checked": "2026-12-28"
     }
    ]
+  },
+  "honor-x9e-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 153999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x9e-pro-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "honor-x9e-s": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 133999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x9e-s-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-a6s-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 106999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6s-pro-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 103999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6s-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-a7-pro": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 135999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a7-pro-5g-8gb-128gb/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 147999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a7-pro-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-reno15-f": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 139999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-reno-15f-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 122999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-reno-15f-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-c75x": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 55999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-c75x-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 54999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-c75x-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-note-60x": {
+   "3GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 29295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-note-60x-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 33999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-note-60x-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 32499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-note-60x-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "spark-40-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 74999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-40-pro-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 70499,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-40-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "spark-40-pro-plus": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 84999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-40-pro-plus-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 79999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-40-pro-plus-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-v80-fe": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 159999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-fe-8gb-128gb/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 179999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-v80-fe-8gb-256gb/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-y05e": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 39999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y05e-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 37999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y05e-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "honor-x5c": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 34499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/honor-x5c-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 34095,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x5c-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "honor-x5c-plus": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 36295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/honor-x5c-plus-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "itel-a200": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 32799,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-a200/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "itel-a200-plus": {
+   "3GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 29999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-a200-plus-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-c100x": {
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 59795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-c100x-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-y32": {
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 74499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y32/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "6GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 87995,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y32/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "iphone-17": {
+   "8GB + 512GB": [
+    {
+     "shop": "techroid",
+     "price": 472500,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/iphone-17-white/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "infinix-hot-60-pro-plus": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 82999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-hot-60-pro-plus/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "honor-play-20c": {
+   "4GB + 64GB": []
   }
  },
  "held": [
