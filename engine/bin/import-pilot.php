@@ -30,7 +30,8 @@ foreach ($pilot['phones'] as $p) {
             'list_price' => ['value' => $v['list_price'], 'source' => $v['list_source'], 'checked' => $date],
             'shop_price' => $fact($v['shop_price'], 'priceoye'),
             'stock' => $fact($stock[$v['stock']], 'priceoye'),
-            'ram_gb' => $fact($ram, 'priceoye'),
+            // iPhone shop pages give only the storage.
+            'ram_gb' => $fact($ram, $p['brand'] === 'Apple' ? 'whatmobile' : 'priceoye'),
             'storage_gb' => $fact($storage, 'priceoye'),
         ], 'offers' => $offers];
     }

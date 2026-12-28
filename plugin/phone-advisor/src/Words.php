@@ -30,7 +30,7 @@ final class Words
         'f' => ['Must have', 'لازمی خوبیاں'],
         'f_5g' => ['5G phone', '5G فون'],
         'f_5g_confirmed' => ['5G bands confirmed for Pakistan', 'پاکستان کے 5G بینڈز کی تصدیق'],
-        'f_amoled' => ['AMOLED screen', 'AMOLED اسکرین'],
+        'f_amoled' => ['AMOLED or OLED screen', 'AMOLED یا OLED اسکرین'],
         'f_ois' => ['Steady camera (OIS)', 'تصویر نہ ہلے (OIS)'],
         'f_ultrawide' => ['Wide camera', 'وائڈ کیمرا'],
         'f_zoom' => ['Zoom camera', 'زوم کیمرا'],

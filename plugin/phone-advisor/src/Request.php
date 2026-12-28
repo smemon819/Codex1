@@ -11,7 +11,7 @@ final class Request
 {
     public const RAM = [4, 6, 8, 12];
     public const STORAGE = [64, 128, 256, 512];
-    public const RANGES = [[null, 40000], [40000, 60000], [60000, 100000], [100000, 150000], [150000, null]];
+    public const RANGES = [[null, 40000], [40000, 60000], [60000, 100000], [100000, 150000], [150000, 300000], [300000, null]];
     public const NEEDS = ['camera', 'gaming', 'battery', 'long_life', 'parents', 'student_work'];
     private const WORDS = ['q', 'brand', 'min', 'max', 'ram', 'storage', 'f', 'sort', 'budget', 'need', '5g', 'used', 'a', 'b', 'c'];
 

@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked. On 2026-12-29 (Karachi time) 23 more phones were added, with the first 4 iPhones. They wait for the owner's check.
 
 ## Goal
 
@@ -27,7 +27,7 @@ User accounts, user reviews, price alerts, selling phones, a PTA tax calculator,
    - Brand.
    - Budget: ready-made ranges (under 40,000; 40,000 to 60,000; 60,000 to 100,000; 100,000 to 150,000; above 150,000) and an own minimum and maximum.
    - Memory: RAM and storage. A phone matches only if one single size meets the memory, budget and stock filters together.
-   - Features: 5G, 5G bands confirmed, AMOLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), under-water rating (IP67 or better), 5 more years of updates. Only phones in stock are listed.
+   - Features: 5G, 5G bands confirmed, AMOLED or OLED screen, optical stabilisation, wide lens, zoom lens, memory card slot, NFC, fast charging (45W or more), under-water rating (IP67 or better), 5 more years of updates. Only phones in stock are listed.
    - Sort by price, newest, or any score.
    - A fact we have not confirmed never matches a feature filter. The page says how many phones were left out for this reason.
    - Every phone page and the compare page say if covers are easy to find. The number is how many covers for that exact model Clair.pk had in stock, with the date: 5 or more is easy, 1 to 4 is few choices, no list is not known. Clair.pk is read by hand, not every night.
@@ -102,7 +102,7 @@ No ads for gambling, dating, alcohol or interest-based loans. No promotion of in
 
 ## Testing
 
-- Scorer and checker: automatic tests for each rule above, using the 49 collected phones as data.
+- Scorer and checker: automatic tests for each rule above, using the 72 collected phones as data.
 - Finder: tests for empty results, one result, and the no-duplicates rule.
 - Pages: checked in both languages on a small phone screen with slow internet.
 - Before launch: 10 real people try the finder.

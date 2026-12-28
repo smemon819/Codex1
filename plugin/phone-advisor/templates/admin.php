@@ -4,6 +4,7 @@
  *
  * @var string $screen @var array<string, string> $screens @var array{bool, string}|false $message @var array<string, array> $live
  * @var list<object> $changes on Waiting and History @var int $total on Waiting @var ?array $phone on Prices
+ * @var ?int $newer @var ?int $older on History: how many changes the next page skips
  * @var array $state @var list<string> $on on Collector
  */
 defined('ABSPATH') || exit;
@@ -68,7 +69,7 @@ $name = fn (object $change): string => json_decode($change->new_data, true)['nam
     <?php endforeach ?>
 
 <?php elseif ($screen === 'history'): ?>
-    <p>The last 50 published changes. Undo works while nothing newer has changed the same price or the same text.</p>
+    <p>Published changes, newest first. Undo works while nothing newer has changed the same price or the same text.</p>
     <?php foreach ($changes as $change): ?>
     <div class="pa-box" data-phone="<?= esc_attr($change->phone_id) ?>">
         <h2><?= esc_html($name($change)) ?></h2>
@@ -77,6 +78,10 @@ $name = fn (object $change): string => json_decode($change->new_data, true)['nam
         <?php if (PhoneAdvisor\Wp\Store::fits($change)): ?><div class="pa-buttons"><?php $button('undo', (int) $change->id, $change->old_data === null ? 'Undo and remove this phone' : 'Undo') ?></div><?php endif ?>
     </div>
     <?php endforeach ?>
+    <p>
+        <?php if ($newer !== null): ?><a class="button" href="<?= esc_url(Admin::url('history', ['older' => (string) $newer])) ?>">Newer changes</a><?php endif ?>
+        <?php if ($older !== null): ?><a class="button" href="<?= esc_url(Admin::url('history', ['older' => (string) $older])) ?>">Older changes</a><?php endif ?>
+    </p>
 
 <?php elseif ($screen === 'collector'): ?>
     <p>Every night this reads price and stock from the shops you switch on. It uses no AI. Safe changes go live, and odd prices wait on the Waiting screen.</p>

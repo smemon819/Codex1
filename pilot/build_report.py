@@ -45,7 +45,7 @@ TEXT = {
 # Short technical values are stored once in English. These are their Urdu forms.
 # Urdu for short facts that repeat between phones. export-site.php uses the same file.
 URDU = json.loads((here / "urdu.json").read_text(encoding="utf-8"))
-LATIN_OK = ("Gorilla Glass", "AMOLED", "IPS LCD", "PLS LCD", "LCD")
+LATIN_OK = ("Gorilla Glass", "AMOLED", "OLED", "IPS LCD", "PLS LCD", "LCD")
 
 
 def value(text, lang):

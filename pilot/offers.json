@@ -1332,6 +1332,504 @@
      "checked": "2026-12-28"
     }
    ]
+  },
+  "infinix-hot-60i": {
+   "6GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 53999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26735/Infinix-Hot-60i-6GB-RAM-128GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 57999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-hot-60i-6gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 57499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-hot-60i-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-c100": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 84499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-c100-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 82295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-c100-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-note-80": {
+   "4GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 39299,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-note-80/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "camon-50": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 99999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-camon-50-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 92795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-camon-50-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "pova-curve-2": {
+   "8GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 99999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-pova-curve-2-5g-8gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 93795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-pova-curve-2-5g/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "spark-go-3": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 37999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-go-3-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 35999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-go-3-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 44999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/tecno-spark-go-3-4gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 42395,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/tecno-spark-go-3-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-y11d": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 52999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y11-d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 62999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/vivo-y11d-6gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 63499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-y11-d-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "redmi-17": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 62999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-17-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "redmi-note-17": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 139999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-note-17-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "iphone-17-pro-max": {
+   "12GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 485000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/iphone-17-pro-max/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "iphone-17-pro": {
+   "12GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 435000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/iphone-17-pro/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "iphone-18-pro-max": {
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 604999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27155/Apple-iPhone-18-Pro-Max-256GB-PTA-APPROVED.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 575000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/iphone-18-pro-max-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "iphone-18-pro": {
+   "12GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 534000,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/iphone-18-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-a6k": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 55795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 68499,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6k-6gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 66499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 70999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6k-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 68999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "realme-c100i": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 41999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/realme-c100i-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 39999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-c100i-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 55295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/realme-c100i-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "infinix-hot-70-pro": {
+   "8GB + 128GB": [
+    {
+     "shop": "shophive",
+     "price": 81999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-hot-70-pro-5g-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 79795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-hot-70-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "redmi-15": {
+   "8GB + 128GB": [
+    {
+     "shop": "mega",
+     "price": 66999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27062/Xiaomi-Redmi-15-8GB-RAM-128GB-Storage-PTA-APPROVED.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 61999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/xiaomi-redmi-15-8gb-128gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 58999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/redmi-15/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "galaxy-s26-plus": {
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 347999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/26976/Samsung-Galaxy-S26-Plus-12GB-RAM-256GB-Storage-PTA-Approved.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "shophive",
+     "price": 346999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/samsung-galaxy-s26-plus-12gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 331695,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-plus-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "12GB + 512GB": [
+    {
+     "shop": "techroid",
+     "price": 378999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/samsung-galaxy-s26-plus-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-a6c": {
+   "4GB + 64GB": [
+    {
+     "shop": "shophive",
+     "price": 47999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/oppo-a6c-4gb-64gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 44295,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6c-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 52999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-a6c-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "infinix-note-60-edge": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 92500,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-note-60-edge-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "vivo-x300-fe": {
+   "12GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 251799,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/vivo-x300-fe-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "itel-city-200": {
+   "4GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 36499,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-city-200-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "oppo-reno16": {
+   "12GB + 256GB": [
+    {
+     "shop": "mega",
+     "price": 184999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://www.mega.pk/mobiles_products/27103/OPPO-Reno-16-12GB-RAM-256GB-Storage-PTA-APPROVED.html",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 204795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/oppo-reno-16-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
   }
  },
  "held": [

@@ -11,6 +11,7 @@ use PhoneAdvisor\ShopPage;
 final class Admin
 {
     private const CAN = 'manage_options';
+    private const HISTORY = 50;
     private const SCREENS = ['waiting' => 'Waiting', 'prices' => 'Prices', 'history' => 'History', 'collector' => 'Collector'];
 
     public static function register(): void
@@ -103,7 +104,7 @@ final class Admin
         $live = Store::all();
         $data = match ($screen) {
             'waiting' => ['changes' => Store::changes('held'), 'total' => Store::countHeld()],
-            'history' => ['changes' => Store::changes('published')],
+            'history' => self::history(is_string($_GET['older'] ?? null) ? min(100000, max(0, (int) $_GET['older'])) : 0),
             'collector' => ['state' => Collector::state(), 'on' => Collector::shopsOn()],
             'prices' => ['phone' => $live[is_string($_GET['phone'] ?? null) ? $_GET['phone'] : ''] ?? null],
         };
@@ -112,6 +113,17 @@ final class Admin
             $screens = self::SCREENS;
             require PHONE_ADVISOR_DIR . '/templates/admin.php';
         })();
+    }
+
+    /** One more change than fits is asked for, to know if an older page exists. */
+    private static function history(int $skip): array
+    {
+        $changes = Store::changes('published', self::HISTORY + 1, $skip);
+        return [
+            'changes' => array_slice($changes, 0, self::HISTORY),
+            'newer' => $skip > 0 ? max(0, $skip - self::HISTORY) : null,
+            'older' => count($changes) > self::HISTORY ? $skip + self::HISTORY : null,
+        ];
     }
 
     /** @param array<string, string> $more */

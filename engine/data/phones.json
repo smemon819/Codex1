@@ -8347,5 +8347,3332 @@
                 ]
             }
         ]
+    },
+    {
+        "id": "infinix-hot-60i",
+        "name": "Infinix Hot 60i",
+        "brand": "Infinix",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5160,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/infinix-hot-60-hot-60i",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 58999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Hot-60i",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 54495,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60i",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60i",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60i",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60i",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 54495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/infinix/infinix-hot-60i",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 53999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26735/Infinix-Hot-60i-6GB-RAM-128GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 57999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/infinix-hot-60i-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 57499,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/infinix-hot-60i-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "realme-c100",
+        "name": "Realme C100",
+        "brand": "Realme",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 8000,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/realme-c100-c100i",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://www.whatmobile.com.pk/Realme_C100",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 82495,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 82495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/realme/realme-c100",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 84499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/realme-c100-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 82295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/realme-c100-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "realme-note-80",
+        "name": "Realme Note 80",
+        "brand": "Realme",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6300,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 54,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 42999,
+                        "source": "https://www.whatmobile.com.pk/Realme_Note-80",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 37995,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-note-80",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/realme/realme-note-80",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-note-80",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-note-80",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 37995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/realme/realme-note-80",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 39299,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/realme-note-80/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "camon-50",
+        "name": "Tecno Camon 50",
+        "brand": "Tecno",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Camon-50",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 92995,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-camon-50",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 92995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-camon-50",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 99999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-camon-50-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 92795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-camon-50-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "pova-curve-2",
+        "name": "Tecno Pova Curve 2 5G",
+        "brand": "Tecno",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 8000,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Pova-Curve-2",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 93995,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-pova-curve-2-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-pova-curve-2-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-pova-curve-2-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-pova-curve-2-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 93995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-pova-curve-2-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 99999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-pova-curve-2-5g-8gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 93795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-pova-curve-2-5g/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "spark-go-3",
+        "name": "Tecno Spark Go 3",
+        "brand": "Tecno",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/tecno-spark-go-3",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 37999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 36095,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 36095,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 37999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-spark-go-3-4gb-64gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 35999,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-spark-go-3-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 44999,
+                        "source": "https://www.whatmobile.com.pk/Tecno_Spark-Go-3-128GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 42595,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 42595,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/tecno/tecno-spark-go-3",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 44999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/tecno-spark-go-3-4gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 42395,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/tecno-spark-go-3-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "vivo-y11d",
+        "name": "vivo Y11d",
+        "brand": "vivo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.vivo.com/pk/products/param/y11d",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 44,
+                "source": "https://www.vivo.com/pk/products/param/y11d",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.vivo.com/pk/products/param/y11d",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/vivo-y05-y05e-y11d",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 52999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 51495,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 51495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 52999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y11-d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 70999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_Y11d-6GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 60995,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 60995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-y11d",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 62999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/vivo-y11d-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 63499,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-y11-d-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "redmi-17",
+        "name": "Xiaomi Redmi 17",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7500,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 62999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-17",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 57345,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 57345,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-17",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 62999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/redmi-17-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "redmi-note-17",
+        "name": "Xiaomi Redmi Note 17 5G",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 8000,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.362,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 21.1,
+                "source": "https://www.notebookcheck.net/A-backwards-step-but-record-breaking-staying-power-Xiaomi-Redmi-Note-17-5G-review.1437533.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 45.9,
+                "source": "https://www.notebookcheck.net/A-backwards-step-but-record-breaking-staying-power-Xiaomi-Redmi-Note-17-5G-review.1437533.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/A-backwards-step-but-record-breaking-staying-power-Xiaomi-Redmi-Note-17-5G-review.1437533.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.notebookcheck.net/A-backwards-step-but-record-breaking-staying-power-Xiaomi-Redmi-Note-17-5G-review.1437533.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/A-backwards-step-but-record-breaking-staying-power-Xiaomi-Redmi-Note-17-5G-review.1437533.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 119999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-Note-17",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 115495,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-17-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 115495,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 139999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/redmi-note-17-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "infinix-hot-70-pro",
+        "name": "Infinix Hot 70 Pro 5G",
+        "brand": "Infinix",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6000,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.513,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/infinix-hot-70-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 86999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Hot-70-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 79995,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-hot-70-pro-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 79995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/infinix/infinix-hot-70-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 81999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/infinix-hot-70-pro-5g-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 79795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/infinix-hot-70-pro-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "infinix-note-60-edge",
+        "name": "Infinix Note 60 Edge 5G",
+        "brand": "Infinix",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.5,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 5,
+                "source": "https://www.clair.pk/collections/infinix-note-edge",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 104999,
+                        "source": "https://www.whatmobile.com.pk/Infinix_Note-Edge",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 94495,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-edge-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-edge-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-edge-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/infinix/infinix-note-60-edge-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 94495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/infinix/infinix-note-60-edge-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 92500,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/infinix-note-60-edge-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "itel-city-200",
+        "name": "itel City 200",
+        "brand": "itel",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5200,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 18,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/itel_City-200",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 3,
+                "source": "https://www.clair.pk/collections/itel-city-200",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 39999,
+                        "source": "https://www.whatmobile.com.pk/itel_City-200",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 35695,
+                        "source": "https://priceoye.pk/mobiles/itel/itel-city-200",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/itel/itel-city-200",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/itel/itel-city-200",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/itel/itel-city-200",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 35695,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/itel/itel-city-200",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 36499,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/itel-city-200-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "oppo-a6c",
+        "name": "Oppo A6c",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 46999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6c",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 44495,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 44495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 47999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/oppo-a6c-4gb-64gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 44295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6c-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 55999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6c-128GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 51995,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 51995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6c",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 52999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6c-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "oppo-a6k",
+        "name": "Oppo A6k",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/oppo-a6-a6x-a6s-a6k",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 59999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6k",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 55995,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 55995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 55795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 71999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6k-6GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 65495,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 65495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 68499,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/oppo-a6k-6gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 66499,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 74999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_A6k-8GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 68845,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 68845,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-a6k",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 70999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/oppo-a6k-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 68999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-a6k-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "oppo-reno16",
+        "name": "Oppo Reno16 5G",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6700,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 80,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.513,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 219999,
+                        "source": "https://www.whatmobile.com.pk/Oppo_Reno-16",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 204995,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-16-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 204995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-reno-16-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 184999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/27103/OPPO-Reno-16-12GB-RAM-256GB-Storage-PTA-APPROVED.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 204795,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/oppo-reno-16-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "realme-c100i",
+        "name": "Realme C100i",
+        "brand": "Realme",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 15,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "emmc5.1",
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 4,
+                "source": "https://www.clair.pk/collections/realme-c100-c100i",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "4GB + 64GB",
+                "facts": {
+                    "list_price": {
+                        "value": 44999,
+                        "source": "https://www.whatmobile.com.pk/Realme_C100i",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 39995,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 4,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 64,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 39995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 41999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/realme-c100i-4gb-64gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 39999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/realme-c100i-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "6GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 69999,
+                        "source": "https://www.whatmobile.com.pk/Realme_C100i-6GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 55495,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 6,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 55495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/realme/realme-c100i",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 55295,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/realme-c100i-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "galaxy-s26-plus",
+        "name": "Samsung Galaxy S26 Plus",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4900,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17.8,
+                "source": "https://www.notebookcheck.net/Will-the-Exynos-2600-save-the-unwanted-flagship-Samsung-Galaxy-S26-review.1272005.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 47.5,
+                "source": "https://www.notebookcheck.net/Will-the-Exynos-2600-save-the-unwanted-flagship-Samsung-Galaxy-S26-review.1272005.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.notebookcheck.net/Will-the-Exynos-2600-save-the-unwanted-flagship-Samsung-Galaxy-S26-review.1272005.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus2",
+                "source": "https://www.notebookcheck.net/Will-the-Exynos-2600-save-the-unwanted-flagship-Samsung-Galaxy-S26-review.1272005.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2033,
+                "source": "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-plus-sm-s947bzwopkd/",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.samsung.com/pk/business/smartphones/galaxy-s/galaxy-s26-plus-sm-s947bzwopkd/",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 404999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 309495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 309495,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 347999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/26976/Samsung-Galaxy-S26-Plus-12GB-RAM-256GB-Storage-PTA-Approved.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 346999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/samsung-galaxy-s26-plus-12gb-256gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 331695,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-plus-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 464999,
+                        "source": "https://www.whatmobile.com.pk/Samsung_Galaxy-S26-Plus-512GB",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 354495,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 354495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-s26-plus",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 378999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/samsung-galaxy-s26-plus-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "vivo-x300-fe",
+        "name": "vivo X300 FE 5G",
+        "brand": "vivo",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.641,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.1",
+                "source": "https://www.vivo.com/pk/products/param/x300-fe",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 90,
+                "source": "https://www.vivo.com/pk/products/param/x300-fe",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.vivo.com/pk/products/param/x300-fe",
+                "checked": "2026-12-28"
+            },
+            "bands_5g": {
+                "value": [
+                    "n28",
+                    "n40",
+                    "n41",
+                    "n78"
+                ],
+                "source": "https://www.vivo.com/pk/products/param/x300-fe",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 279999,
+                        "source": "https://www.whatmobile.com.pk/Vivo_X300-FE",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 251999,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-x300-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-x300-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-x300-fe",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/vivo/vivo-x300-fe",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 251999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/vivo/vivo-x300-fe",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 251799,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/vivo-x300-fe-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "redmi-15",
+        "name": "Xiaomi Redmi 15",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 7000,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 33,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/redmi-15",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 58999,
+                        "source": "https://www.whatmobile.com.pk/Xiaomi_Redmi-15",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 60495,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 60495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-15",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 66999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/27062/Xiaomi-Redmi-15-8GB-RAM-128GB-Storage-PTA-APPROVED.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "shophive",
+                        "price": 61999,
+                        "stock": "in_stock",
+                        "pta": null,
+                        "url": "https://www.shophive.com/xiaomi-redmi-15-8gb-128gb/",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 58999,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/redmi-15/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "iphone-17-pro",
+        "name": "Apple iPhone 17 Pro",
+        "brand": "Apple",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 3988,
+                "source": "https://www.notebookcheck.net/Apple-iPhone-17-Pro-review-Faster-longer-further-Is-that-enough.1140998.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "nvme",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.781,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 24.2,
+                "source": "https://www.notebookcheck.net/Apple-iPhone-17-Pro-review-Faster-longer-further-Is-that-enough.1140998.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 41.2,
+                "source": "https://www.notebookcheck.net/Apple-iPhone-17-Pro-review-Faster-longer-further-Is-that-enough.1140998.0.html",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 2,
+                "source": "https://www.clair.pk/collections/iphone-17-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 519499,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 430395,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 430395,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 435000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/iphone-17-pro/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "iphone-17-pro-max",
+        "name": "Apple iPhone 17 Pro Max",
+        "brand": "Apple",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4823,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "nvme",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.781,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 28.6,
+                "source": "https://www.notebookcheck.net/Setting-new-battery-life-records-Apple-iPhone-17-Pro-Max-smartphone-review.1148795.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 42.3,
+                "source": "https://www.notebookcheck.net/Setting-new-battery-life-records-Apple-iPhone-17-Pro-Max-smartphone-review.1148795.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 40,
+                "source": "https://www.notebookcheck.net/Setting-new-battery-life-records-Apple-iPhone-17-Pro-Max-smartphone-review.1148795.0.html",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 9,
+                "source": "https://www.clair.pk/collections/iphone-17-pro-max",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 564999,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 499995,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro-max",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 499995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/apple/apple-iphone-17-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 485000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/iphone-17-pro-max/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "iphone-18-pro",
+        "name": "Apple iPhone 18 Pro",
+        "brand": "Apple",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4056,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "nvme",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.781,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 539999,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 532875,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 532875,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 534000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/iphone-18-pro-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "id": "iphone-18-pro-max",
+        "name": "Apple iPhone 18 Pro Max",
+        "brand": "Apple",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5391,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "nvme",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.781,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 8,
+                "source": "https://www.clair.pk/collections/iphone-18-pro-max",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 569999,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 542545,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "out_of_stock",
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro-max",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 542545,
+                        "stock": "out_of_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/apple/apple-iphone-18-pro-max",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "mega",
+                        "price": 604999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://www.mega.pk/mobiles_products/27155/Apple-iPhone-18-Pro-Max-256GB-PTA-APPROVED.html",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 575000,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/iphone-18-pro-max-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ]
     }
 ]

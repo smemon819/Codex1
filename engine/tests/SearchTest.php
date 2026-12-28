@@ -23,6 +23,7 @@ final class SearchTest extends TestCase
             'cheap' => ['sasta mobile', ['sort' => 'price']],
             'battery' => ['achi battery', ['sort' => 'battery']],
             'Urdu' => ['سام سنگ کا اچھا کیمرا', ['words' => ['samsung'], 'sort' => 'camera']],
+            'iPhone in Urdu' => ['آئی فون ۱۷ پرو میکس', ['words' => ['iphone', '17', 'pro', 'max']]],
             '5G and budget' => ['5g phone 80 hazar tak', ['features' => ['5g'], 'max' => 80000]],
             'budget in k' => ['gaming under 50k', ['sort' => 'performance', 'max' => 50000]],
             'budget with comma' => ['100,000', ['max' => 100000]],

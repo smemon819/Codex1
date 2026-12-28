@@ -7,7 +7,7 @@ Phone pages, a filtered list with search, a finder, a compare page and a used ph
 1. Run `plugin/bin/build-zip.sh`. It makes `plugin/dist/phone-advisor.zip`.
 2. In WordPress, open Plugins, Add New, Upload Plugin, and choose the zip. It needs PHP 8.3.
 3. Set Settings, Permalinks to "Post name".
-4. Load the 30 checked phones with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
+4. Load the 72 phones in the plugin with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
 5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. Urdu pages start with `/ur/`.
 6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked), History (undo) and Collector (nightly prices).
 
@@ -17,7 +17,7 @@ To put the list or finder inside an Elementor page, use a Shortcode widget with 
 
 ## Nightly prices
 
-The job reads price and stock from the shops you switch on. It uses no AI and costs nothing. It reads each page once a night, waits 5 seconds between two pages of a shop, follows robots.txt, and stops when a shop refuses.
+The job reads price and stock from the shops you switch on. It uses no AI and costs nothing. It reads each page once a night, at most 60 pages of a shop, and the pages left over go first the next night. It waits 5 seconds between two pages of a shop, follows robots.txt, and stops when a shop refuses.
 
 1. Set Settings, General, Timezone to Karachi, and check that the administration email is right.
 2. Open Phone Advisor, Collector. Tick the shops and save. No shop is read before you do this.
@@ -26,7 +26,7 @@ The job reads price and stock from the shops you switch on. It uses no AI and co
 
    `*/10 21-23 * * * wp phone-advisor collect prices --path=/path/to/site`
 
-Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 49 phones on a site with visitors.
+Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 72 phones on a site with visitors.
 
 What happens to a price:
 

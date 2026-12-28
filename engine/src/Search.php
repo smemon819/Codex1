@@ -19,7 +19,8 @@ final class Search
         'acha', 'achha', 'achi', 'achhi', 'ache', 'wala', 'wali', 'wale', 'ka', 'ki', 'ke', 'ko', 'mein', 'tak', 'liye', 'chahiye',
         'موبائل', 'فون', 'اچھا', 'اچھی', 'اچھے', 'والا', 'والی', 'والے', 'کا', 'کی', 'کے', 'کو', 'میں', 'تک', 'لیے', 'چاہیے', 'قیمت', 'روپے', 'پاکستان'];
     private const NAMES = ['سام سنگ' => 'samsung', 'سامسنگ' => 'samsung', 'شاؤمی' => 'xiaomi', 'شیاؤمی' => 'xiaomi', 'ریڈمی' => 'redmi', 'انفینکس' => 'infinix', 'ٹیکنو' => 'tecno',
-        'ویوو' => 'vivo', 'اوپو' => 'oppo', 'ریئلمی' => 'realme', 'ریلمی' => 'realme', 'آنر' => 'honor', 'آئیٹل' => 'itel', 'موٹرولا' => 'motorola', 'نوٹ' => 'note', 'گلیکسی' => 'galaxy'];
+        'ویوو' => 'vivo', 'اوپو' => 'oppo', 'ریئلمی' => 'realme', 'ریلمی' => 'realme', 'آنر' => 'honor', 'آئیٹل' => 'itel', 'موٹرولا' => 'motorola', 'نوٹ' => 'note', 'گلیکسی' => 'galaxy',
+        'آئی فون' => 'iphone', 'آئیفون' => 'iphone', 'ایپل' => 'apple', 'پروسیسر' => 'پروسیسر', 'پرو' => 'pro', 'میکس' => 'max'];
 
     /** @return array{words: list<string>, sort: ?string, features: list<string>, max: ?int} */
     public static function read(string $text): array

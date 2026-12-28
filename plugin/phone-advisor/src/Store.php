@@ -221,11 +221,11 @@ final class Store
         return $live !== null && ($old === null ? Merge::same($live, $new) : Merge::apply($live, $new, $old) !== null);
     }
 
-    /** @return list<object> */
-    public static function changes(string $status, int $limit = 50): array
+    /** @return list<object> newest decision first, or newest proposal first when nothing is decided yet */
+    public static function changes(string $status, int $limit = 50, int $skip = 0): array
     {
         global $wpdb;
-        return $wpdb->get_results($wpdb->prepare("SELECT * FROM {$wpdb->prefix}pa_changes WHERE status = %s ORDER BY id DESC LIMIT %d", $status, $limit));
+        return $wpdb->get_results($wpdb->prepare("SELECT * FROM {$wpdb->prefix}pa_changes WHERE status = %s ORDER BY decided DESC, id DESC LIMIT %d OFFSET %d", $status, $limit, $skip));
     }
 
     /** Publishes a held change. Refuses when the same part of the live phone has changed since it was proposed. */

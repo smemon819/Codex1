@@ -17,10 +17,15 @@ $ok = function (string $name, bool $pass, mixed $seen = null) use (&$failed): vo
     $failed += $pass ? 0 : 1;
     WP_CLI::log(($pass ? 'ok    ' : 'FAIL  ') . $name . ($pass || $seen === null ? '' : '  ' . json_encode($seen)));
 };
-foreach (json_decode(file_get_contents($args[0]), true) as $row) {
-    Store::propose($row, new DateTimeImmutable(PHONE_ADVISOR_TODAY));
-    Store::approveLatest($row['id']);
-}
+$add = function (array $rows): void {
+    foreach ($rows as $row) {
+        Store::propose($row, new DateTimeImmutable(PHONE_ADVISOR_TODAY));
+        Store::approveLatest($row['id']);
+    }
+};
+// The first 45 phones fit in one night. The rest come at the end, to test a list that does not.
+$all = json_decode(file_get_contents($args[0]), true);
+$add(array_slice($all, 0, 45));
 
 // A clock that moves only when somebody sleeps or a page is read.
 $now = 1000.0;
@@ -33,13 +38,16 @@ $asked = [];
 $change = [];
 $robots = "User-agent: *\nDisallow: /cart\n";
 $pages = [];
-foreach (Store::all() as $row) {
-    foreach ($row['variants'] as $size) {
-        foreach ($size['offers'] as $offer) {
-            $pages[$offer['url']][$size['variant']] = $offer;
+$fill = function () use (&$pages): void {
+    foreach (Store::all() as $row) {
+        foreach ($row['variants'] as $size) {
+            foreach ($size['offers'] as $offer) {
+                $pages[$offer['url']][$size['variant']] = $offer;
+            }
         }
     }
-}
+};
+$fill();
 $html = function (array $sizes): string {
     $shop = current($sizes)['shop'];
     $pta = current($sizes)['pta'] ? 'PTA Approved' : '';
@@ -86,7 +94,9 @@ $get = function (string $url) use ($fetcher): string {
     }
 };
 $urls = array_keys($pages);
-$of = fn (string $shop): array => array_values(array_filter($urls, fn (string $u) => current($pages[$u])['shop'] === $shop));
+$of = function (string $shop) use (&$pages): array {
+    return array_keys(array_filter($pages, fn (array $sizes) => current($sizes)['shop'] === $shop));
+};
 $page = $of('priceoye')[0];
 
 // Reading politely
@@ -199,6 +209,20 @@ WP_Upgrader::create_lock('phone_advisor', 900);
 $ok('two runs cannot work together', $run('2027-01-01')['busy'] === true);
 update_option('phone_advisor.lock', time() - 1000);
 $ok('an old lock from a crash is freed', $run('2027-01-01', 30)['busy'] === false && get_option('phone_advisor.lock') === false);
+
+// More pages than one night allows
+$add(array_slice($all, 45));
+$fill();
+$many = count($of('priceoye'));
+$night = function (string $date) use ($run, &$asked, $of): array {
+    $asked = [];
+    $run($date, 3600);
+    return array_values(array_intersect(array_column($asked, 0), $of('priceoye')));
+};
+$one = $night('2027-01-03');
+$two = $night('2027-01-04');
+$ok("a shop with $many pages is asked for 60 a night", $many > 60 && count($one) === 60 && count($two) === 60, [count($one), count($two)]);
+$ok('the pages left over go first the next night', count(array_unique([...$one, ...$two])) === $many && !array_intersect(array_slice($two, 0, $many - 60), $one));
 Collector::switchOn([]);
 $ok('everything can be switched off', $run('2027-01-02')['read'] === 0 && wp_next_scheduled(Collector::HOOK) === false);
 

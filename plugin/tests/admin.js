@@ -48,7 +48,13 @@ const ok = (name, pass, detail = '') => { console.log(pass ? 'ok   ' : 'FAIL ', 
   ok('the waiting number is gone', (await admin.$$('#toplevel_page_phone-advisor .pending-count')).length === 0);
 
   await admin.goto(`${screen}&screen=history`);
-  ok('undo only on the newest change of a phone', (await admin.$$('[data-phone=redmi-note-15]')).length === 2 && (await admin.$$('[data-phone=redmi-note-15] button')).length === 1);
+  const shown = async () => [(await admin.$$('.pa-box')).length, (await admin.$$('[data-phone=redmi-note-15]')).length, (await admin.$$('[data-phone=redmi-note-15] button')).length];
+  ok('the newest decision comes first, with undo', String(await shown()) === '50,1,1' && (await admin.getAttribute('.pa-box', 'data-phone')) === 'redmi-note-15', await shown());
+  await admin.click('text=Older changes');
+  await admin.waitForURL(/older=50/);
+  ok('older changes have their own page, undo only on the newest of a phone', String(await shown()) === '23,1,0' && (await admin.$$('text=Older changes')).length === 0, await shown());
+  await admin.click('text=Newer changes');
+  await admin.waitForURL(/older=0/);
   await admin.click('[data-phone=redmi-note-15] button');
   ok('undo works', (await notice()).includes('Undone') && (await price()).includes('69,995'));
 

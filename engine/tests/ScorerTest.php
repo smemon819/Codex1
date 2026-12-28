@@ -88,5 +88,7 @@ final class ScorerTest extends TestCase
         self::assertSame($old['performance'], $new['performance']);
         [$fast, $slow] = self::score(['storage_speed' => 'ufs4.1'], ['storage_speed' => 'ufs2.2']);
         self::assertGreaterThan($slow['performance'], $fast['performance']);
+        [$iphone, $old] = self::score(['storage_speed' => 'nvme'], ['storage_speed' => 'ufs4.0']);
+        self::assertSame($old['performance'], $iphone['performance']);
     }
 }
