@@ -1,5 +1,5 @@
 <?php
-// Prepares a throwaway site for admin.js: 86 live phones, one waiting change, one Editor. Run with: wp eval-file plugin/tests/admin-setup.php <site.json>
+// Prepares a throwaway site for admin.js: 90 live phones, one waiting change, one Editor. Run with: wp eval-file plugin/tests/admin-setup.php <site.json>
 use PhoneAdvisor\Wp\Store;
 
 if (!defined('PHONE_ADVISOR_TODAY')) {

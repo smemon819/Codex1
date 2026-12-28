@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked. On 2026-12-29 (Karachi time) 23 more phones were added, with the first 4 iPhones. The owner marked them correct the same day, so 72 are checked. Then 6 more were added, with the first foldable, and the owner marked them correct, so 78 are checked. Then 8 more were added from lab reviews and shop pages, with no WhatMobile page. They wait for the owner's check. Where WhatMobile has no price for a size, the list price is the retail price on PriceOye's page: on 58 sizes with both prices, 49 were equal and 2 differed by Rs 1.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked. On 2026-12-29 (Karachi time) 23 more phones were added, with the first 4 iPhones. The owner marked them correct the same day, so 72 are checked. Then 6 more were added, with the first foldable, and the owner marked them correct, so 78 are checked. Then 12 more were added from lab reviews and shop pages, with no WhatMobile page. They wait for the owner's check. Where WhatMobile has no price for a size, the list price is the retail price on PriceOye's page: on 58 sizes with both prices, 49 were equal and 2 differed by Rs 1.
 
 ## Goal
 
@@ -57,7 +57,7 @@ Each score is 0 to 10. Value is worked out against the phones people can buy now
 
 | Score | Inputs |
 |---|---|
-| Camera | Main sensor size, optical stabilisation, ultra-wide lens, video quality, independent review result |
+| Camera | Main sensor size, optical stabilisation, ultra-wide lens, video quality, lab camera result. When there is a lab result it counts for half of the score, and the four specs share the other half (owner's decision, 2026-12-29) |
 | Performance | Chip benchmark, RAM, storage type |
 | Battery | Charging speed and lab battery hours. Capacity counts only when there is no lab time (owner's decision, 2026-12-29) |
 | Heat | Highest surface temperature in the lab load test |
@@ -102,7 +102,7 @@ No ads for gambling, dating, alcohol or interest-based loans. No promotion of in
 
 ## Testing
 
-- Scorer and checker: automatic tests for each rule above, using the 86 collected phones as data.
+- Scorer and checker: automatic tests for each rule above, using the 90 collected phones as data.
 - Finder: tests for empty results, one result, and the no-duplicates rule.
 - Pages: checked in both languages on a small phone screen with slow internet.
 - Before launch: 10 real people try the finder.

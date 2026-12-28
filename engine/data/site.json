@@ -18561,5 +18561,794 @@
             "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
             "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
         ]
+    },
+    {
+        "id": "razr-60-ultra",
+        "name": "Motorola Razr 60 Ultra",
+        "brand": "Motorola",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 4700,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 68,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 7.4,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 15.4,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 60.8,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2029,
+                "source": "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "16GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 299999,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 281995,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 16,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 281995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Folds small and has a big 4 inch outer screen",
+                    "Very fast chip, 16GB RAM and 512GB storage"
+                ],
+                "cons": [
+                    "Gets extremely hot under heavy load: 60.8°C (lab)",
+                    "Updates only until 2029, and no memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a small folding phone that is also fast.",
+                "avoid": "You play heavy games, or work in dusty places.",
+                "camera": "Good, with a wide lens and OIS, but no zoom lens. Lab score 74%",
+                "battery_time": "15 h 22 min of web browsing (lab). Average",
+                "heat": "Up to 60.8°C under full load (lab). Gets extremely hot",
+                "budget": "Very expensive. You pay for the folding design",
+                "screen": "AMOLED, 1224 x 2992, 165Hz",
+                "glass": "Gorilla Glass Ceramic (outer screen)",
+                "ip": "IP48 (under water, weak against dust)",
+                "battery": "4700 mAh",
+                "updates": "Until 2029 (Notebookcheck)"
+            },
+            "ur": {
+                "pros": [
+                    "فولڈ ہو کر چھوٹا ہو جاتا ہے اور باہر 4 انچ کی بڑی اسکرین ہے",
+                    "بہت تیز چپ، 16GB ریم اور 512GB اسٹوریج"
+                ],
+                "cons": [
+                    "زیادہ بوجھ پر بے حد گرم: 60.8 ڈگری (لیب)",
+                    "اپ ڈیٹس صرف 2029 تک، اور میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو چھوٹا فولڈ ہونے والا فون چاہیے جو تیز بھی ہو۔",
+                "avoid": "آپ بھاری گیمز کھیلتے ہیں یا گرد والی جگہ پر کام کرتے ہیں۔",
+                "camera": "اچھا، وائیڈ لینس اور OIS کے ساتھ، مگر زوم لینس نہیں۔ لیب اسکور 74%",
+                "battery_time": "ویب براؤزنگ پر 15 گھنٹے 22 منٹ (لیب)۔ درمیانی",
+                "heat": "زیادہ بوجھ پر 60.8 ڈگری تک (لیب)۔ بے حد گرم ہوتا ہے",
+                "budget": "بہت مہنگا۔ قیمت فولڈ ہونے والے ڈیزائن کی ہے",
+                "screen": "AMOLED, 1224 x 2992, 165Hz",
+                "glass": "Gorilla Glass Ceramic (باہر والی اسکرین)",
+                "ip": "IP48 (پانی کے اندر، گرد سے کمزور بچاؤ)",
+                "battery": "4700 mAh",
+                "updates": "2029 تک (Notebookcheck)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+            "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra"
+        ]
+    },
+    {
+        "id": "cmf-phone-1",
+        "name": "CMF Phone 1 (Nothing)",
+        "brand": "Nothing",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 33,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6.1,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 18.4,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 42.8,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 52,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2027,
+                "source": "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 80999,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 71495,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 71495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Bright 120Hz screen and smooth daily use (lab)",
+                    "Back cover can be changed, and it takes a memory card"
+                ],
+                "cons": [
+                    "Older phone: security updates end around 2027",
+                    "No NFC, and weak protection from water"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want clean software and a good screen, and will change phones in 1 or 2 years.",
+                "avoid": "You want to keep the phone for many years.",
+                "camera": "Average: one real camera, no wide lens and no OIS. Lab score 61%",
+                "battery_time": "18 h 24 min of web browsing (lab). Good",
+                "heat": "Up to 42.8°C under full load (lab). Warm",
+                "budget": "Fair at the shop price, but it is an older phone",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP52 (light splashes)",
+                "battery": "5000 mAh",
+                "updates": "2 Android upgrades, 3 years security"
+            },
+            "ur": {
+                "pros": [
+                    "روشن 120Hz اسکرین اور روزمرہ استعمال میں ہموار (لیب)",
+                    "پچھلا کور بدلا جا سکتا ہے اور میموری کارڈ لگتا ہے"
+                ],
+                "cons": [
+                    "پرانا فون: سیکیورٹی اپ ڈیٹس تقریباً 2027 میں ختم",
+                    "NFC نہیں، اور پانی سے کمزور بچاؤ"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو صاف سافٹ ویئر اور اچھی اسکرین چاہیے، اور 1 یا 2 سال میں فون بدلیں گے۔",
+                "avoid": "آپ فون کئی سال رکھنا چاہتے ہیں۔",
+                "camera": "اوسط: صرف ایک اصل کیمرا، وائیڈ لینس اور OIS نہیں۔ لیب اسکور 61%",
+                "battery_time": "ویب براؤزنگ پر 18 گھنٹے 24 منٹ (لیب)۔ اچھی",
+                "heat": "زیادہ بوجھ پر 42.8 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "دکان کی قیمت پر مناسب، مگر یہ پرانا فون ہے",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP52 (ہلکے چھینٹے)",
+                "battery": "5000 mAh",
+                "updates": "2 اینڈرائیڈ اپ گریڈ، 3 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+            "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g"
+        ]
+    },
+    {
+        "id": "oppo-reno15-pro",
+        "name": "Oppo Reno15 Pro 5G",
+        "brand": "Oppo",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 80,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 8.1,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 23.5,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 45.1,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs3.1",
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 249999,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 232995,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 232995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Small and light, with excellent battery (lab)",
+                    "Good zoom camera and 6 years of security updates"
+                ],
+                "cons": [
+                    "Very high price for its chip",
+                    "No wireless charging and no memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a small phone with a zoom camera and long battery.",
+                "avoid": "You want the best speed for your money.",
+                "camera": "Very good: 200MP camera with 3.5x zoom and a wide lens. Lab score 81%",
+                "battery_time": "23 h 28 min of web browsing (lab). Excellent",
+                "heat": "Up to 45.1°C under full load (lab). Gets warm",
+                "budget": "Very expensive. The Edge 70 Pro has the same storage for much less",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP68 (under water)",
+                "battery": "6500 mAh",
+                "updates": "5 Android upgrades, 6 years security"
+            },
+            "ur": {
+                "pros": [
+                    "چھوٹا اور ہلکا، بہترین بیٹری کے ساتھ (لیب)",
+                    "اچھا زوم کیمرا اور 6 سال سیکیورٹی اپ ڈیٹس"
+                ],
+                "cons": [
+                    "چپ کے لحاظ سے بہت زیادہ قیمت",
+                    "وائرلیس چارجنگ اور میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو زوم کیمرے اور لمبی بیٹری والا چھوٹا فون چاہیے۔",
+                "avoid": "آپ کو پیسوں کے بدلے سب سے زیادہ رفتار چاہیے۔",
+                "camera": "بہت اچھا: 200MP کیمرا، 3.5x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 81%",
+                "battery_time": "ویب براؤزنگ پر 23 گھنٹے 28 منٹ (لیب)۔ بہترین",
+                "heat": "زیادہ بوجھ پر 45.1 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "بہت مہنگا۔ Edge 70 Pro اتنی ہی اسٹوریج کے ساتھ کافی سستا ہے",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP68 (پانی کے اندر)",
+                "battery": "6500 mAh",
+                "updates": "5 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+            "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro"
+        ]
+    },
+    {
+        "id": "redmi-note-14-pro",
+        "name": "Xiaomi Redmi Note 14 Pro",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "4G",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5500,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6.9,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 37.8,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.714,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus2",
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2029,
+                "source": "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 85999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 73995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 73995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            },
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 100999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 85995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 85995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Good camera with OIS and strong glass",
+                    "Stays cool, and takes a memory card (lab)"
+                ],
+                "cons": [
+                    "No 5G, and a slow chip for games",
+                    "Older phone: security updates end around 2029"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a good camera for less money and do not need 5G.",
+                "avoid": "You play heavy games or want 5G.",
+                "camera": "Good 200MP camera with OIS and a wide lens, but no 4K video. Lab score 69%",
+                "battery_time": "17 h 2 min of web browsing (lab). Good",
+                "heat": "Up to 37.8°C under full load (lab). Stays cool",
+                "budget": "Good value at the shop price",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "5500 mAh",
+                "updates": "3 Android upgrades, 4 years security"
+            },
+            "ur": {
+                "pros": [
+                    "OIS کے ساتھ اچھا کیمرا اور مضبوط شیشہ",
+                    "ٹھنڈا رہتا ہے، اور میموری کارڈ لگتا ہے (لیب)"
+                ],
+                "cons": [
+                    "5G نہیں، اور گیمز کے لیے سست چپ",
+                    "پرانا فون: سیکیورٹی اپ ڈیٹس تقریباً 2029 میں ختم"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو کم پیسوں میں اچھا کیمرا چاہیے اور 5G کی ضرورت نہیں۔",
+                "avoid": "آپ بھاری گیمز کھیلتے ہیں یا 5G چاہتے ہیں۔",
+                "camera": "OIS اور وائیڈ لینس کے ساتھ اچھا 200MP کیمرا، مگر 4K ویڈیو نہیں۔ لیب اسکور 69%",
+                "battery_time": "ویب براؤزنگ پر 17 گھنٹے 2 منٹ (لیب)۔ اچھی",
+                "heat": "زیادہ بوجھ پر 37.8 ڈگری تک (لیب)۔ ٹھنڈا رہتا ہے",
+                "budget": "دکان کی قیمت پر اچھا سودا",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "5500 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ، 4 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro"
+        ]
     }
 ]

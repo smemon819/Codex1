@@ -7720,6 +7720,344 @@
     "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
     "checked": "2026-12-28"
    }
+  },
+  {
+   "id": "razr-60-ultra",
+   "name": "Motorola Razr 60 Ultra",
+   "brand": "Motorola",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Until 2029 (Notebookcheck)",
+   "battery": "4700 mAh",
+   "pros_en": [
+    "Folds small and has a big 4 inch outer screen",
+    "Very fast chip, 16GB RAM and 512GB storage"
+   ],
+   "cons_en": [
+    "Gets extremely hot under heavy load: 60.8°C (lab)",
+    "Updates only until 2029, and no memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a small folding phone that is also fast.",
+   "avoid_en": "You play heavy games, or work in dusty places.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "فولڈ ہو کر چھوٹا ہو جاتا ہے اور باہر 4 انچ کی بڑی اسکرین ہے",
+    "بہت تیز چپ، 16GB ریم اور 512GB اسٹوریج"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر بے حد گرم: 60.8 ڈگری (لیب)",
+    "اپ ڈیٹس صرف 2029 تک، اور میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو چھوٹا فولڈ ہونے والا فون چاہیے جو تیز بھی ہو۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا گرد والی جگہ پر کام کرتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
+    "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1224 x 2992, 165Hz",
+    "glass": "Gorilla Glass Ceramic (outer screen)",
+    "ip": "IP48 (under water, weak against dust)",
+    "camera_en": "Good, with a wide lens and OIS, but no zoom lens. Lab score 74%",
+    "camera_ur": "اچھا، وائیڈ لینس اور OIS کے ساتھ، مگر زوم لینس نہیں۔ لیب اسکور 74%",
+    "battery_time_en": "15 h 22 min of web browsing (lab). Average",
+    "battery_time_ur": "ویب براؤزنگ پر 15 گھنٹے 22 منٹ (لیب)۔ درمیانی",
+    "heat_en": "Up to 60.8°C under full load (lab). Gets extremely hot",
+    "heat_ur": "زیادہ بوجھ پر 60.8 ڈگری تک (لیب)۔ بے حد گرم ہوتا ہے",
+    "budget_en": "Very expensive. You pay for the folding design",
+    "budget_ur": "بہت مہنگا۔ قیمت فولڈ ہونے والے ڈیزائن کی ہے"
+   },
+   "variants": [
+    {
+     "size": "16GB + 512GB",
+     "list_price": 299999,
+     "list_source": "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+     "shop_price": 281995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "charge_watts": 68,
+     "camera_review": 7.4,
+     "wifi_hours": 15.4,
+     "max_temp_c": 60.8,
+     "ois": true,
+     "storage_speed": "ufs4.0",
+     "updates_until": 2029
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "cmf-phone-1",
+   "name": "CMF Phone 1 (Nothing)",
+   "brand": "Nothing",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "2 Android upgrades, 3 years security",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Bright 120Hz screen and smooth daily use (lab)",
+    "Back cover can be changed, and it takes a memory card"
+   ],
+   "cons_en": [
+    "Older phone: security updates end around 2027",
+    "No NFC, and weak protection from water"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want clean software and a good screen, and will change phones in 1 or 2 years.",
+   "avoid_en": "You want to keep the phone for many years.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "روشن 120Hz اسکرین اور روزمرہ استعمال میں ہموار (لیب)",
+    "پچھلا کور بدلا جا سکتا ہے اور میموری کارڈ لگتا ہے"
+   ],
+   "cons_ur": [
+    "پرانا فون: سیکیورٹی اپ ڈیٹس تقریباً 2027 میں ختم",
+    "NFC نہیں، اور پانی سے کمزور بچاؤ"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو صاف سافٹ ویئر اور اچھی اسکرین چاہیے، اور 1 یا 2 سال میں فون بدلیں گے۔",
+   "avoid_ur": "آپ فون کئی سال رکھنا چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/CMF-Phone-1-review-Modular-smartphone-at-an-affordable-price.916468.0.html",
+    "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP52 (light splashes)",
+    "camera_en": "Average: one real camera, no wide lens and no OIS. Lab score 61%",
+    "camera_ur": "اوسط: صرف ایک اصل کیمرا، وائیڈ لینس اور OIS نہیں۔ لیب اسکور 61%",
+    "battery_time_en": "18 h 24 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 18 گھنٹے 24 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 42.8°C under full load (lab). Warm",
+    "heat_ur": "زیادہ بوجھ پر 42.8 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Fair at the shop price, but it is an older phone",
+    "budget_ur": "دکان کی قیمت پر مناسب، مگر یہ پرانا فون ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 80999,
+     "list_source": "https://priceoye.pk/mobiles/nothing/nothing-cmf-phone-1-5g",
+     "shop_price": 71495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": false,
+     "ultrawide": false,
+     "video_lines": 2160,
+     "charge_watts": 33,
+     "camera_review": 6.1,
+     "wifi_hours": 18.4,
+     "max_temp_c": 42.8,
+     "ois": false,
+     "water_rating": 52,
+     "updates_until": 2027
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "oppo-reno15-pro",
+   "name": "Oppo Reno15 Pro 5G",
+   "brand": "Oppo",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "5 Android upgrades, 6 years security",
+   "battery": "6500 mAh",
+   "pros_en": [
+    "Small and light, with excellent battery (lab)",
+    "Good zoom camera and 6 years of security updates"
+   ],
+   "cons_en": [
+    "Very high price for its chip",
+    "No wireless charging and no memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a small phone with a zoom camera and long battery.",
+   "avoid_en": "You want the best speed for your money.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "چھوٹا اور ہلکا، بہترین بیٹری کے ساتھ (لیب)",
+    "اچھا زوم کیمرا اور 6 سال سیکیورٹی اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "چپ کے لحاظ سے بہت زیادہ قیمت",
+    "وائرلیس چارجنگ اور میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو زوم کیمرے اور لمبی بیٹری والا چھوٹا فون چاہیے۔",
+   "avoid_ur": "آپ کو پیسوں کے بدلے سب سے زیادہ رفتار چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
+    "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP68 (under water)",
+    "camera_en": "Very good: 200MP camera with 3.5x zoom and a wide lens. Lab score 81%",
+    "camera_ur": "بہت اچھا: 200MP کیمرا، 3.5x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 81%",
+    "battery_time_en": "23 h 28 min of web browsing (lab). Excellent",
+    "battery_time_ur": "ویب براؤزنگ پر 23 گھنٹے 28 منٹ (لیب)۔ بہترین",
+    "heat_en": "Up to 45.1°C under full load (lab). Gets warm",
+    "heat_ur": "زیادہ بوجھ پر 45.1 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Very expensive. The Edge 70 Pro has the same storage for much less",
+    "budget_ur": "بہت مہنگا۔ Edge 70 Pro اتنی ہی اسٹوریج کے ساتھ کافی سستا ہے"
+   },
+   "variants": [
+    {
+     "size": "12GB + 512GB",
+     "list_price": 249999,
+     "list_source": "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+     "shop_price": 232995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": true,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 80,
+     "camera_review": 8.1,
+     "wifi_hours": 23.5,
+     "max_temp_c": 45.1,
+     "ois": true,
+     "storage_speed": "ufs3.1",
+     "water_rating": 68,
+     "glass": "gorilla7i",
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "redmi-note-14-pro",
+   "name": "Xiaomi Redmi Note 14 Pro",
+   "brand": "Xiaomi",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "3 Android upgrades, 4 years security",
+   "battery": "5500 mAh",
+   "pros_en": [
+    "Good camera with OIS and strong glass",
+    "Stays cool, and takes a memory card (lab)"
+   ],
+   "cons_en": [
+    "No 5G, and a slow chip for games",
+    "Older phone: security updates end around 2029"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a good camera for less money and do not need 5G.",
+   "avoid_en": "You play heavy games or want 5G.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "OIS کے ساتھ اچھا کیمرا اور مضبوط شیشہ",
+    "ٹھنڈا رہتا ہے، اور میموری کارڈ لگتا ہے (لیب)"
+   ],
+   "cons_ur": [
+    "5G نہیں، اور گیمز کے لیے سست چپ",
+    "پرانا فون: سیکیورٹی اپ ڈیٹس تقریباً 2029 میں ختم"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو کم پیسوں میں اچھا کیمرا چاہیے اور 5G کی ضرورت نہیں۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا 5G چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Gorilla Glass Victus 2",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Good 200MP camera with OIS and a wide lens, but no 4K video. Lab score 69%",
+    "camera_ur": "OIS اور وائیڈ لینس کے ساتھ اچھا 200MP کیمرا، مگر 4K ویڈیو نہیں۔ لیب اسکور 69%",
+    "battery_time_en": "17 h 2 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 2 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 37.8°C under full load (lab). Stays cool",
+    "heat_ur": "زیادہ بوجھ پر 37.8 ڈگری تک (لیب)۔ ٹھنڈا رہتا ہے",
+    "budget_en": "Good value at the shop price",
+    "budget_ur": "دکان کی قیمت پر اچھا سودا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 85999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+     "shop_price": 73995,
+     "stock": "in stock"
+    },
+    {
+     "size": "12GB + 512GB",
+     "list_price": 100999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-redmi-note-14-pro",
+     "shop_price": 85995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": true,
+     "ultrawide": true,
+     "charge_watts": 45,
+     "camera_review": 6.9,
+     "wifi_hours": 17.0,
+     "max_temp_c": 37.8,
+     "ois": true,
+     "sensor_size": 0.714,
+     "storage_speed": "ufs2.2",
+     "water_rating": 64,
+     "glass": "victus2",
+     "updates_until": 2029
+    },
+    "priceoye": {
+     "video_lines": 1080
+    }
+   },
+   "checked": "2026-12-28"
   }
  ]
 }
