@@ -19,15 +19,15 @@ $offer = fn (array $row, int $price, int $index = 0): array => array_replace_rec
 $price = fn (string $id): int => Store::all()[$id]['variants'][0]['offers'][0]['price'];
 
 $decisions = array_map(fn (array $row) => Store::propose($row, $today)['decision'], $rows);
-$ok('78 new phones wait for a person', array_unique(array_values($decisions)) === ['hold'] && count($decisions) === 78 && Store::all() === []);
+$ok('86 new phones wait for a person', array_unique(array_values($decisions)) === ['hold'] && count($decisions) === 86 && Store::all() === []);
 foreach (Store::changes('held', 100) as $change) {
     Store::approve((int) $change->id);
 }
-$ok('approving publishes them', count(Store::all()) === 78 && Store::changes('held') === []);
+$ok('approving publishes them', count(Store::all()) === 86 && Store::changes('held') === []);
 $row = $rows['redmi-note-15'];
 $ok('Urdu text survives saving', Store::all()['redmi-note-15']['text']['ur'] === $row['text']['ur']);
 Store::propose($row, $today);
-$ok('the same data again makes no change', count(Store::changes('published', 100)) === 78);
+$ok('the same data again makes no change', count(Store::changes('published', 100)) === 86);
 
 $ok('a small price change publishes itself', Store::propose($offer($row, 69500), $today)['decision'] === 'publish' && $price('redmi-note-15') === 69500);
 $id = (int) Store::changes('published', 1)[0]->id;

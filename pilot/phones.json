@@ -7058,6 +7058,668 @@
     }
    },
    "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-z-fold-8-ultra",
+   "name": "Samsung Galaxy Z Fold 8 Ultra",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "Not found",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Opens to a very big 8 inch screen, but is thin and light",
+    "Zoom lens and a very fast chip"
+   ],
+   "cons_en": [
+    "Slows down and gets very hot under heavy load (lab)",
+    "No pen support and no memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want the biggest folding screen and price is no problem.",
+   "avoid_en": "You work in dusty places or play heavy games for long.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کھل کر 8 انچ کی بہت بڑی اسکرین بنتا ہے، پھر بھی پتلا اور ہلکا ہے",
+    "زوم لینس اور بہت تیز چپ"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر سست اور بہت گرم ہو جاتا ہے (لیب)",
+    "پین کی سہولت اور میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو سب سے بڑی فولڈ ہونے والی اسکرین چاہیے اور قیمت مسئلہ نہیں۔",
+   "avoid_ur": "آپ گرد والی جگہ پر کام کرتے ہیں یا دیر تک بھاری گیمز کھیلتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra"
+   ],
+   "quick": {
+    "screen": "AMOLED, 2256 x 2504",
+    "glass": "Gorilla Glass Ceramic 3",
+    "ip": "IP48 (under water, weak against dust)",
+    "camera_en": "Good: 200MP camera with 3x zoom and a wide lens. Lab score 83%",
+    "camera_ur": "اچھا: 200MP کیمرا، 3x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 83%",
+    "battery_time_en": "17 h 11 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 11 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 50.7°C under full load (lab). Gets very hot",
+    "heat_ur": "زیادہ بوجھ پر 50.7 ڈگری تک (لیب)۔ بہت گرم ہوتا ہے",
+    "budget_en": "Extremely expensive. Rs 70,000 more than the Z Fold 8",
+    "budget_ur": "بے حد مہنگا۔ Z Fold 8 سے 70,000 روپے زیادہ"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 769999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+     "shop_price": 769999,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": true,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "charge_watts": 45,
+     "camera_review": 8.3,
+     "wifi_hours": 17.2,
+     "max_temp_c": 50.7,
+     "ois": true,
+     "sensor_size": 0.769,
+     "storage_speed": "ufs4.0"
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "poco-m8-pro",
+   "name": "Poco M8 Pro",
+   "brand": "Xiaomi",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "4 Android upgrades, 6 years security",
+   "battery": "6500 mAh",
+   "pros_en": [
+    "Excellent battery and it stays cool (lab)",
+    "Strong glass, IP68 and very fast 100W charging"
+   ],
+   "cons_en": [
+    "Ads and extra apps in the software",
+    "No memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want long battery life and a strong phone.",
+   "avoid_en": "You want a zoom lens or a memory card.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہترین بیٹری اور فون ٹھنڈا رہتا ہے (لیب)",
+    "مضبوط شیشہ، IP68 اور بہت تیز 100W چارجنگ"
+   ],
+   "cons_ur": [
+    "سافٹ ویئر میں اشتہار اور فالتو ایپس",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو لمبی بیٹری اور مضبوط فون چاہیے۔",
+   "avoid_ur": "آپ کو زوم لینس یا میموری کارڈ چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Gorilla Glass Victus 2",
+    "ip": "IP68 (under water)",
+    "camera_en": "Good main camera with OIS, simple 8MP wide lens. Lab score 65%",
+    "camera_ur": "OIS کے ساتھ اچھا مین کیمرا، سادہ 8MP وائیڈ لینس۔ لیب اسکور 65%",
+    "battery_time_en": "23 h 30 min of web browsing (lab). Excellent",
+    "battery_time_ur": "ویب براؤزنگ پر 23 گھنٹے 30 منٹ (لیب)۔ بہترین",
+    "heat_en": "Up to 39.4°C under full load (lab). Stays cool",
+    "heat_ur": "زیادہ بوجھ پر 39.4 ڈگری تک (لیب)۔ ٹھنڈا رہتا ہے",
+    "budget_en": "Good value for a higher budget",
+    "budget_ur": "زیادہ بجٹ میں اچھا سودا"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 139999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+     "shop_price": 128995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 100,
+     "camera_review": 6.5,
+     "wifi_hours": 23.5,
+     "max_temp_c": 39.4,
+     "ois": true,
+     "sensor_size": 0.645,
+     "storage_speed": "ufs2.2",
+     "water_rating": 68,
+     "glass": "victus2",
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "poco-m8",
+   "name": "Poco M8",
+   "brand": "Xiaomi",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "4 Android upgrades, 6 years security",
+   "battery": "5520 mAh",
+   "pros_en": [
+    "Bright 120Hz screen and very good battery (lab)",
+    "Security updates until January 2032"
+   ],
+   "cons_en": [
+    "Weak camera with no wide lens",
+    "Ads in the software, and a memory card takes the second SIM place"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a good screen and a light phone with updates.",
+   "avoid_en": "The camera or heavy games matter most to you.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "روشن 120Hz اسکرین اور بہت اچھی بیٹری (لیب)",
+    "جنوری 2032 تک سیکیورٹی اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "کمزور کیمرا، وائیڈ لینس نہیں",
+    "سافٹ ویئر میں اشتہار، اور میموری کارڈ دوسری سم کی جگہ لیتا ہے"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو اچھی اسکرین اور اپ ڈیٹس والا ہلکا فون چاہیے۔",
+   "avoid_ur": "آپ کے لیے کیمرا یا بھاری گیمز سب سے اہم ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+    "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "Average, no wide lens. Lab score 57%",
+    "camera_ur": "اوسط، وائیڈ لینس نہیں۔ لیب اسکور 57%",
+    "battery_time_en": "19 h 18 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 19 گھنٹے 18 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 44.5°C under full load (lab). Gets warm",
+    "heat_ur": "زیادہ بوجھ پر 44.5 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Fair at the shop price",
+    "budget_ur": "دکان کی قیمت پر مناسب"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 99999,
+     "list_source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+     "shop_price": 92995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": true,
+     "ultrawide": false,
+     "video_lines": 2160,
+     "charge_watts": 45,
+     "camera_review": 5.7,
+     "wifi_hours": 19.3,
+     "max_temp_c": 44.5,
+     "sensor_size": 0.347,
+     "storage_speed": "ufs2.2",
+     "water_rating": 65,
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "moto-g77",
+   "name": "Motorola Moto G77",
+   "brand": "Motorola",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades, security until January 2030 (Notebookcheck)",
+   "battery": "5200 mAh",
+   "pros_en": [
+    "Very bright and sharp screen (lab)",
+    "Slim, light and loud stereo speakers"
+   ],
+   "cons_en": [
+    "Slow chip for the price",
+    "No memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a bright screen, good battery and clean software.",
+   "avoid_en": "You play heavy games.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "بہت روشن اور صاف اسکرین (لیب)",
+    "پتلا، ہلکا اور تیز آواز والے اسٹیریو اسپیکر"
+   ],
+   "cons_ur": [
+    "قیمت کے لحاظ سے سست چپ",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو روشن اسکرین، اچھی بیٹری اور صاف سافٹ ویئر چاہیے۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+    "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Bright 108MP camera and a wide lens, but no 4K video. Lab score 69%",
+    "camera_ur": "روشن 108MP کیمرا اور وائیڈ لینس، مگر 4K ویڈیو نہیں۔ لیب اسکور 69%",
+    "battery_time_en": "20 h 2 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 20 گھنٹے 2 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 40°C under full load (lab). Slightly warm",
+    "heat_ur": "زیادہ بوجھ پر 40 ڈگری تک (لیب)۔ ہلکا گرم",
+    "budget_en": "Fair at the shop price, but the chip is slow",
+    "budget_ur": "دکان کی قیمت پر مناسب، مگر چپ سست ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 99999,
+     "list_source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+     "shop_price": 89995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 1440,
+     "charge_watts": 30,
+     "camera_review": 6.9,
+     "wifi_hours": 20.0,
+     "max_temp_c": 40,
+     "water_rating": 64,
+     "glass": "gorilla7i",
+     "updates_until": 2030
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-a17-5g",
+   "name": "Samsung Galaxy A17 5G",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "6 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Security updates until 2031",
+    "Strong glass, OIS camera and a memory card slot"
+   ],
+   "cons_en": [
+    "Short battery time (lab)",
+    "Slow chip for the price"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a Samsung with 5G and long updates.",
+   "avoid_en": "You need long battery life or play games.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "2031 تک سیکیورٹی اپ ڈیٹس",
+    "مضبوط شیشہ، OIS کیمرا اور میموری کارڈ کی جگہ"
+   ],
+   "cons_ur": [
+    "بیٹری کم چلتی ہے (لیب)",
+    "قیمت کے لحاظ سے سست چپ"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو 5G اور لمبی اپ ڈیٹس والا سام سنگ چاہیے۔",
+   "avoid_ur": "آپ کو لمبی بیٹری چاہیے یا آپ گیمز کھیلتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 90Hz",
+    "glass": "Gorilla Glass Victus",
+    "ip": "IP54 (light splashes)",
+    "camera_en": "Average, but has a wide lens and OIS. Lab score 60%",
+    "camera_ur": "اوسط، مگر وائیڈ لینس اور OIS موجود ہے۔ لیب اسکور 60%",
+    "battery_time_en": "13 h 14 min of web browsing (lab). Short",
+    "battery_time_ur": "ویب براؤزنگ پر 13 گھنٹے 14 منٹ (لیب)۔ کم",
+    "heat_en": "Up to 44.7°C under full load (lab). Gets warm",
+    "heat_ur": "زیادہ بوجھ پر 44.7 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Expensive for what it gives. The 4G Galaxy A17 costs less",
+    "budget_ur": "خوبیوں کے لحاظ سے مہنگا۔ 4G والا Galaxy A17 سستا ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 109999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+     "shop_price": 90995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 1080,
+     "charge_watts": 25,
+     "camera_review": 6.0,
+     "wifi_hours": 13.2,
+     "max_temp_c": 44.7,
+     "ois": true,
+     "water_rating": 54,
+     "glass": "victus",
+     "updates_until": 2031
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "edge-70-pro",
+   "name": "Motorola Edge 70 Pro",
+   "brand": "Motorola",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades, security until 2031 (Notebookcheck)",
+   "battery": "6500 mAh",
+   "pros_en": [
+    "Very good cameras with real zoom",
+    "Full water protection, fast storage and 90W charging"
+   ],
+   "cons_en": [
+    "Gets hot and slows down under heavy load (lab)",
+    "No memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a zoom camera, long battery and lots of storage.",
+   "avoid_en": "You play heavy games for long.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "اصلی زوم کے ساتھ بہت اچھے کیمرے",
+    "پانی سے پورا بچاؤ، تیز اسٹوریج اور 90W چارجنگ"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر گرم اور سست ہو جاتا ہے (لیب)",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو زوم کیمرا، لمبی بیٹری اور زیادہ اسٹوریج چاہیے۔",
+   "avoid_ur": "آپ دیر تک بھاری گیمز کھیلتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+    "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Very good: 3.5x zoom, wide lens and OIS. Lab score 82%",
+    "camera_ur": "بہت اچھا: 3.5x زوم، وائیڈ لینس اور OIS۔ لیب اسکور 82%",
+    "battery_time_en": "21 h 37 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 21 گھنٹے 37 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 47.8°C under full load (lab). Gets hot",
+    "heat_ur": "زیادہ بوجھ پر 47.8 ڈگری تک (لیب)۔ کافی گرم ہوتا ہے",
+    "budget_en": "Expensive, but it comes with 512GB storage",
+    "budget_ur": "مہنگا، مگر 512GB اسٹوریج کے ساتھ آتا ہے"
+   },
+   "variants": [
+    {
+     "size": "12GB + 512GB",
+     "list_price": 179999,
+     "list_source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+     "shop_price": 175749,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": true,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 90,
+     "camera_review": 8.2,
+     "wifi_hours": 21.6,
+     "max_temp_c": 47.8,
+     "ois": true,
+     "storage_speed": "ufs4.1",
+     "water_rating": 69,
+     "glass": "gorilla7i",
+     "updates_until": 2031
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "nothing-phone-3a-pro",
+   "name": "Nothing Phone (3a) Pro",
+   "brand": "Nothing",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Real 3x zoom lens",
+    "Clean software and very good battery (lab)"
+   ],
+   "cons_en": [
+    "Thick camera bump and no wireless charging",
+    "No memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want zoom photos and clean software.",
+   "avoid_en": "You want the best value or full water protection.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "اصلی 3x زوم لینس",
+    "صاف سافٹ ویئر اور بہت اچھی بیٹری (لیب)"
+   ],
+   "cons_ur": [
+    "کیمرے کا موٹا ابھار اور وائرلیس چارجنگ نہیں",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو زوم والی تصویریں اور صاف سافٹ ویئر چاہیے۔",
+   "avoid_ur": "آپ کو سب سے اچھا سودا یا پانی سے پورا بچاؤ چاہیے۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+    "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, Full HD+, 120Hz",
+    "glass": "Panda Glass",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Good, with a real 3x zoom and a wide lens. Lab score 78%",
+    "camera_ur": "اچھا، اصلی 3x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 78%",
+    "battery_time_en": "19 h 48 min of web browsing (lab). Very good",
+    "battery_time_ur": "ویب براؤزنگ پر 19 گھنٹے 48 منٹ (لیب)۔ بہت اچھی",
+    "heat_en": "Up to 43.3°C under full load (lab). Warm",
+    "heat_ur": "زیادہ بوجھ پر 43.3 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Expensive. The newer Phone (4a) costs less",
+    "budget_ur": "مہنگا۔ نیا Phone (4a) سستا ہے"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 192999,
+     "list_source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+     "shop_price": 175495,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "amoled",
+     "zoom": true,
+     "memory_card": false,
+     "nfc": true,
+     "ultrawide": true,
+     "charge_watts": 50,
+     "camera_review": 7.8,
+     "wifi_hours": 19.8,
+     "max_temp_c": 43.3,
+     "ois": true,
+     "water_rating": 64,
+     "updates_until": 2031
+    },
+    "priceoye": {
+     "video_lines": 2160
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "moto-g47",
+   "name": "Motorola Moto G47",
+   "brand": "Motorola",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 years of updates (Notebookcheck)",
+   "battery": "5200 mAh",
+   "pros_en": [
+    "5G with 8GB RAM and a memory card slot",
+    "Strong glass and a headphone jack"
+   ],
+   "cons_en": [
+    "HD+ screen that is not very bright",
+    "Slow chip and slow 20W charging"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a simple 5G phone with enough RAM.",
+   "avoid_en": "You want a sharp screen or long updates.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "8GB ریم کے ساتھ 5G اور میموری کارڈ کی جگہ",
+    "مضبوط شیشہ اور ہیڈفون جیک"
+   ],
+   "cons_ur": [
+    "HD+ اسکرین جو زیادہ روشن نہیں",
+    "سست چپ اور سست 20W چارجنگ"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو مناسب ریم والا سادہ 5G فون چاہیے۔",
+   "avoid_ur": "آپ کو صاف اسکرین یا لمبی اپ ڈیٹس چاہییں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+    "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+    "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Average 108MP camera, no wide lens. Lab score 60%",
+    "camera_ur": "اوسط 108MP کیمرا، وائیڈ لینس نہیں۔ لیب اسکور 60%",
+    "battery_time_en": "17 h 52 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 52 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 42.8°C under full load (lab). Warm",
+    "heat_ur": "زیادہ بوجھ پر 42.8 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+    "budget_en": "Fair price for a 5G phone with 8GB RAM",
+    "budget_ur": "8GB ریم والے 5G فون کے لحاظ سے مناسب قیمت"
+   },
+   "variants": [
+    {
+     "size": "8GB + 128GB",
+     "list_price": 75999,
+     "list_source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+     "shop_price": 72195,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "notebookcheck": {
+     "screen_type": "lcd",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": true,
+     "ultrawide": false,
+     "video_lines": 1440,
+     "charge_watts": 20,
+     "camera_review": 6.0,
+     "wifi_hours": 17.9,
+     "max_temp_c": 42.8,
+     "water_rating": 64,
+     "glass": "gorilla7i"
+    }
+   },
+   "checked": "2026-12-28",
+   "covers": {
+    "value": 1,
+    "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
+    "checked": "2026-12-28"
+   }
   }
  ]
 }

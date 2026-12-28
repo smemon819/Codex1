@@ -35,9 +35,11 @@ foreach ($pilot['phones'] as $p) {
             'storage_gb' => $fact($storage, 'priceoye'),
         ], 'offers' => $offers];
     }
+    // A phone with no WhatMobile page takes these two from its lab review.
+    $specs = str_contains(implode(' ', $p['sources']), 'whatmobile') ? 'whatmobile' : 'notebookcheck';
     $facts = [
-        'network' => $fact($p['net'], 'whatmobile'),
-        'battery_mah' => $fact((int) $p['battery'], 'whatmobile'),
+        'network' => $fact($p['net'], $specs),
+        'battery_mah' => $fact((int) $p['battery'], $specs),
     ];
     foreach ($p['facts'] as $site => $values) {
         foreach ($values as $name => $value) {

@@ -17061,5 +17061,1505 @@
             "https://priceoye.pk/mobiles/itel/itel-power-80",
             "https://www.whatmobile.com.pk/itel_Power-80"
         ]
+    },
+    {
+        "id": "galaxy-z-fold-8-ultra",
+        "name": "Samsung Galaxy Z Fold 8 Ultra",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 4320,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 8.3,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17.2,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 50.7,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.769,
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.0",
+                "source": "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 769999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 769999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 769999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Opens to a very big 8 inch screen, but is thin and light",
+                    "Zoom lens and a very fast chip"
+                ],
+                "cons": [
+                    "Slows down and gets very hot under heavy load (lab)",
+                    "No pen support and no memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want the biggest folding screen and price is no problem.",
+                "avoid": "You work in dusty places or play heavy games for long.",
+                "camera": "Good: 200MP camera with 3x zoom and a wide lens. Lab score 83%",
+                "battery_time": "17 h 11 min of web browsing (lab). Good",
+                "heat": "Up to 50.7°C under full load (lab). Gets very hot",
+                "budget": "Extremely expensive. Rs 70,000 more than the Z Fold 8",
+                "screen": "AMOLED, 2256 x 2504",
+                "glass": "Gorilla Glass Ceramic 3",
+                "ip": "IP48 (under water, weak against dust)",
+                "battery": "5000 mAh",
+                "updates": "Not found"
+            },
+            "ur": {
+                "pros": [
+                    "کھل کر 8 انچ کی بہت بڑی اسکرین بنتا ہے، پھر بھی پتلا اور ہلکا ہے",
+                    "زوم لینس اور بہت تیز چپ"
+                ],
+                "cons": [
+                    "زیادہ بوجھ پر سست اور بہت گرم ہو جاتا ہے (لیب)",
+                    "پین کی سہولت اور میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو سب سے بڑی فولڈ ہونے والی اسکرین چاہیے اور قیمت مسئلہ نہیں۔",
+                "avoid": "آپ گرد والی جگہ پر کام کرتے ہیں یا دیر تک بھاری گیمز کھیلتے ہیں۔",
+                "camera": "اچھا: 200MP کیمرا، 3x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 83%",
+                "battery_time": "ویب براؤزنگ پر 17 گھنٹے 11 منٹ (لیب)۔ اچھی",
+                "heat": "زیادہ بوجھ پر 50.7 ڈگری تک (لیب)۔ بہت گرم ہوتا ہے",
+                "budget": "بے حد مہنگا۔ Z Fold 8 سے 70,000 روپے زیادہ",
+                "screen": "AMOLED, 2256 x 2504",
+                "glass": "Gorilla Glass Ceramic 3",
+                "ip": "IP48 (پانی کے اندر، گرد سے کمزور بچاؤ)",
+                "battery": "5000 mAh",
+                "updates": "معلوم نہیں ہو سکا"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra"
+        ]
+    },
+    {
+        "id": "poco-m8-pro",
+        "name": "Poco M8 Pro",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 100,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6.5,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 23.5,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 39.4,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.645,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 68,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus2",
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 139999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 128995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 128995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 139999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/poco-m8-pro-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Excellent battery and it stays cool (lab)",
+                    "Strong glass, IP68 and very fast 100W charging"
+                ],
+                "cons": [
+                    "Ads and extra apps in the software",
+                    "No memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want long battery life and a strong phone.",
+                "avoid": "You want a zoom lens or a memory card.",
+                "camera": "Good main camera with OIS, simple 8MP wide lens. Lab score 65%",
+                "battery_time": "23 h 30 min of web browsing (lab). Excellent",
+                "heat": "Up to 39.4°C under full load (lab). Stays cool",
+                "budget": "Good value for a higher budget",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP68 (under water)",
+                "battery": "6500 mAh",
+                "updates": "4 Android upgrades, 6 years security"
+            },
+            "ur": {
+                "pros": [
+                    "بہترین بیٹری اور فون ٹھنڈا رہتا ہے (لیب)",
+                    "مضبوط شیشہ، IP68 اور بہت تیز 100W چارجنگ"
+                ],
+                "cons": [
+                    "سافٹ ویئر میں اشتہار اور فالتو ایپس",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو لمبی بیٹری اور مضبوط فون چاہیے۔",
+                "avoid": "آپ کو زوم لینس یا میموری کارڈ چاہیے۔",
+                "camera": "OIS کے ساتھ اچھا مین کیمرا، سادہ 8MP وائیڈ لینس۔ لیب اسکور 65%",
+                "battery_time": "ویب براؤزنگ پر 23 گھنٹے 30 منٹ (لیب)۔ بہترین",
+                "heat": "زیادہ بوجھ پر 39.4 ڈگری تک (لیب)۔ ٹھنڈا رہتا ہے",
+                "budget": "زیادہ بجٹ میں اچھا سودا",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass Victus 2",
+                "ip": "IP68 (پانی کے اندر)",
+                "battery": "6500 mAh",
+                "updates": "4 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-pro-5g"
+        ]
+    },
+    {
+        "id": "poco-m8",
+        "name": "Poco M8",
+        "brand": "Xiaomi",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5520,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 45,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 5.7,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 19.3,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 44.5,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "sensor_size": {
+                "value": 0.347,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs2.2",
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 65,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2032,
+                "source": "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 92995,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 92995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g",
+                        "checked": "2026-12-28"
+                    },
+                    {
+                        "shop": "techroid",
+                        "price": 99999,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://techroid.com/product/poco-m8-5g-price-in-pakistan/",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Bright 120Hz screen and very good battery (lab)",
+                    "Security updates until January 2032"
+                ],
+                "cons": [
+                    "Weak camera with no wide lens",
+                    "Ads in the software, and a memory card takes the second SIM place"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a good screen and a light phone with updates.",
+                "avoid": "The camera or heavy games matter most to you.",
+                "camera": "Average, no wide lens. Lab score 57%",
+                "battery_time": "19 h 18 min of web browsing (lab). Very good",
+                "heat": "Up to 44.5°C under full load (lab). Gets warm",
+                "budget": "Fair at the shop price",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Not found",
+                "ip": "IP65 (dust and water jets)",
+                "battery": "5520 mAh",
+                "updates": "4 Android upgrades, 6 years security"
+            },
+            "ur": {
+                "pros": [
+                    "روشن 120Hz اسکرین اور بہت اچھی بیٹری (لیب)",
+                    "جنوری 2032 تک سیکیورٹی اپ ڈیٹس"
+                ],
+                "cons": [
+                    "کمزور کیمرا، وائیڈ لینس نہیں",
+                    "سافٹ ویئر میں اشتہار، اور میموری کارڈ دوسری سم کی جگہ لیتا ہے"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو اچھی اسکرین اور اپ ڈیٹس والا ہلکا فون چاہیے۔",
+                "avoid": "آپ کے لیے کیمرا یا بھاری گیمز سب سے اہم ہیں۔",
+                "camera": "اوسط، وائیڈ لینس نہیں۔ لیب اسکور 57%",
+                "battery_time": "ویب براؤزنگ پر 19 گھنٹے 18 منٹ (لیب)۔ بہت اچھی",
+                "heat": "زیادہ بوجھ پر 44.5 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "دکان کی قیمت پر مناسب",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "معلوم نہیں ہو سکا",
+                "ip": "IP65 (گرد اور پانی کی دھار)",
+                "battery": "5520 mAh",
+                "updates": "4 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
+            "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-m8-5g"
+        ]
+    },
+    {
+        "id": "moto-g77",
+        "name": "Motorola Moto G77",
+        "brand": "Motorola",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5200,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 30,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6.9,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 20,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 40,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2030,
+                "source": "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 99999,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 89995,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 89995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Very bright and sharp screen (lab)",
+                    "Slim, light and loud stereo speakers"
+                ],
+                "cons": [
+                    "Slow chip for the price",
+                    "No memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a bright screen, good battery and clean software.",
+                "avoid": "You play heavy games.",
+                "camera": "Bright 108MP camera and a wide lens, but no 4K video. Lab score 69%",
+                "battery_time": "20 h 2 min of web browsing (lab). Very good",
+                "heat": "Up to 40°C under full load (lab). Slightly warm",
+                "budget": "Fair at the shop price, but the chip is slow",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "5200 mAh",
+                "updates": "3 Android upgrades, security until January 2030 (Notebookcheck)"
+            },
+            "ur": {
+                "pros": [
+                    "بہت روشن اور صاف اسکرین (لیب)",
+                    "پتلا، ہلکا اور تیز آواز والے اسٹیریو اسپیکر"
+                ],
+                "cons": [
+                    "قیمت کے لحاظ سے سست چپ",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو روشن اسکرین، اچھی بیٹری اور صاف سافٹ ویئر چاہیے۔",
+                "avoid": "آپ بھاری گیمز کھیلتے ہیں۔",
+                "camera": "روشن 108MP کیمرا اور وائیڈ لینس، مگر 4K ویڈیو نہیں۔ لیب اسکور 69%",
+                "battery_time": "ویب براؤزنگ پر 20 گھنٹے 2 منٹ (لیب)۔ بہت اچھی",
+                "heat": "زیادہ بوجھ پر 40 ڈگری تک (لیب)۔ ہلکا گرم",
+                "budget": "دکان کی قیمت پر مناسب، مگر چپ سست ہے",
+                "screen": "AMOLED, 1.5K, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "5200 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ، سیکیورٹی جنوری 2030 تک (Notebookcheck)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
+            "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77"
+        ]
+    },
+    {
+        "id": "galaxy-a17-5g",
+        "name": "Samsung Galaxy A17 5G",
+        "brand": "Samsung",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1080,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 25,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 13.2,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 44.7,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 54,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "victus",
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 109999,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 90995,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 90995,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Security updates until 2031",
+                    "Strong glass, OIS camera and a memory card slot"
+                ],
+                "cons": [
+                    "Short battery time (lab)",
+                    "Slow chip for the price"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a Samsung with 5G and long updates.",
+                "avoid": "You need long battery life or play games.",
+                "camera": "Average, but has a wide lens and OIS. Lab score 60%",
+                "battery_time": "13 h 14 min of web browsing (lab). Short",
+                "heat": "Up to 44.7°C under full load (lab). Gets warm",
+                "budget": "Expensive for what it gives. The 4G Galaxy A17 costs less",
+                "screen": "AMOLED, Full HD+, 90Hz",
+                "glass": "Gorilla Glass Victus",
+                "ip": "IP54 (light splashes)",
+                "battery": "5000 mAh",
+                "updates": "6 Android upgrades, 6 years security"
+            },
+            "ur": {
+                "pros": [
+                    "2031 تک سیکیورٹی اپ ڈیٹس",
+                    "مضبوط شیشہ، OIS کیمرا اور میموری کارڈ کی جگہ"
+                ],
+                "cons": [
+                    "بیٹری کم چلتی ہے (لیب)",
+                    "قیمت کے لحاظ سے سست چپ"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو 5G اور لمبی اپ ڈیٹس والا سام سنگ چاہیے۔",
+                "avoid": "آپ کو لمبی بیٹری چاہیے یا آپ گیمز کھیلتے ہیں۔",
+                "camera": "اوسط، مگر وائیڈ لینس اور OIS موجود ہے۔ لیب اسکور 60%",
+                "battery_time": "ویب براؤزنگ پر 13 گھنٹے 14 منٹ (لیب)۔ کم",
+                "heat": "زیادہ بوجھ پر 44.7 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "خوبیوں کے لحاظ سے مہنگا۔ 4G والا Galaxy A17 سستا ہے",
+                "screen": "AMOLED, Full HD+, 90Hz",
+                "glass": "Gorilla Glass Victus",
+                "ip": "IP54 (ہلکے چھینٹے)",
+                "battery": "5000 mAh",
+                "updates": "6 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
+            "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a17-5g"
+        ]
+    },
+    {
+        "id": "edge-70-pro",
+        "name": "Motorola Edge 70 Pro",
+        "brand": "Motorola",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 6500,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 90,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 8.2,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 21.6,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 47.8,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "storage_speed": {
+                "value": "ufs4.1",
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 69,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 512GB",
+                "facts": {
+                    "list_price": {
+                        "value": 179999,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 175749,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 512,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 175749,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Very good cameras with real zoom",
+                    "Full water protection, fast storage and 90W charging"
+                ],
+                "cons": [
+                    "Gets hot and slows down under heavy load (lab)",
+                    "No memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a zoom camera, long battery and lots of storage.",
+                "avoid": "You play heavy games for long.",
+                "camera": "Very good: 3.5x zoom, wide lens and OIS. Lab score 82%",
+                "battery_time": "21 h 37 min of web browsing (lab). Very good",
+                "heat": "Up to 47.8°C under full load (lab). Gets hot",
+                "budget": "Expensive, but it comes with 512GB storage",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP68/IP69 (under water and strong jets)",
+                "battery": "6500 mAh",
+                "updates": "3 Android upgrades, security until 2031 (Notebookcheck)"
+            },
+            "ur": {
+                "pros": [
+                    "اصلی زوم کے ساتھ بہت اچھے کیمرے",
+                    "پانی سے پورا بچاؤ، تیز اسٹوریج اور 90W چارجنگ"
+                ],
+                "cons": [
+                    "زیادہ بوجھ پر گرم اور سست ہو جاتا ہے (لیب)",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو زوم کیمرا، لمبی بیٹری اور زیادہ اسٹوریج چاہیے۔",
+                "avoid": "آپ دیر تک بھاری گیمز کھیلتے ہیں۔",
+                "camera": "بہت اچھا: 3.5x زوم، وائیڈ لینس اور OIS۔ لیب اسکور 82%",
+                "battery_time": "ویب براؤزنگ پر 21 گھنٹے 37 منٹ (لیب)۔ بہت اچھی",
+                "heat": "زیادہ بوجھ پر 47.8 ڈگری تک (لیب)۔ کافی گرم ہوتا ہے",
+                "budget": "مہنگا، مگر 512GB اسٹوریج کے ساتھ آتا ہے",
+                "screen": "AMOLED, 1.5K, 144Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP68/IP69 (پانی کے اندر اور تیز دھار)",
+                "battery": "6500 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ، سیکیورٹی 2031 تک (Notebookcheck)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
+            "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro"
+        ]
+    },
+    {
+        "id": "nothing-phone-3a-pro",
+        "name": "Nothing Phone (3a) Pro",
+        "brand": "Nothing",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5000,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "amoled",
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 50,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 7.8,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 19.8,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 43.3,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "ois": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "updates_until": {
+                "value": 2031,
+                "source": "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 2160,
+                "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "12GB + 256GB",
+                "facts": {
+                    "list_price": {
+                        "value": 192999,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 175495,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 12,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 256,
+                        "source": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 175495,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "Real 3x zoom lens",
+                    "Clean software and very good battery (lab)"
+                ],
+                "cons": [
+                    "Thick camera bump and no wireless charging",
+                    "No memory card slot"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want zoom photos and clean software.",
+                "avoid": "You want the best value or full water protection.",
+                "camera": "Good, with a real 3x zoom and a wide lens. Lab score 78%",
+                "battery_time": "19 h 48 min of web browsing (lab). Very good",
+                "heat": "Up to 43.3°C under full load (lab). Warm",
+                "budget": "Expensive. The newer Phone (4a) costs less",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Panda Glass",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "5000 mAh",
+                "updates": "3 Android upgrades, 6 years security"
+            },
+            "ur": {
+                "pros": [
+                    "اصلی 3x زوم لینس",
+                    "صاف سافٹ ویئر اور بہت اچھی بیٹری (لیب)"
+                ],
+                "cons": [
+                    "کیمرے کا موٹا ابھار اور وائرلیس چارجنگ نہیں",
+                    "میموری کارڈ کی جگہ نہیں"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو زوم والی تصویریں اور صاف سافٹ ویئر چاہیے۔",
+                "avoid": "آپ کو سب سے اچھا سودا یا پانی سے پورا بچاؤ چاہیے۔",
+                "camera": "اچھا، اصلی 3x زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 78%",
+                "battery_time": "ویب براؤزنگ پر 19 گھنٹے 48 منٹ (لیب)۔ بہت اچھی",
+                "heat": "زیادہ بوجھ پر 43.3 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "مہنگا۔ نیا Phone (4a) سستا ہے",
+                "screen": "AMOLED, Full HD+, 120Hz",
+                "glass": "Panda Glass",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "5000 mAh",
+                "updates": "3 اینڈرائیڈ اپ گریڈ، 6 سال سیکیورٹی"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/More-megapixels-Nothing-Phone-3a-Pro-smartphone-review.999161.0.html",
+            "https://priceoye.pk/mobiles/nothing/nothing-phone-3a-pro"
+        ]
+    },
+    {
+        "id": "moto-g47",
+        "name": "Motorola Moto G47",
+        "brand": "Motorola",
+        "facts": {
+            "network": {
+                "value": "5G",
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "battery_mah": {
+                "value": 5200,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "screen_type": {
+                "value": "lcd",
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "zoom": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "memory_card": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "nfc": {
+                "value": true,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "ultrawide": {
+                "value": false,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "video_lines": {
+                "value": 1440,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "charge_watts": {
+                "value": 20,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "camera_review": {
+                "value": 6,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "wifi_hours": {
+                "value": 17.9,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "max_temp_c": {
+                "value": 42.8,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "water_rating": {
+                "value": 64,
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "glass": {
+                "value": "gorilla7i",
+                "source": "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+                "checked": "2026-12-28"
+            },
+            "covers": {
+                "value": 1,
+                "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
+                "checked": "2026-12-28"
+            }
+        },
+        "issues": [],
+        "variants": [
+            {
+                "variant": "8GB + 128GB",
+                "facts": {
+                    "list_price": {
+                        "value": 75999,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "shop_price": {
+                        "value": 72195,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "stock": {
+                        "value": "in_stock",
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "ram_gb": {
+                        "value": 8,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    },
+                    "storage_gb": {
+                        "value": 128,
+                        "source": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    }
+                },
+                "offers": [
+                    {
+                        "shop": "priceoye",
+                        "price": 72195,
+                        "stock": "in_stock",
+                        "pta": true,
+                        "url": "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+                        "checked": "2026-12-28"
+                    }
+                ]
+            }
+        ],
+        "text": {
+            "en": {
+                "pros": [
+                    "5G with 8GB RAM and a memory card slot",
+                    "Strong glass and a headphone jack"
+                ],
+                "cons": [
+                    "HD+ screen that is not very bright",
+                    "Slow chip and slow 20W charging"
+                ],
+                "issues": "Not checked yet: owner comments come next.",
+                "reports": [
+                    "Owner comments not checked yet"
+                ],
+                "buy": "You want a simple 5G phone with enough RAM.",
+                "avoid": "You want a sharp screen or long updates.",
+                "camera": "Average 108MP camera, no wide lens. Lab score 60%",
+                "battery_time": "17 h 52 min of web browsing (lab). Good",
+                "heat": "Up to 42.8°C under full load (lab). Warm",
+                "budget": "Fair price for a 5G phone with 8GB RAM",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (dust and splashes)",
+                "battery": "5200 mAh",
+                "updates": "3 years of updates (Notebookcheck)"
+            },
+            "ur": {
+                "pros": [
+                    "8GB ریم کے ساتھ 5G اور میموری کارڈ کی جگہ",
+                    "مضبوط شیشہ اور ہیڈفون جیک"
+                ],
+                "cons": [
+                    "HD+ اسکرین جو زیادہ روشن نہیں",
+                    "سست چپ اور سست 20W چارجنگ"
+                ],
+                "issues": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+                "reports": [
+                    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+                ],
+                "buy": "آپ کو مناسب ریم والا سادہ 5G فون چاہیے۔",
+                "avoid": "آپ کو صاف اسکرین یا لمبی اپ ڈیٹس چاہییں۔",
+                "camera": "اوسط 108MP کیمرا، وائیڈ لینس نہیں۔ لیب اسکور 60%",
+                "battery_time": "ویب براؤزنگ پر 17 گھنٹے 52 منٹ (لیب)۔ اچھی",
+                "heat": "زیادہ بوجھ پر 42.8 ڈگری تک (لیب)۔ گرم ہوتا ہے",
+                "budget": "8GB ریم والے 5G فون کے لحاظ سے مناسب قیمت",
+                "screen": "IPS LCD, HD+, 120Hz",
+                "glass": "Gorilla Glass 7i",
+                "ip": "IP64 (گرد اور چھینٹے)",
+                "battery": "5200 mAh",
+                "updates": "3 سال اپ ڈیٹس (Notebookcheck)"
+            }
+        },
+        "sources": [
+            "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
+            "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
+            "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
+        ]
     }
 ]

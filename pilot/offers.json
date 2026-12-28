@@ -1884,6 +1884,30 @@
      "checked": "2026-12-28"
     }
    ]
+  },
+  "poco-m8": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 99999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/poco-m8-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "poco-m8-pro": {
+   "8GB + 256GB": [
+    {
+     "shop": "techroid",
+     "price": 139999,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/poco-m8-pro-5g-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
   }
  },
  "held": [
