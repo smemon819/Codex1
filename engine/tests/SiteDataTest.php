@@ -14,7 +14,7 @@ final class SiteDataTest extends TestCase
     public function testEveryPhoneIsReadyForBothLanguages(): void
     {
         $rows = json_decode(file_get_contents(__DIR__ . '/../data/site.json'), true, flags: JSON_THROW_ON_ERROR);
-        self::assertCount(72, $rows);
+        self::assertCount(78, $rows);
         $sizes = 0;
         foreach ($rows as $row) {
             self::assertSame(array_keys($row['text']['en']), array_keys($row['text']['ur']));
@@ -32,6 +32,6 @@ final class SiteDataTest extends TestCase
                 self::assertSame([], array_merge(...array_map(Offers::errors(...), $phone->offers)));
             }
         }
-        self::assertSame(107, $sizes);
+        self::assertSame(114, $sizes);
     }
 }

@@ -7,7 +7,7 @@ Phone pages, a filtered list with search, a finder, a compare page and a used ph
 1. Run `plugin/bin/build-zip.sh`. It makes `plugin/dist/phone-advisor.zip`.
 2. In WordPress, open Plugins, Add New, Upload Plugin, and choose the zip. It needs PHP 8.3.
 3. Set Settings, Permalinks to "Post name".
-4. Load the 72 phones in the plugin with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
+4. Load the 78 phones in the plugin with WP-CLI: `wp phone-advisor import wp-content/plugins/phone-advisor/phones.json --approve`
 5. Open `/phones/`, `/find-a-phone/`, `/compare-phones/` and `/used-phone-checklist/`. Urdu pages start with `/ur/`.
 6. In the dashboard, open Phone Advisor: Waiting (approve or refuse), Prices (type a price you checked), History (undo) and Collector (nightly prices).
 
@@ -26,7 +26,7 @@ The job reads price and stock from the shops you switch on. It uses no AI and co
 
    `*/10 21-23 * * * wp phone-advisor collect prices --path=/path/to/site`
 
-Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 72 phones on a site with visitors.
+Without cron or WP-CLI, WordPress runs the job by itself for 20 seconds each hour when somebody visits the site. That is slower, but enough for 78 phones on a site with visitors.
 
 What happens to a price:
 

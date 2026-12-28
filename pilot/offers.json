@@ -1830,6 +1830,60 @@
      "checked": "2026-12-28"
     }
    ]
+  },
+  "infinix-gt-50-pro": {
+   "12GB + 256GB": [
+    {
+     "shop": "shophive",
+     "price": 164999,
+     "stock": "in_stock",
+     "pta": null,
+     "url": "https://www.shophive.com/infinix-gt-50-pro-12gb-256gb/",
+     "checked": "2026-12-28"
+    },
+    {
+     "shop": "techroid",
+     "price": 159999,
+     "stock": "out_of_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/infinix-gt-50-pro-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "itel-a100c": {
+   "2GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 21795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-a100c-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ],
+   "4GB + 64GB": [
+    {
+     "shop": "techroid",
+     "price": 28795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-a100c-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
+  },
+  "itel-power-80": {
+   "6GB + 128GB": [
+    {
+     "shop": "techroid",
+     "price": 48795,
+     "stock": "in_stock",
+     "pta": true,
+     "url": "https://techroid.com/product/itel-power-80-price-in-pakistan/",
+     "checked": "2026-12-28"
+    }
+   ]
   }
  },
  "held": [

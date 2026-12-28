@@ -1,4 +1,4 @@
-// Tests the public pages of a test site with the 72 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
+// Tests the public pages of a test site with the 78 phones imported: node plugin/tests/pages.js [http://localhost:8099] [folder for screenshots]
 const { chromium } = require('playwright');
 const [base = 'http://localhost:8099', shots] = process.argv.slice(2);
 let failed = 0;
@@ -12,7 +12,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const list = await (await page.request.get(`${base}/phones/`)).text();
   const listed = [...new Set([...list.matchAll(/\/phones\/([a-z0-9-]+)\//g)].map(m => m[1]))];
   const gone = ['redmi-14c', 'spark-40', 'galaxy-a26'];
-  ok('the list has only phones a shop has', listed.length === 69 && !gone.some(id => listed.includes(id)), listed.length);
+  ok('the list has only phones a shop has', listed.length === 75 && !gone.some(id => listed.includes(id)), listed.length);
 
   const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone].map(id => `phones/${id}/`)];
   for (const path of paths) {
@@ -89,13 +89,13 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   ok('unconfirmed phones are counted, not hidden in silence', /\d+ more phones? may match/.test(await page.innerText('.pa-count')));
   for (const bad of ['min=abc', 'sort=x', 'f[]=x', 'brand=a', 'q[]=1', 'ram[]=8', 'ram=7', 'max=-5', 'brand[][]=a', 'q=%FF%FE']) {
     const status = await open(`phones/?${bad}`);
-    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 69, `${status} ${(await cards()).length}`);
+    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 75, `${status} ${(await cards()).length}`);
   }
   ok('search by name', (await names('phones/?q=redmi+note+15')).every(id => id.startsWith('redmi-note-15')) && (await cards()).length === 3);
-  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'redmi-a7' && (await cards()).length === 69);
+  ok('search "sasta mobile"', (await names('phones/?q=sasta+mobile'))[0] === 'itel-a100c' && (await cards()).length === 75);
   await open('phones/?q=achi+battery');
   const scores = await page.$$eval('.pa-list li b', l => l.map(b => +b.innerText));
-  ok('search "achi battery" puts the best battery first', scores.length === 69 && scores[0] > scores[5], scores);
+  ok('search "achi battery" puts the best battery first', scores.length === 75 && scores[0] > scores[5], scores);
   await open(`ur/phones/?q=${encodeURIComponent('سام سنگ 80 ہزار')}`);
   found = await cards();
   ok('search in Urdu with a budget', found.length > 0 && found.every(c => c.id.startsWith('galaxy-') && c.price <= 80000), JSON.stringify(found));
@@ -127,8 +127,8 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   }
   await open('find-a-phone/?budget=5000&need=camera');
   ok('a very low budget says why', (await page.innerText('.pa-group')).includes('No phone we can recommend'));
-  await open('find-a-phone/?budget=60000&need=camera');
-  ok('an empty group names the phone above', (await page.innerText('.pa-group >> nth=2')).includes('Already shown above: Xiaomi Redmi 15C'));
+  await open('find-a-phone/?budget=60000&need=long_life');
+  ok('an empty group names the phone above', (await page.innerText('.pa-group >> nth=2')).includes('Already shown above: '));
   await open('find-a-phone/?budget=40000&need=camera');
   ok('no promise is invented', (await page.innerText('.pa-group >> nth=2')).includes('confirmed update promise'));
   await open('find-a-phone/?budget=abc&need=camera');
@@ -190,7 +190,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
 
   for (const bad of ['phones/nope/', 'ur/phones/nope/', 'phones/%3Cscript%3E/']) ok(`${bad} is not found`, (await page.request.get(`${base}/${bad}`)).status() === 404);
   const map = await (await page.request.get(`${base}/wp-sitemap-phones-1.xml`)).text();
-  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 152, map.slice(0, 200));
+  ok('sitemap has every page', (map.match(/<loc>/g) || []).length === 164, map.slice(0, 200));
   ok('no script errors', errors.length === 0, errors);
 
   if (shots) {

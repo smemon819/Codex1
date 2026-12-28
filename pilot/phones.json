@@ -6557,6 +6557,507 @@
     "source": "https://www.clair.pk/collections/iphone-18-pro-max",
     "checked": "2026-12-28"
    }
+  },
+  {
+   "id": "galaxy-z-fold-8",
+   "name": "Samsung Galaxy Z Fold 8",
+   "brand": "Samsung",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "7 Android upgrades, 7 years security",
+   "battery": "4800 mAh",
+   "pros_en": [
+    "Opens to a big 7.6 inch screen",
+    "Updates until July 2033 and a very fast chip"
+   ],
+   "cons_en": [
+    "Gets very hot under heavy load (lab)",
+    "No zoom lens and no memory card slot"
+   ],
+   "issues_en": "Not checked yet: owner comments come next.",
+   "buy_en": "You want a phone and a small tablet in one, and the price is fine.",
+   "avoid_en": "You work in dusty places or want zoom photos.",
+   "reports_en": [
+    "Owner comments not checked yet"
+   ],
+   "pros_ur": [
+    "کھل کر 7.6 انچ کی بڑی اسکرین بنتا ہے",
+    "جولائی 2033 تک اپ ڈیٹس اور بہت تیز چپ"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر بہت گرم ہوتا ہے (لیب)",
+    "زوم لینس اور میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "buy_ur": "آپ کو ایک ہی چیز میں فون اور چھوٹا ٹیبلٹ چاہیے اور قیمت مسئلہ نہیں۔",
+   "avoid_ur": "آپ گرد والی جگہ پر کام کرتے ہیں یا زوم والی تصویریں چاہتے ہیں۔",
+   "reports_ur": [
+    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Shooting-to-the-top-with-a-new-form-factor-Samsung-Galaxy-Z-Fold8-review.1394389.0.html",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold-8",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-Z-Fold-8"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1828 x 2448, 120Hz",
+    "glass": "Not found",
+    "ip": "IP48 (under water, weak against dust)",
+    "camera_en": "Good: 81% in the lab camera test, but no zoom lens",
+    "camera_ur": "اچھا: لیب کیمرا ٹیسٹ میں 81%، مگر زوم لینس نہیں",
+    "battery_time_en": "15 h 14 min of web browsing (lab). Average",
+    "battery_time_ur": "ویب براؤزنگ پر 15 گھنٹے 14 منٹ (لیب)۔ درمیانی",
+    "heat_en": "Up to 51.1°C under full load (lab). Gets very hot",
+    "heat_ur": "زیادہ بوجھ پر 51.1 ڈگری تک (لیب)۔ بہت گرم ہوتا ہے",
+    "budget_en": "Extremely expensive. You pay for the folding screen",
+    "budget_ur": "بے حد مہنگا۔ قیمت فولڈ ہونے والی اسکرین کی ہے"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 699999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold-8",
+     "shop_price": 699999,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.637,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 4320,
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true
+    },
+    "notebookcheck": {
+     "storage_speed": "ufs4.0",
+     "charge_watts": 45,
+     "camera_review": 8.1,
+     "wifi_hours": 15.2,
+     "max_temp_c": 51.1,
+     "updates_until": 2033
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "infinix-gt-50-pro",
+   "name": "Infinix GT 50 Pro",
+   "brand": "Infinix",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "2 Android upgrades (WhatMobile)",
+   "battery": "6500 mAh",
+   "pros_en": [
+    "Fast gaming chip, fast storage and side game buttons",
+    "Smooth 144Hz AMOLED screen and wireless charging"
+   ],
+   "cons_en": [
+    "No memory card slot",
+    "Only 2 Android upgrades at this price"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You play heavy games.",
+   "avoid_en": "The camera or long updates matter most to you.",
+   "reports_en": [
+    "Price too high: 5 people on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "گیمنگ کے لیے تیز چپ، تیز اسٹوریج اور سائیڈ پر گیم بٹن",
+    "ہموار 144Hz AMOLED اسکرین اور وائرلیس چارجنگ"
+   ],
+   "cons_ur": [
+    "میموری کارڈ کی جگہ نہیں",
+    "اس قیمت میں صرف 2 اینڈرائیڈ اپ گریڈ"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ بھاری گیمز کھیلتے ہیں۔",
+   "avoid_ur": "آپ کے لیے کیمرا یا لمبی اپ ڈیٹس سب سے اہم ہیں۔",
+   "reports_ur": [
+    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/infinix/infinix-gt-50-pro",
+    "https://www.whatmobile.com.pk/Infinix_GT-50-Pro"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 144Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "50MP camera with OIS and a simple 8MP wide lens. No lab test found",
+    "camera_ur": "OIS کے ساتھ 50MP کیمرا اور سادہ 8MP وائیڈ لینس۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "6500 mAh battery. No lab test found",
+    "battery_time_ur": "6500 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Expensive, but shops sell it well below the list price",
+    "budget_ur": "مہنگا، مگر دکانوں پر لسٹ قیمت سے کافی کم ہے"
+   },
+   "variants": [
+    {
+     "size": "12GB + 256GB",
+     "list_price": 189999,
+     "list_source": "https://priceoye.pk/mobiles/infinix/infinix-gt-50-pro",
+     "shop_price": 157995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "storage_speed": "ufs4.1",
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 45,
+     "water_rating": 64,
+     "glass": "gorilla7i",
+     "screen_type": "amoled",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": true
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "nothing-phone-4a",
+   "name": "Nothing Phone (4a)",
+   "brand": "Nothing",
+   "net": "5G",
+   "bands5g": "Not found",
+   "updates": "3 Android upgrades, 6 years security",
+   "battery": "5080 mAh",
+   "pros_en": [
+    "Zoom lens and a bright 120Hz screen",
+    "6 years of security updates"
+   ],
+   "cons_en": [
+    "Gets hot under heavy load (lab)",
+    "No memory card slot"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want clean software and good photos.",
+   "avoid_en": "You play heavy games or want full water protection.",
+   "reports_en": [
+    "No owner reports found on WhatMobile yet"
+   ],
+   "pros_ur": [
+    "زوم لینس اور روشن 120Hz اسکرین",
+    "6 سال سیکیورٹی اپ ڈیٹس"
+   ],
+   "cons_ur": [
+    "زیادہ بوجھ پر گرم ہوتا ہے (لیب)",
+    "میموری کارڈ کی جگہ نہیں"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو صاف سافٹ ویئر اور اچھی تصویریں چاہییں۔",
+   "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا پانی سے پورا بچاؤ چاہتے ہیں۔",
+   "reports_ur": [
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+   ],
+   "sources": [
+    "https://www.notebookcheck.net/Bargain-potential-and-stylish-design-Nothing-Phone-4a-review.1294915.0.html",
+    "https://priceoye.pk/mobiles/nothing/nothing-phone-4a",
+    "https://www.whatmobile.com.pk/Nothing_Phone-4a"
+   ],
+   "quick": {
+    "screen": "AMOLED, 1.5K, 120Hz",
+    "glass": "Gorilla Glass 7i",
+    "ip": "IP64 (dust and splashes)",
+    "camera_en": "Good, with a zoom lens and a wide lens. Lab score 74%",
+    "camera_ur": "اچھا، زوم اور وائیڈ لینس کے ساتھ۔ لیب اسکور 74%",
+    "battery_time_en": "17 h 58 min of web browsing (lab). Good",
+    "battery_time_ur": "ویب براؤزنگ پر 17 گھنٹے 58 منٹ (لیب)۔ اچھی",
+    "heat_en": "Up to 49.9°C under full load (lab). Gets hot",
+    "heat_ur": "زیادہ بوجھ پر 49.9 ڈگری تک (لیب)۔ کافی گرم ہوتا ہے",
+    "budget_en": "Expensive. The Phone (3a) costs less",
+    "budget_ur": "مہنگا۔ Phone (3a) سستا ہے"
+   },
+   "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 183999,
+     "list_source": "https://priceoye.pk/mobiles/nothing/nothing-phone-4a",
+     "shop_price": 166995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.637,
+     "ois": true,
+     "ultrawide": true,
+     "video_lines": 2160,
+     "charge_watts": 50,
+     "water_rating": 64,
+     "screen_type": "amoled",
+     "zoom": true,
+     "memory_card": false,
+     "nfc": true
+    },
+    "notebookcheck": {
+     "storage_speed": "ufs3.1",
+     "glass": "gorilla7i",
+     "camera_review": 7.4,
+     "wifi_hours": 18.0,
+     "max_temp_c": 49.9,
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "galaxy-a07s",
+   "name": "Samsung Galaxy A07s",
+   "brand": "Samsung",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "6 Android upgrades, 6 years security",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Security updates until August 2032 (Samsung)",
+    "Takes a memory card"
+   ],
+   "cons_en": [
+    "Only 64GB storage and 4GB RAM",
+    "HD+ screen only"
+   ],
+   "issues_en": "No common issue found yet. The older Galaxy A07 has a touch freezing problem, so test the touch screen in the shop.",
+   "buy_en": "You want long updates at a low price.",
+   "avoid_en": "You play games or take many photos.",
+   "reports_en": [
+    "Same as the Galaxy A07: 2 reviewers on Samsung's site",
+    "No owner reports found on WhatMobile yet"
+   ],
+   "pros_ur": [
+    "اگست 2032 تک سیکیورٹی اپ ڈیٹس (سام سنگ)",
+    "میموری کارڈ لگتا ہے"
+   ],
+   "cons_ur": [
+    "صرف 64GB اسٹوریج اور 4GB ریم",
+    "اسکرین صرف HD+ ہے"
+   ],
+   "issues_ur": "ابھی کوئی عام مسئلہ نہیں ملا۔ پرانے Galaxy A07 میں ٹچ جام ہونے کا مسئلہ ہے، اس لیے دکان پر ٹچ اسکرین چیک کریں۔",
+   "buy_ur": "آپ کو کم قیمت میں لمبی اپ ڈیٹس چاہییں۔",
+   "avoid_ur": "آپ گیمز کھیلتے ہیں یا زیادہ تصویریں لیتے ہیں۔",
+   "reports_ur": [
+    "Galaxy A07 جیسا ہی ہے: سام سنگ کی ویب سائٹ پر 2 لوگ",
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
+   ],
+   "sources": [
+    "https://www.samsung.com/levant/smartphones/galaxy-a/galaxy-a07s-black-64gb-sm-a077fzkdmea/",
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07s",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-A07s"
+   ],
+   "quick": {
+    "screen": "PLS LCD (IPS type), HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "IP54 (light splashes)",
+    "camera_en": "Basic 50MP camera, no wide lens. No lab test found",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "5000 mAh battery. No lab test found",
+    "battery_time_ur": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Fair price, but it is almost the same as the Galaxy A07",
+    "budget_ur": "مناسب قیمت، مگر یہ تقریباً Galaxy A07 جیسا ہی ہے"
+   },
+   "variants": [
+    {
+     "size": "4GB + 64GB",
+     "list_price": 47999,
+     "list_source": "https://priceoye.pk/mobiles/samsung/samsung-galaxy-a07s",
+     "shop_price": 44995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "sensor_size": 0.362,
+     "charge_watts": 25,
+     "ois": false,
+     "ultrawide": false,
+     "screen_type": "lcd",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": false
+    },
+    "samsung.com": {
+     "video_lines": 1080,
+     "water_rating": 54,
+     "updates_until": 2032
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "itel-a100c",
+   "name": "itel A100C",
+   "brand": "itel",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "5000 mAh",
+   "pros_en": [
+    "Very low price",
+    "IP65 water protection and a memory card slot"
+   ],
+   "cons_en": [
+    "Slow phone, above all with 2GB RAM",
+    "Weak 8MP camera and very slow 10W charging"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You only need calls and WhatsApp.",
+   "avoid_en": "You use many apps or take photos.",
+   "reports_en": [
+    "Apps get stuck and it is slow: 1 owner on WhatMobile",
+    "Poor phone: 1 person on WhatMobile",
+    "Normal for this price: 1 person on WhatMobile"
+   ],
+   "pros_ur": [
+    "بہت کم قیمت",
+    "پانی سے بچاؤ (IP65) اور میموری کارڈ کی جگہ"
+   ],
+   "cons_ur": [
+    "سست فون، خاص طور پر 2GB ریم کے ساتھ",
+    "کمزور 8MP کیمرا اور بہت سست 10W چارجنگ"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو صرف کال اور واٹس ایپ چاہیے۔",
+   "avoid_ur": "آپ بہت سی ایپس چلاتے ہیں یا تصویریں لیتے ہیں۔",
+   "reports_ur": [
+    "ایپس اٹک جاتی ہیں اور فون سست ہے: واٹ موبائل پر 1 خریدار",
+    "خراب فون: واٹ موبائل پر 1 شخص",
+    "اس قیمت میں ٹھیک: واٹ موبائل پر 1 شخص"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/itel/itel-a100c",
+    "https://www.whatmobile.com.pk/itel_A100C"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 90Hz",
+    "glass": "Not found",
+    "ip": "IP65 (dust and water jets)",
+    "camera_en": "Very basic 8MP camera. No lab test found",
+    "camera_ur": "بہت بنیادی 8MP کیمرا۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "5000 mAh battery. No lab test found",
+    "battery_time_ur": "5000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "One of the cheapest phones here, but choose the 4GB size",
+    "budget_ur": "یہاں کے سب سے سستے فونز میں سے ایک، مگر 4GB والا سائز لیں"
+   },
+   "variants": [
+    {
+     "size": "2GB + 64GB",
+     "list_price": 26999,
+     "list_source": "https://priceoye.pk/mobiles/itel/itel-a100c",
+     "shop_price": 21495,
+     "stock": "in stock"
+    },
+    {
+     "size": "4GB + 64GB",
+     "list_price": 32999,
+     "list_source": "https://priceoye.pk/mobiles/itel/itel-a100c",
+     "shop_price": 28995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "charge_watts": 10,
+     "water_rating": 65,
+     "ois": false,
+     "ultrawide": false,
+     "screen_type": "lcd",
+     "zoom": false,
+     "memory_card": true,
+     "nfc": false
+    }
+   },
+   "checked": "2026-12-28"
+  },
+  {
+   "id": "itel-power-80",
+   "name": "itel Power 80",
+   "brand": "itel",
+   "net": "4G",
+   "bands5g": null,
+   "updates": "Not found",
+   "battery": "7000 mAh",
+   "pros_en": [
+    "Big 7000 mAh battery",
+    "Full water protection (IP68/IP69)"
+   ],
+   "cons_en": [
+    "No memory card slot and no NFC",
+    "Slow 18W charging and HD+ screen"
+   ],
+   "issues_en": "No common issue found. Very few owner reports so far.",
+   "buy_en": "You want a big battery and a strong body for a low price.",
+   "avoid_en": "You want a sharp screen or more storage later.",
+   "reports_en": [
+    "SIM tray broke and part of the touch screen failed in 2 days: 1 owner on WhatMobile",
+    "Price too high: 1 person on WhatMobile (opinions, not faults)"
+   ],
+   "pros_ur": [
+    "بڑی 7000 mAh بیٹری",
+    "پانی سے پورا بچاؤ (IP68/IP69)"
+   ],
+   "cons_ur": [
+    "میموری کارڈ کی جگہ اور NFC نہیں",
+    "سست 18W چارجنگ اور HD+ اسکرین"
+   ],
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
+   "buy_ur": "آپ کو کم قیمت میں بڑی بیٹری اور مضبوط فون چاہیے۔",
+   "avoid_ur": "آپ کو صاف اسکرین یا بعد میں زیادہ اسٹوریج چاہیے۔",
+   "reports_ur": [
+    "2 دن میں سم ٹرے ٹوٹ گئی اور ٹچ اسکرین کا ایک حصہ خراب ہو گیا: واٹ موبائل پر 1 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 1 شخص (رائے ہے، خرابی نہیں)"
+   ],
+   "sources": [
+    "https://priceoye.pk/mobiles/itel/itel-power-80",
+    "https://www.whatmobile.com.pk/itel_Power-80"
+   ],
+   "quick": {
+    "screen": "IPS LCD, HD+, 120Hz",
+    "glass": "Not found",
+    "ip": "IP68/IP69 (under water and strong jets)",
+    "camera_en": "Basic 50MP camera, no wide lens. No lab test found",
+    "camera_ur": "بنیادی 50MP کیمرا، وائیڈ لینس نہیں۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "battery_time_en": "7000 mAh battery. No lab test found",
+    "battery_time_ur": "7000 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
+    "heat_en": "No lab test found",
+    "heat_ur": "کوئی لیب ٹیسٹ نہیں ملا",
+    "budget_en": "Big battery and full water protection for the price",
+    "budget_ur": "قیمت کے لحاظ سے بڑی بیٹری اور پانی سے پورا بچاؤ"
+   },
+   "variants": [
+    {
+     "size": "6GB + 128GB",
+     "list_price": 49999,
+     "list_source": "https://priceoye.pk/mobiles/itel/itel-power-80",
+     "shop_price": 48995,
+     "stock": "in stock"
+    }
+   ],
+   "facts": {
+    "whatmobile": {
+     "charge_watts": 18,
+     "water_rating": 69,
+     "video_lines": 1080,
+     "ois": false,
+     "ultrawide": false,
+     "screen_type": "lcd",
+     "zoom": false,
+     "memory_card": false,
+     "nfc": false
+    }
+   },
+   "checked": "2026-12-28"
   }
  ]
 }

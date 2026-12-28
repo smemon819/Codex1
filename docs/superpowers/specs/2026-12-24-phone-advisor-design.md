@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked. On 2026-12-29 (Karachi time) 23 more phones were added, with the first 4 iPhones. They wait for the owner's check.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked. On 2026-12-29 (Karachi time) 23 more phones were added, with the first 4 iPhones. The owner marked them correct the same day, so 72 are checked. Then 6 more were added, with the first foldable. They wait for the owner's check. Where WhatMobile has no price for a size, the list price is the retail price on PriceOye's page: on 58 sizes with both prices, 49 were equal and 2 differed by Rs 1.
 
 ## Goal
 
@@ -102,7 +102,7 @@ No ads for gambling, dating, alcohol or interest-based loans. No promotion of in
 
 ## Testing
 
-- Scorer and checker: automatic tests for each rule above, using the 72 collected phones as data.
+- Scorer and checker: automatic tests for each rule above, using the 78 collected phones as data.
 - Finder: tests for empty results, one result, and the no-duplicates rule.
 - Pages: checked in both languages on a small phone screen with slow internet.
 - Before launch: 10 real people try the finder.
