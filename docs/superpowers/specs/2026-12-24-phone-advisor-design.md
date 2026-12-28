@@ -1,6 +1,6 @@
 # Phone advisor for Pakistan: version 1 design
 
-Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. They wait for the owner's check.
+Date: 2026-12-24. Status: the 10-phone test passed on 2026-12-24. The owner marked all 10 phones correct. The owner then marked 20 more phones correct, so all 30 are checked. On 2026-12-28 19 more phones were added. The owner marked them and the PTA wording correct the same day, so all 49 are checked.
 
 ## Goal
 
