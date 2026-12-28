@@ -81,4 +81,12 @@ final class ScorerTest extends TestCase
     {
         self::assertSame([], Scorer::scoreAll([], 2026));
     }
+
+    public function testNewestStorageCountsLikeTheFastestKnownOne(): void
+    {
+        [$new, $old] = self::score(['storage_speed' => 'ufs4.1'], ['storage_speed' => 'ufs4.0']);
+        self::assertSame($old['performance'], $new['performance']);
+        [$fast, $slow] = self::score(['storage_speed' => 'ufs4.1'], ['storage_speed' => 'ufs2.2']);
+        self::assertGreaterThan($slow['performance'], $fast['performance']);
+    }
 }
