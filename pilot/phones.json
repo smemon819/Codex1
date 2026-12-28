@@ -6295,7 +6295,8 @@
     "notebookcheck": {
      "wifi_hours": 24.2,
      "max_temp_c": 41.2,
-     "battery_mah": 3988
+     "battery_mah": 3988,
+     "charge_watts": 40
     }
    },
    "checked": "2026-12-28",

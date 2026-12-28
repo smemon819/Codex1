@@ -82,6 +82,15 @@ final class ScorerTest extends TestCase
         self::assertSame([], Scorer::scoreAll([], 2026));
     }
 
+    public function testLabTimeReplacesBatterySize(): void
+    {
+        [$small, $big] = self::score(['battery_mah' => 4000, 'wifi_hours' => 20, 'charge_watts' => 45], ['battery_mah' => 8000, 'wifi_hours' => 20, 'charge_watts' => 45]);
+        self::assertSame($big['battery'], $small['battery']);
+        self::assertSame(6.5, $small['battery'], 'the average of lab time (8.6) and charging (4.4)');
+        [$small, $big] = self::score(['battery_mah' => 4000, 'wifi_hours' => null], ['battery_mah' => 8000, 'wifi_hours' => null]);
+        self::assertGreaterThan($small['battery'], $big['battery'], 'without a lab time the size still counts');
+    }
+
     public function testNewestStorageCountsLikeTheFastestKnownOne(): void
     {
         [$new, $old] = self::score(['storage_speed' => 'ufs4.1'], ['storage_speed' => 'ufs4.0']);

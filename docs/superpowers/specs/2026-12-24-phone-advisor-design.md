@@ -59,7 +59,7 @@ Each score is 0 to 10. Value is worked out against the phones people can buy now
 |---|---|
 | Camera | Main sensor size, optical stabilisation, ultra-wide lens, video quality, independent review result |
 | Performance | Chip benchmark, RAM, storage type |
-| Battery | Capacity, charging speed, lab battery hours |
+| Battery | Charging speed and lab battery hours. Capacity counts only when there is no lab time (owner's decision, 2026-12-29) |
 | Heat | Highest surface temperature in the lab load test |
 | Durability | Screen glass type, water and dust rating |
 | Longevity | Years of updates left, common issues |

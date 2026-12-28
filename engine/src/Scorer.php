@@ -36,14 +36,20 @@ final class Scorer
             $seen = $total = 0;
             foreach (self::SCALES as $score => $scales) {
                 $sum = 0.0;
+                $counted = count($scales);
                 foreach ($scales as $input => [$zero, $ten]) {
                     $total++;
                     $value = self::number($phone, $input, $year);
                     $seen += $value === null ? 0 : 1;
+                    // A lab time already shows what the battery size gives in real use.
+                    if ($input === 'battery_mah' && $phone->get('wifi_hours') !== null) {
+                        $counted--;
+                        continue;
+                    }
                     // An unknown input counts as average, so a gap can neither win nor lose.
                     $sum += $value === null ? self::NEUTRAL : max(0.0, min(10.0, ($value - $zero) / ($ten - $zero) * 10));
                 }
-                $row[$score] = $sum / count($scales);
+                $row[$score] = $sum / $counted;
             }
             if ($phone->hasActiveIssue()) {
                 $row['longevity'] = max(0.0, $row['longevity'] - self::ISSUE_PENALTY);
