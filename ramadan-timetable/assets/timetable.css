@@ -1,0 +1,73 @@
+.rt-app {
+	--rt-navy: #0d1b2a;
+	--rt-gold: #c9a84c;
+	--rt-tint: #f7f2e2;
+	--rt-line: #d5d9de;
+	color: var(--rt-navy);
+	max-width: 960px;
+	margin-inline: auto;
+	line-height: 1.5;
+}
+.rt-app *, .rt-app *::before { box-sizing: border-box; }
+.rt-app [hidden] { display: none !important; }
+.rt-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+.rt-field { position: relative; min-width: 0; }
+.rt-field--wide { grid-column: 1 / -1; }
+.rt-field label { display: block; margin-bottom: 4px; font-weight: 600; font-size: 15px; }
+.rt-app .rt-field input, .rt-app .rt-field select, .rt-app .rt-field textarea {
+	width: 100%; min-height: 46px; padding: 9px 12px; font: inherit; font-size: 16px;
+	color: var(--rt-navy); background: #fff; border: 1px solid #75808c; border-radius: 6px;
+}
+.rt-app :is(input, select, textarea, button, summary, a, .rt-scroll):focus-visible { outline: 3px solid var(--rt-gold); outline-offset: 2px; }
+.rt-app .rt-list {
+	position: absolute; z-index: 20; inset-inline: 0; top: 100%; margin: 4px 0 0; padding: 4px; list-style: none;
+	background: #fff; border: 1px solid #75808c; border-radius: 6px; box-shadow: 0 8px 24px rgb(13 27 42 / 18%);
+}
+.rt-list li { padding: 10px; border-radius: 4px; cursor: pointer; }
+.rt-list li:hover, .rt-list li[aria-selected="true"] { background: var(--rt-tint); }
+.rt-masjid { margin-top: 16px; }
+.rt-masjid summary { padding: 8px 0; font-weight: 600; cursor: pointer; }
+.rt-app p { margin: 0 0 8px; }
+.rt-app .rt-status { min-height: 24px; margin: 12px 0; }
+.rt-app .rt-small { font-size: 14px; color: #3d4a58; }
+.rt-small a { color: inherit; text-decoration: underline; }
+.rt-warning { padding: 10px 14px; color: #7a1212; background: #fdeeee; border: 1px solid #b42323; border-radius: 6px; }
+.rt-head { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+.rt-sheet-logo { width: auto; max-width: 140px; height: auto; max-height: 72px; object-fit: contain; }
+.rt-app .rt-sheet-name { margin: 0; font-weight: 700; font-size: 20px; }
+.rt-app .rt-title { margin: 0; color: var(--rt-navy); font-size: 26px; line-height: 1.25; }
+.rt-app .rt-sub { margin: 4px 0 0; font-size: 14px; }
+.rt-app .rt-sheet-notes { margin: 12px 0; font-weight: 600; white-space: pre-line; }
+.rt-scroll { overflow-x: auto; margin-bottom: 12px; }
+.rt-app .rt-table { width: 100%; margin: 0; border-collapse: collapse; font-size: 16px; font-variant-numeric: tabular-nums; }
+.rt-app .rt-table :is(th, td) { padding: 7px 8px; text-align: center; white-space: nowrap; background: none; border: 1px solid var(--rt-line); }
+.rt-app .rt-table thead th { color: #fff; background: var(--rt-navy); white-space: normal; vertical-align: bottom; }
+.rt-app .rt-table tbody .rt-key { font-weight: 700; background: var(--rt-tint); }
+.rt-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+.rt-app .rt-actions button {
+	min-height: 46px; padding: 10px 20px; font: inherit; font-weight: 600; cursor: pointer;
+	color: #fff; background: var(--rt-navy); border: 2px solid var(--rt-navy); border-radius: 6px;
+}
+.rt-app .rt-actions .rt-copy { color: var(--rt-navy); background: #fff; }
+.rt-print-root { display: none; }
+
+@media (max-width: 600px) {
+	.rt-app .rt-title { font-size: 21px; }
+	.rt-app .rt-table { font-size: 14px; }
+	.rt-app .rt-table :is(th, td) { padding: 7px 5px; }
+	.rt-app .rt-table tbody th { position: sticky; left: 0; background: #fff; }
+}
+
+@media print {
+	@page { margin: 10mm; }
+	body.rt-printing > *:not(.rt-print-root) { display: none !important; }
+	body.rt-printing > .rt-print-root { display: block; max-width: none; margin: 0; line-height: 1.25; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+	.rt-print-root .rt-title { font-size: 19px; }
+	.rt-print-root .rt-sheet-name { font-size: 17px; }
+	.rt-print-root .rt-table { font-size: 12px; }
+	.rt-print-root .rt-table :is(th, td) { padding: 3px 5px; }
+	.rt-print-root :is(.rt-small, .rt-sub) { font-size: 10px; }
+	.rt-print-root .rt-warning { padding: 5px 8px; font-size: 11px; }
+	.rt-print-root .rt-sheet-notes { margin: 6px 0; font-size: 12px; }
+	.rt-print-root .rt-scroll { overflow: visible; margin-bottom: 6px; }
+}
