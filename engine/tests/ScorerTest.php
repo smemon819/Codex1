@@ -97,7 +97,7 @@ final class ScorerTest extends TestCase
         [$weak, $good, $bare, $untested] = self::score($specs + ['camera_review' => 6.0], $specs + ['camera_review' => 8.0], ['camera_review' => 8.0], $specs);
         self::assertSame([8.0, 9.0], [$weak['camera'], $good['camera']]);
         self::assertSame(6.5, $bare['camera'], 'half the lab result and half average for the unknown specs');
-        self::assertSame(9.0, $untested['camera'], 'without a lab test all five inputs count the same, as before');
+        self::assertSame(7.5, $untested['camera'], 'a missing lab result counts as average, so an untested phone cannot beat a tested one by its specs alone');
     }
 
     public function testNewestStorageCountsLikeTheFastestKnownOne(): void

@@ -37,8 +37,8 @@ final class Scorer
             foreach (self::SCALES as $score => $scales) {
                 $sum = 0.0;
                 $counted = count($scales);
-                // A lab camera result counts as much as all the camera specs together.
-                $labWeight = $score === 'camera' && $phone->get('camera_review') !== null ? count($scales) - 1 : 1;
+                // The lab camera result counts as much as all the camera specs together. A missing one counts as average.
+                $labWeight = $score === 'camera' ? count($scales) - 1 : 1;
                 $counted += $labWeight - 1;
                 foreach ($scales as $input => [$zero, $ten]) {
                     $total++;
