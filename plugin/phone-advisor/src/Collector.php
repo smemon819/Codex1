@@ -154,7 +154,7 @@ final class Collector
     /** Reads one page and sends what it says to the checker. */
     private function read(array $page, bool $dryRun): string
     {
-        $found = ShopPage::read($page['shop'], $this->fetcher->get($page['url']), count($page['sizes']) === 1 ? $page['sizes'][0] : null);
+        $found = ShopPage::read($page['shop'], $this->fetcher->get($page['url']), array_values($page['sizes']));
         $missing = array_diff($page['sizes'], array_keys($found));
         if ($missing) {
             throw new \UnexpectedValueException(implode(', ', $missing) . ' is not on the page any more');

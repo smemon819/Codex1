@@ -45,7 +45,7 @@ final class ShopPageTest extends TestCase
     public function testAdvanceWithoutASizeUsesTheOneWeKnow(): void
     {
         $page = Pages::woo([[['attribute_pa_color' => 'black'], 47999, true]]);
-        self::assertSame(47999, ShopPage::read('advance', $page, '6GB + 128GB')['6GB + 128GB']['price']);
+        self::assertSame(47999, ShopPage::read('advance', $page, ['6GB + 128GB'])['6GB + 128GB']['price']);
         $this->expectException(\UnexpectedValueException::class);
         ShopPage::read('advance', $page);
     }
@@ -92,5 +92,35 @@ final class ShopPageTest extends TestCase
             $cases["$shop robot check"] = [$shop, '<title>Just a moment...</title>'];
         }
         return $cases;
+    }
+
+    /** Shops never write the RAM of an iPhone, so the size comes from the sizes we already know. */
+    public function testStorageAloneIsMatchedToTheKnownSize(): void
+    {
+        $known = ['8GB + 256GB', '8GB + 1024GB'];
+        $same = fn (array $prices, array $found) => self::assertSame($prices, array_map(fn (array $o) => $o['price'], $found));
+        $same(['8GB + 256GB' => 380645, '8GB + 1024GB' => 520000], ShopPage::read('priceoye', Pages::priceoye(['black' => ['256gb' => ['380,645', 'In Stock', 2], '512gb' => ['450,000', 'In Stock', 1], '1tb' => ['520,000', 'In Stock', 1]]]), $known));
+        $woo = Pages::woo([[['attribute_pa_storage' => '256gb', 'attribute_pa_color' => 'black'], 370000, true], [['attribute_pa_storage' => '512gb', 'attribute_pa_color' => 'black'], 360000, true]]);
+        $same(['8GB + 256GB' => 370000], ShopPage::read('techroid', $woo, ['8GB + 256GB']));
+        $same(['8GB + 256GB' => 375000], ShopPage::read('mega', Pages::mega('Apple-iPhone-17-256GB-PTA-Approved', 375000), $known));
+        $same(['8GB + 256GB' => 389999], ShopPage::read('shophive', Pages::shophive('Apple iPhone 17 256GB', '389999'), $known));
+    }
+
+    #[\PHPUnit\Framework\Attributes\DataProvider('unclearStorage')]
+    public function testUnclearStorageIsRefused(string $shop, string $page, array $known): void
+    {
+        $this->expectException(\UnexpectedValueException::class);
+        ShopPage::read($shop, $page, $known);
+    }
+
+    public static function unclearStorage(): array
+    {
+        $oye = Pages::priceoye(['black' => ['256gb' => ['380,645', 'In Stock', 2]]]);
+        return [
+            'nothing known' => ['priceoye', $oye, []],
+            'two sizes fit' => ['priceoye', $oye, ['8GB + 256GB', '12GB + 256GB']],
+            'other storage at Mega' => ['mega', Pages::mega('Apple-iPhone-17-512GB', 375000), ['8GB + 256GB']],
+            'other storage at Shophive' => ['shophive', Pages::shophive('Apple iPhone 17 512GB', '389999'), ['8GB + 256GB']],
+        ];
     }
 }
