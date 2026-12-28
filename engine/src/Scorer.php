@@ -37,6 +37,9 @@ final class Scorer
             foreach (self::SCALES as $score => $scales) {
                 $sum = 0.0;
                 $counted = count($scales);
+                // A lab camera result counts as much as all the camera specs together.
+                $labWeight = $score === 'camera' && $phone->get('camera_review') !== null ? count($scales) - 1 : 1;
+                $counted += $labWeight - 1;
                 foreach ($scales as $input => [$zero, $ten]) {
                     $total++;
                     $value = self::number($phone, $input, $year);
@@ -47,7 +50,8 @@ final class Scorer
                         continue;
                     }
                     // An unknown input counts as average, so a gap can neither win nor lose.
-                    $sum += $value === null ? self::NEUTRAL : max(0.0, min(10.0, ($value - $zero) / ($ten - $zero) * 10));
+                    $weight = $input === 'camera_review' ? $labWeight : 1;
+                    $sum += $weight * ($value === null ? self::NEUTRAL : max(0.0, min(10.0, ($value - $zero) / ($ten - $zero) * 10)));
                 }
                 $row[$score] = $sum / $counted;
             }

@@ -91,6 +91,15 @@ final class ScorerTest extends TestCase
         self::assertGreaterThan($small['battery'], $big['battery'], 'without a lab time the size still counts');
     }
 
+    public function testLabResultIsHalfOfTheCameraScore(): void
+    {
+        $specs = ['sensor_size' => 0.77, 'ois' => true, 'ultrawide' => true, 'video_lines' => 2160];
+        [$weak, $good, $bare, $untested] = self::score($specs + ['camera_review' => 6.0], $specs + ['camera_review' => 8.0], ['camera_review' => 8.0], $specs);
+        self::assertSame([8.0, 9.0], [$weak['camera'], $good['camera']]);
+        self::assertSame(6.5, $bare['camera'], 'half the lab result and half average for the unknown specs');
+        self::assertSame(9.0, $untested['camera'], 'without a lab test all five inputs count the same, as before');
+    }
+
     public function testNewestStorageCountsLikeTheFastestKnownOne(): void
     {
         [$new, $old] = self::score(['storage_speed' => 'ufs4.1'], ['storage_speed' => 'ufs4.0']);
