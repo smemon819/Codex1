@@ -5907,14 +5907,24 @@
      "list_price": 44999,
      "list_source": "https://www.whatmobile.com.pk/Realme_C100i",
      "shop_price": 39995,
-     "stock": "in stock"
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
+    },
+    {
+     "size": "4GB + 128GB",
+     "list_price": 55999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_C100i-128GB",
+     "shop_price": 47995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     },
     {
      "size": "6GB + 128GB",
      "list_price": 69999,
      "list_source": "https://www.whatmobile.com.pk/Realme_C100i-6GB",
-     "shop_price": 55495,
-     "stock": "in stock"
+     "shop_price": 55995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -6276,7 +6286,8 @@
      "list_price": 519499,
      "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro",
      "shop_price": 430395,
-     "stock": "out of stock"
+     "stock": "out of stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -6367,7 +6378,8 @@
      "list_price": 564999,
      "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-17-Pro-Max",
      "shop_price": 499995,
-     "stock": "in stock"
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -6455,7 +6467,8 @@
      "list_price": 539999,
      "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro",
      "shop_price": 532875,
-     "stock": "in stock"
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -6534,7 +6547,8 @@
      "list_price": 569999,
      "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-18-Pro-Max",
      "shop_price": 542545,
-     "stock": "out of stock"
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -6574,11 +6588,11 @@
     "Gets very hot under heavy load (lab)",
     "No zoom lens and no memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a phone and a small tablet in one, and the price is fine.",
    "avoid_en": "You work in dusty places or want zoom photos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "کھل کر 7.6 انچ کی بڑی اسکرین بنتا ہے",
@@ -6588,11 +6602,11 @@
     "زیادہ بوجھ پر بہت گرم ہوتا ہے (لیب)",
     "زوم لینس اور میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو ایک ہی چیز میں فون اور چھوٹا ٹیبلٹ چاہیے اور قیمت مسئلہ نہیں۔",
    "avoid_ur": "آپ گرد والی جگہ پر کام کرتے ہیں یا زوم والی تصویریں چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Shooting-to-the-top-with-a-new-form-factor-Samsung-Galaxy-Z-Fold8-review.1394389.0.html",
@@ -7065,7 +7079,7 @@
    "brand": "Samsung",
    "net": "5G",
    "bands5g": "Not found",
-   "updates": "Not found",
+   "updates": "7 Android upgrades (WhatMobile)",
    "battery": "5000 mAh",
    "pros_en": [
     "Opens to a very big 8 inch screen, but is thin and light",
@@ -7075,11 +7089,11 @@
     "Slows down and gets very hot under heavy load (lab)",
     "No pen support and no memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want the biggest folding screen and price is no problem.",
    "avoid_en": "You work in dusty places or play heavy games for long.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "کھل کر 8 انچ کی بہت بڑی اسکرین بنتا ہے، پھر بھی پتلا اور ہلکا ہے",
@@ -7089,15 +7103,16 @@
     "زیادہ بوجھ پر سست اور بہت گرم ہو جاتا ہے (لیب)",
     "پین کی سہولت اور میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو سب سے بڑی فولڈ ہونے والی اسکرین چاہیے اور قیمت مسئلہ نہیں۔",
    "avoid_ur": "آپ گرد والی جگہ پر کام کرتے ہیں یا دیر تک بھاری گیمز کھیلتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/The-thinnest-Samsung-smartphone-ever-takes-on-the-iPhone-Ultra-Galaxy-Z-Fold-8-Ultra-Review.1390192.0.html",
-    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra"
+    "https://priceoye.pk/mobiles/samsung/samsung-galaxy-z-fold8-uitra",
+    "https://www.whatmobile.com.pk/Samsung_Galaxy-Z-Fold-8-Ultra"
    ],
    "quick": {
     "screen": "AMOLED, 2256 x 2504",
@@ -7138,7 +7153,8 @@
      "storage_speed": "ufs4.0"
     }
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   },
   {
    "id": "poco-m8-pro",
@@ -7156,11 +7172,11 @@
     "Ads and extra apps in the software",
     "No memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want long battery life and a strong phone.",
    "avoid_en": "You want a zoom lens or a memory card.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "بہترین بیٹری اور فون ٹھنڈا رہتا ہے (لیب)",
@@ -7170,11 +7186,11 @@
     "سافٹ ویئر میں اشتہار اور فالتو ایپس",
     "میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو لمبی بیٹری اور مضبوط فون چاہیے۔",
    "avoid_ur": "آپ کو زوم لینس یا میموری کارڈ چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/This-mid-range-smartphone-often-makes-Samsung-Co-look-old-Xiaomi-Poco-M8-Pro-5G-review.1227137.0.html",
@@ -7240,11 +7256,11 @@
     "Weak camera with no wide lens",
     "Ads in the software, and a memory card takes the second SIM place"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a good screen and a light phone with updates.",
    "avoid_en": "The camera or heavy games matter most to you.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "روشن 120Hz اسکرین اور بہت اچھی بیٹری (لیب)",
@@ -7254,11 +7270,11 @@
     "کمزور کیمرا، وائیڈ لینس نہیں",
     "سافٹ ویئر میں اشتہار، اور میموری کارڈ دوسری سم کی جگہ لیتا ہے"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو اچھی اسکرین اور اپ ڈیٹس والا ہلکا فون چاہیے۔",
    "avoid_ur": "آپ کے لیے کیمرا یا بھاری گیمز سب سے اہم ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Battery-and-display-are-better-but-the-Samsung-Galaxy-A36-remains-our-favorite-Xiaomi-Poco-M8-5G-review.1230385.0.html",
@@ -7322,11 +7338,11 @@
     "Slow chip for the price",
     "No memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a bright screen, good battery and clean software.",
    "avoid_en": "You play heavy games.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "بہت روشن اور صاف اسکرین (لیب)",
@@ -7336,15 +7352,16 @@
     "قیمت کے لحاظ سے سست چپ",
     "میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو روشن اسکرین، اچھی بیٹری اور صاف سافٹ ویئر چاہیے۔",
    "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Motorola-Moto-G77-Smartphone-Review-The-brightest-mid-range-AMOLED-phone-is-elegant-and-slim.1239294.0.html",
-    "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77"
+    "https://priceoye.pk/mobiles/motorola/motorola-moto-g-77",
+    "https://www.whatmobile.com.pk/Motorola_Moto-G77"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
@@ -7383,9 +7400,13 @@
      "water_rating": 64,
      "glass": "gorilla7i",
      "updates_until": 2030
+    },
+    "whatmobile": {
+     "ois": true
     }
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   },
   {
    "id": "galaxy-a17-5g",
@@ -7403,11 +7424,11 @@
     "Short battery time (lab)",
     "Slow chip for the price"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a Samsung with 5G and long updates.",
    "avoid_en": "You need long battery life or play games.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports yet: the WhatMobile page is about the 4G model"
    ],
    "pros_ur": [
     "2031 تک سیکیورٹی اپ ڈیٹس",
@@ -7417,11 +7438,11 @@
     "بیٹری کم چلتی ہے (لیب)",
     "قیمت کے لحاظ سے سست چپ"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو 5G اور لمبی اپ ڈیٹس والا سام سنگ چاہیے۔",
    "avoid_ur": "آپ کو لمبی بیٹری چاہیے یا آپ گیمز کھیلتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "ابھی خریداروں کی رائے نہیں: واٹ موبائل کا صفحہ 4G ماڈل کے بارے میں ہے"
    ],
    "sources": [
     "https://www.notebookcheck.net/Can-you-go-wrong-with-updates-until-2031-at-a-low-price-Samsung-Galaxy-A17-5G-smartphone-review.1123889.0.html",
@@ -7485,11 +7506,12 @@
     "Gets hot and slows down under heavy load (lab)",
     "No memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a zoom camera, long battery and lots of storage.",
    "avoid_en": "You play heavy games for long.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good value for the price: 1 person on WhatMobile",
+    "No memory card slot: 1 person on WhatMobile"
    ],
    "pros_ur": [
     "اصلی زوم کے ساتھ بہت اچھے کیمرے",
@@ -7499,15 +7521,17 @@
     "زیادہ بوجھ پر گرم اور سست ہو جاتا ہے (لیب)",
     "میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو زوم کیمرا، لمبی بیٹری اور زیادہ اسٹوریج چاہیے۔",
    "avoid_ur": "آپ دیر تک بھاری گیمز کھیلتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت کے لحاظ سے اچھا فون: واٹ موبائل پر 1 شخص",
+    "میموری کارڈ کی جگہ نہیں: واٹ موبائل پر 1 شخص"
    ],
    "sources": [
     "https://www.notebookcheck.net/Slim-phone-with-powerful-cameras-and-long-battery-life-but-one-major-drawback-Motorola-Edge-70-Pro-smartphone-review.1342446.0.html",
-    "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro"
+    "https://priceoye.pk/mobiles/motorola/motorola-edge-70-pro",
+    "https://www.whatmobile.com.pk/Motorola_Edge-70-Pro"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
@@ -7548,9 +7572,13 @@
      "water_rating": 69,
      "glass": "gorilla7i",
      "updates_until": 2031
+    },
+    "whatmobile": {
+     "sensor_size": 0.641
     }
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   },
   {
    "id": "nothing-phone-3a-pro",
@@ -7651,11 +7679,11 @@
     "HD+ screen that is not very bright",
     "Slow chip and slow 20W charging"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a simple 5G phone with enough RAM.",
    "avoid_en": "You want a sharp screen or long updates.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "8GB ریم کے ساتھ 5G اور میموری کارڈ کی جگہ",
@@ -7665,16 +7693,17 @@
     "HD+ اسکرین جو زیادہ روشن نہیں",
     "سست چپ اور سست 20W چارجنگ"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو مناسب ریم والا سادہ 5G فون چاہیے۔",
    "avoid_ur": "آپ کو صاف اسکرین یا لمبی اپ ڈیٹس چاہییں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Disappointment-at-full-price-but-worth-it-as-a-bargain-Motorola-Moto-G47-Smartphone-Review.1361348.0.html",
     "https://priceoye.pk/mobiles/motorola/motorola-moto-g47-5g",
-    "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power"
+    "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
+    "https://www.whatmobile.com.pk/Motorola_Moto-G47"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
@@ -7712,6 +7741,10 @@
      "max_temp_c": 42.8,
      "water_rating": 64,
      "glass": "gorilla7i"
+    },
+    "whatmobile": {
+     "storage_speed": "ufs2.2",
+     "ois": false
     }
    },
    "checked": "2026-12-28",
@@ -7719,7 +7752,8 @@
     "value": 1,
     "source": "https://www.clair.pk/collections/motorola-moto-g37-g47-g37-power",
     "checked": "2026-12-28"
-   }
+   },
+   "specs_from": "notebookcheck"
   },
   {
    "id": "razr-60-ultra",
@@ -7737,11 +7771,11 @@
     "Gets extremely hot under heavy load: 60.8°C (lab)",
     "Updates only until 2029, and no memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a small folding phone that is also fast.",
    "avoid_en": "You play heavy games, or work in dusty places.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "فولڈ ہو کر چھوٹا ہو جاتا ہے اور باہر 4 انچ کی بڑی اسکرین ہے",
@@ -7751,15 +7785,16 @@
     "زیادہ بوجھ پر بے حد گرم: 60.8 ڈگری (لیب)",
     "اپ ڈیٹس صرف 2029 تک، اور میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو چھوٹا فولڈ ہونے والا فون چاہیے جو تیز بھی ہو۔",
    "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا گرد والی جگہ پر کام کرتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/The-best-flip-smartphone-thanks-to-retro-charm-and-a-large-battery-Motorola-Razr-Ultra-review.1025520.0.html",
-    "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra"
+    "https://priceoye.pk/mobiles/motorola/motorola-razr-60-ultra",
+    "https://www.whatmobile.com.pk/Motorola_Razr-60-Ultra"
    ],
    "quick": {
     "screen": "AMOLED, 1224 x 2992, 165Hz",
@@ -7798,9 +7833,13 @@
      "ois": true,
      "storage_speed": "ufs4.0",
      "updates_until": 2029
+    },
+    "whatmobile": {
+     "sensor_size": 0.641
     }
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   },
   {
    "id": "cmf-phone-1",
@@ -7899,11 +7938,12 @@
     "Very high price for its chip",
     "No wireless charging and no memory card slot"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a small phone with a zoom camera and long battery.",
    "avoid_en": "You want the best speed for your money.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good features and cameras: 1 owner on WhatMobile",
+    "Price too high: 4 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "چھوٹا اور ہلکا، بہترین بیٹری کے ساتھ (لیب)",
@@ -7913,15 +7953,17 @@
     "چپ کے لحاظ سے بہت زیادہ قیمت",
     "وائرلیس چارجنگ اور میموری کارڈ کی جگہ نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو زوم کیمرے اور لمبی بیٹری والا چھوٹا فون چاہیے۔",
    "avoid_ur": "آپ کو پیسوں کے بدلے سب سے زیادہ رفتار چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھی خوبیاں اور کیمرے: واٹ موبائل پر 1 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 4 لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.notebookcheck.net/Polished-looks-powerhouse-battery-a-few-trade-offs-Oppo-Reno15-Pro-5G-review.1259708.0.html",
-    "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro"
+    "https://priceoye.pk/mobiles/oppo/oppo-reno-15-pro",
+    "https://www.whatmobile.com.pk/Oppo_Reno-15-Pro"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
@@ -7962,9 +8004,13 @@
      "water_rating": 68,
      "glass": "gorilla7i",
      "updates_until": 2032
+    },
+    "whatmobile": {
+     "sensor_size": 0.641
     }
    },
-   "checked": "2026-12-28"
+   "checked": "2026-12-28",
+   "specs_from": "notebookcheck"
   },
   {
    "id": "redmi-note-14-pro",
@@ -7982,11 +8028,11 @@
     "No 5G, and a slow chip for games",
     "Older phone: security updates end around 2029"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a good camera for less money and do not need 5G.",
    "avoid_en": "You play heavy games or want 5G.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "OIS کے ساتھ اچھا کیمرا اور مضبوط شیشہ",
@@ -7996,11 +8042,11 @@
     "5G نہیں، اور گیمز کے لیے سست چپ",
     "پرانا فون: سیکیورٹی اپ ڈیٹس تقریباً 2029 میں ختم"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کم پیسوں میں اچھا کیمرا چاہیے اور 5G کی ضرورت نہیں۔",
    "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا 5G چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Xiaomi-Redmi-Note-14-Pro-LTE-smartphone-review-Is-this-already-a-Pro.966090.0.html",
@@ -8075,11 +8121,12 @@
     "No memory card slot",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want the biggest battery and a tough phone.",
    "avoid_en": "You need a memory card or a strong wide camera.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good phone, or a good battery: 2 people on WhatMobile",
+    "Price too high: 3 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "پتلی باڈی میں بہت بڑی 11000 mAh بیٹری",
@@ -8089,11 +8136,12 @@
     "میموری کارڈ کی جگہ نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو سب سے بڑی بیٹری اور مضبوط فون چاہیے۔",
    "avoid_ur": "آپ کو میموری کارڈ یا اچھا وائیڈ کیمرا چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھا فون یا اچھی بیٹری: واٹ موبائل پر 2 لوگ",
+    "قیمت زیادہ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.shophive.com/honor-x9e-pro-5g-8gb-256gb/",
@@ -8103,7 +8151,7 @@
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
-    "glass": "Not found",
+    "glass": "Gorilla Glass Victus 2",
     "ip": "IP68/IP69 (under water and strong jets)",
     "camera_en": "108MP main camera with OIS and 4K video, and a small 5MP wide lens",
     "camera_ur": "OIS اور 4K ویڈیو کے ساتھ 108MP مین کیمرا، اور چھوٹا 5MP وائیڈ لینس",
@@ -8118,7 +8166,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 154999,
-     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-Pro"
+     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-Pro",
+     "shop_price": 147495,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8134,6 +8185,10 @@
     },
     "propakistani": {
      "memory_card": false
+    },
+    "whatmobile": {
+     "glass": "victus2",
+     "zoom": false
     }
    },
    "checked": "2026-12-28",
@@ -8152,28 +8207,28 @@
     "Strong protection from water and drops"
    ],
    "cons_en": [
-    "Camera details not confirmed",
+    "No memory card slot, and the wide lens is only 5MP",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a tough 5G phone with a big battery.",
    "avoid_en": "The camera matters most to you.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "بڑی بیٹری اور تیز 80W چارجنگ",
     "پانی اور گرنے سے مضبوط بچاؤ"
    ],
    "cons_ur": [
-    "کیمرے کی تفصیل کی تصدیق نہیں ہوئی",
+    "میموری کارڈ کی جگہ نہیں، اور وائیڈ لینس صرف 5MP ہے",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو بڑی بیٹری والا مضبوط 5G فون چاہیے۔",
    "avoid_ur": "آپ کے لیے کیمرا سب سے اہم ہے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.shophive.com/honor-x9e-s-5g-8gb-256gb/",
@@ -8182,10 +8237,10 @@
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 120Hz",
-    "glass": "Not found",
+    "glass": "Aluminosilicate glass",
     "ip": "IP68/IP69 (under water and strong jets)",
-    "camera_en": "Not confirmed: the shop page gives both 50MP and 108MP for the main camera",
-    "camera_ur": "تصدیق نہیں ہوئی: دکان کے صفحے پر مین کیمرا 50MP بھی لکھا ہے اور 108MP بھی",
+    "camera_en": "50MP main camera with OIS and 4K video, and a small 5MP wide lens",
+    "camera_ur": "OIS اور 4K ویڈیو کے ساتھ 50MP مین کیمرا، اور چھوٹا 5MP وائیڈ لینس",
     "battery_time_en": "8560 mAh battery. No lab test found",
     "battery_time_ur": "8560 mAh بیٹری۔ کوئی لیب ٹیسٹ نہیں ملا",
     "heat_en": "No lab test found",
@@ -8197,7 +8252,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 134999,
-     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-s"
+     "list_source": "https://www.whatmobile.com.pk/Honor_X9e-s",
+     "shop_price": 128995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8206,6 +8264,13 @@
      "charge_watts": 80,
      "water_rating": 69,
      "nfc": true
+    },
+    "whatmobile": {
+     "ois": true,
+     "ultrawide": true,
+     "zoom": false,
+     "video_lines": 2160,
+     "memory_card": false
     }
    },
    "checked": "2026-12-28",
@@ -8227,11 +8292,12 @@
     "No 5G and no wide camera",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want big battery, fast charging and water protection.",
    "avoid_en": "You want 5G at this price.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good phone, no problem in use: 3 owners on WhatMobile",
+    "Price too high: 5 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "7000 mAh بیٹری اور تیز 80W چارجنگ",
@@ -8241,11 +8307,12 @@
     "5G نہیں اور وائیڈ کیمرا نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو بڑی بیٹری، تیز چارجنگ اور پانی سے بچاؤ چاہیے۔",
    "avoid_ur": "آپ اس قیمت میں 5G چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھا فون، استعمال میں کوئی مسئلہ نہیں: واٹ موبائل پر 3 خریدار",
+    "قیمت زیادہ: واٹ موبائل پر 5 لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.shophive.com/oppo-a6s-pro-8gb-256gb/",
@@ -8255,7 +8322,7 @@
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "AGC DT-Star D+",
     "ip": "IP69 (strong water jets)",
     "camera_en": "50MP main camera. The second 2MP camera adds little, and there is no wide lens",
     "camera_ur": "50MP مین کیمرا۔ دوسرا 2MP کیمرا زیادہ کام کا نہیں، اور وائیڈ لینس نہیں",
@@ -8270,7 +8337,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 119999,
-     "list_source": "https://www.whatmobile.com.pk/Oppo_A6s-Pro"
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A6s-Pro",
+     "shop_price": 107445,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8279,6 +8349,14 @@
      "charge_watts": 80,
      "water_rating": 69,
      "ultrawide": false
+    },
+    "whatmobile": {
+     "ois": false,
+     "zoom": false,
+     "video_lines": 1080,
+     "memory_card": true,
+     "nfc": true,
+     "storage_speed": "ufs2.2"
     }
    },
    "checked": "2026-12-28",
@@ -8305,11 +8383,12 @@
     "No wide camera on the back",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a tough 5G phone with very long battery.",
    "avoid_en": "You want the best camera or speed for your money.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good battery time: 1 person on WhatMobile",
+    "Price too high: more than 10 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "بہت بڑی 8000 mAh بیٹری",
@@ -8319,11 +8398,12 @@
     "پیچھے وائیڈ کیمرا نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو بہت بڑی بیٹری والا مضبوط 5G فون چاہیے۔",
    "avoid_ur": "آپ کو پیسوں کے بدلے بہترین کیمرا یا رفتار چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھا بیٹری ٹائم: واٹ موبائل پر 1 شخص",
+    "قیمت زیادہ: واٹ موبائل پر 10 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.shophive.com/oppo-a7-pro-5g-8gb-256gb/",
@@ -8334,7 +8414,7 @@
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "Crystal Guard",
     "ip": "IP68/IP69 (under water and strong jets)",
     "camera_en": "50MP main camera and no wide lens on the back. The 50MP front camera is wide",
     "camera_ur": "50MP مین کیمرا، پیچھے وائیڈ لینس نہیں۔ سامنے کا 50MP کیمرا وائیڈ ہے",
@@ -8349,12 +8429,18 @@
     {
      "size": "8GB + 128GB",
      "list_price": 139999,
-     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro"
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro",
+     "shop_price": 124995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     },
     {
      "size": "8GB + 256GB",
      "list_price": 159999,
-     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro-256GB"
+     "list_source": "https://www.whatmobile.com.pk/Oppo_A7-Pro-256GB",
+     "shop_price": 141995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8367,6 +8453,12 @@
      "ultrawide": false,
      "nfc": true,
      "storage_speed": "ufs2.2"
+    },
+    "whatmobile": {
+     "ois": true,
+     "zoom": false,
+     "video_lines": 1080,
+     "memory_card": true
     }
    },
    "checked": "2026-12-28",
@@ -8385,28 +8477,28 @@
     "Wide camera and strong protection from water"
    ],
    "cons_en": [
-    "Shops give different battery sizes, so check the box",
+    "Shophive and WhatMobile say 7000 mAh, but Techroid says 6500 mAh, so check the box",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a 5G phone with a wide camera and fast charging.",
    "avoid_en": "You want a lab tested phone or strong gaming.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good experience: 1 owner on WhatMobile"
    ],
    "pros_ur": [
     "تیز 80W چارجنگ اور بڑی بیٹری",
     "وائیڈ کیمرا اور پانی سے مضبوط بچاؤ"
    ],
    "cons_ur": [
-    "دکانیں بیٹری کا سائز الگ الگ لکھتی ہیں، اس لیے ڈبہ دیکھیں",
+    "Shophive اور WhatMobile کے مطابق 7000 mAh، مگر Techroid پر 6500 mAh ہے، اس لیے ڈبہ دیکھ لیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو وائیڈ کیمرے اور تیز چارجنگ والا 5G فون چاہیے۔",
    "avoid_ur": "آپ لیب ٹیسٹ والا فون یا تیز گیمنگ چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھا تجربہ: واٹ موبائل پر 1 خریدار"
    ],
    "sources": [
     "https://www.shophive.com/oppo-reno-15f-5g-8gb-256gb/",
@@ -8416,7 +8508,7 @@
    ],
    "quick": {
     "screen": "AMOLED, Full HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "Gorilla Glass+",
     "ip": "IP69 (strong water jets)",
     "camera_en": "50MP main camera with a wide lens. The 2MP camera adds little",
     "camera_ur": "وائیڈ لینس کے ساتھ 50MP مین کیمرا۔ 2MP کیمرا زیادہ کام کا نہیں",
@@ -8431,7 +8523,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 134999,
-     "list_source": "https://www.whatmobile.com.pk/Oppo_Reno-15F"
+     "list_source": "https://www.whatmobile.com.pk/Oppo_Reno-15F",
+     "shop_price": 129995,
+     "stock": "out of stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8440,6 +8535,15 @@
      "charge_watts": 80,
      "ultrawide": true,
      "water_rating": 69
+    },
+    "whatmobile": {
+     "sensor_size": 0.513,
+     "ois": true,
+     "zoom": false,
+     "video_lines": 2160,
+     "memory_card": true,
+     "nfc": true,
+     "storage_speed": "ufs3.1"
     }
    },
    "checked": "2026-12-28",
@@ -8466,11 +8570,11 @@
     "Weak camera and average speed (reviews)",
     "Low screen sharpness (HD+)"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You need a cheap phone that survives water.",
    "avoid_en": "You care about photos or games.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Price too high, or weak screen and front camera: more than 10 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "پانی سے مضبوط بچاؤ، جو اس قیمت میں کم ملتا ہے",
@@ -8480,11 +8584,11 @@
     "کمزور کیمرا اور اوسط رفتار (ریویوز)",
     "اسکرین کم شارپ ہے (HD+)"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو سستا فون چاہیے جو پانی برداشت کرے۔",
    "avoid_ur": "آپ کے لیے تصاویر یا گیمز اہم ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت زیادہ، یا کمزور اسکرین اور فرنٹ کیمرا: واٹ موبائل پر 10 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.notebookcheck.net/Realme-C75x.1071801.0.html",
@@ -8494,7 +8598,7 @@
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "ArmorShell glass",
     "ip": "IP68/IP69 (under water and strong jets)",
     "camera_en": "50MP main camera. Reviewers call the photos weak",
     "camera_ur": "50MP مین کیمرا۔ ریویو کرنے والے تصاویر کو کمزور کہتے ہیں",
@@ -8509,7 +8613,10 @@
     {
      "size": "8GB + 128GB",
      "list_price": 54999,
-     "list_source": "https://www.whatmobile.com.pk/Realme_C75x-8GB"
+     "list_source": "https://www.whatmobile.com.pk/Realme_C75x-8GB",
+     "shop_price": 53995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8521,6 +8628,13 @@
     "shophive": {
      "charge_watts": 45,
      "water_rating": 69
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "sensor_size": 0.347,
+     "video_lines": 1080
     }
    },
    "checked": "2026-12-28",
@@ -8542,11 +8656,11 @@
     "Slow phone with a poor camera (reviews)",
     "No fingerprint sensor, and slow 10W charging"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You need a cheap phone for calls and WhatsApp.",
    "avoid_en": "You play games or take many photos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Old chip or slow charging: 3 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "کم قیمت",
@@ -8556,11 +8670,11 @@
     "سست فون اور کمزور کیمرا (ریویوز)",
     "فنگر پرنٹ سینسر نہیں، اور سست 10W چارجنگ"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کال اور واٹس ایپ کے لیے سستا فون چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "پرانا پروسیسر یا سست چارجنگ: واٹ موبائل پر 3 لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.notebookcheck.net/Realme-Note-60x.983451.0.html",
@@ -8571,7 +8685,7 @@
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 90Hz",
-    "glass": "Not found",
+    "glass": "Reinforced glass",
     "ip": "IP54 (light splashes)",
     "camera_en": "Basic 8MP camera. Reviewers call it poor",
     "camera_ur": "سادہ 8MP کیمرا۔ ریویو کرنے والے اسے کمزور کہتے ہیں",
@@ -8586,12 +8700,26 @@
     {
      "size": "3GB + 64GB",
      "list_price": 33999,
-     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x"
+     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x",
+     "shop_price": 29995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     },
     {
      "size": "4GB + 64GB",
      "list_price": 38999,
-     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x-4GB"
+     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x-4GB",
+     "shop_price": 32495,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
+    },
+    {
+     "size": "4GB + 128GB",
+     "list_price": 39999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_Note-60x-128GB",
+     "shop_price": 40695,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8603,6 +8731,12 @@
     "debuts-as": {
      "water_rating": 54,
      "charge_watts": 10
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "video_lines": 1080
     }
    },
    "checked": "2026-12-28",
@@ -8624,11 +8758,12 @@
     "No 5G",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a sharp, smooth screen at a middle price.",
    "avoid_en": "You need 5G or a tested camera.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good phone: 4 owners on WhatMobile",
+    "Weak camera and low sound: 1 owner on WhatMobile"
    ],
    "pros_ur": [
     "شارپ 144Hz AMOLED اسکرین",
@@ -8638,11 +8773,12 @@
     "5G نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو درمیانی قیمت میں شارپ اور ہموار اسکرین چاہیے۔",
    "avoid_ur": "آپ کو 5G یا ٹیسٹ شدہ کیمرا چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھا فون: واٹ موبائل پر 4 خریدار",
+    "کمزور کیمرا اور کم آواز: واٹ موبائل پر 1 خریدار"
    ],
    "sources": [
     "https://www.shophive.com/tecno-spark-40-pro-8gb-256gb/",
@@ -8652,7 +8788,7 @@
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
-    "glass": "Not found",
+    "glass": "Gorilla Glass 7i",
     "ip": "IP64 (dust and splashes)",
     "camera_en": "50MP main camera. No lab camera test",
     "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
@@ -8667,7 +8803,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 78999,
-     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro"
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro",
+     "shop_price": 68999,
+     "stock": "out of stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8676,6 +8815,15 @@
      "charge_watts": 45,
      "water_rating": 64,
      "nfc": true
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "sensor_size": 0.357,
+     "video_lines": 1440,
+     "memory_card": true,
+     "glass": "gorilla7i"
     }
    },
    "checked": "2026-12-28",
@@ -8702,11 +8850,14 @@
     "No 5G",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want wireless charging without a high price.",
    "avoid_en": "You need 5G or a tested camera.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good battery and fast charging: 4 owners on WhatMobile",
+    "Charging part failed: 1 owner on WhatMobile",
+    "Weak touch: 1 owner on WhatMobile",
+    "Weak battery time and speaker: 1 owner on WhatMobile"
    ],
    "pros_ur": [
     "وائرلیس چارجنگ (30W)، جو اس قیمت میں کم ملتی ہے",
@@ -8716,11 +8867,14 @@
     "5G نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو زیادہ قیمت کے بغیر وائرلیس چارجنگ چاہیے۔",
    "avoid_ur": "آپ کو 5G یا ٹیسٹ شدہ کیمرا چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھی بیٹری اور تیز چارجنگ: واٹ موبائل پر 4 خریدار",
+    "چارجنگ کا پرزہ خراب ہو گیا: واٹ موبائل پر 1 خریدار",
+    "کمزور ٹچ: واٹ موبائل پر 1 خریدار",
+    "کمزور بیٹری ٹائم اور اسپیکر: واٹ موبائل پر 1 خریدار"
    ],
    "sources": [
     "https://www.shophive.com/tecno-spark-40-pro-plus-8gb-256gb/",
@@ -8730,7 +8884,7 @@
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
-    "glass": "Not found",
+    "glass": "Gorilla Glass 7i",
     "ip": "IP64 (dust and splashes)",
     "camera_en": "50MP main camera. No lab camera test",
     "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
@@ -8745,7 +8899,10 @@
     {
      "size": "8GB + 256GB",
      "list_price": 84999,
-     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro-Plus"
+     "list_source": "https://www.whatmobile.com.pk/Tecno_Spark-40-Pro-Plus",
+     "shop_price": 77895,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8754,6 +8911,15 @@
      "charge_watts": 45,
      "water_rating": 64,
      "nfc": true
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "sensor_size": 0.357,
+     "video_lines": 1440,
+     "memory_card": true,
+     "glass": "gorilla7i"
     }
    },
    "checked": "2026-12-28",
@@ -8780,11 +8946,11 @@
     "No memory card slot",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want good cameras, fast charging and full 5G bands.",
    "avoid_en": "You need a memory card or a lower price.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Price too high: 2 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "OIS اور وائیڈ لینس کے ساتھ اچھے کیمرے",
@@ -8794,11 +8960,11 @@
     "میموری کارڈ کی جگہ نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو اچھے کیمرے، تیز چارجنگ اور مکمل 5G بینڈز چاہئیں۔",
    "avoid_ur": "آپ کو میموری کارڈ یا کم قیمت چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت زیادہ: واٹ موبائل پر 2 لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.vivo.com/pk/products/param/v80-fe",
@@ -8823,12 +8989,18 @@
     {
      "size": "8GB + 128GB",
      "list_price": 159999,
-     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE"
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE",
+     "shop_price": 139995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     },
     {
      "size": "8GB + 256GB",
      "list_price": 179999,
-     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE-256GB"
+     "list_source": "https://www.whatmobile.com.pk/Vivo_V80-FE-256GB",
+     "shop_price": 157995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8885,11 +9057,11 @@
     "Slow storage and only 64GB",
     "Basic camera, and slow 15W charging"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a simple phone for parents or calls.",
    "avoid_en": "You play games or take many photos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "میموری کارڈ کی جگہ، 2TB تک",
@@ -8899,11 +9071,11 @@
     "سست اسٹوریج اور صرف 64GB",
     "سادہ کیمرا، اور سست 15W چارجنگ"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو والدین یا کال کے لیے سادہ فون چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.vivo.com/pk/products/param/y05e",
@@ -8929,7 +9101,10 @@
     {
      "size": "4GB + 64GB",
      "list_price": 41999,
-     "list_source": "https://www.whatmobile.com.pk/Vivo_Y05e"
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y05e",
+     "shop_price": 36995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -8941,6 +9116,11 @@
      "memory_card": true,
      "storage_speed": "emmc5.1",
      "ultrawide": false
+    },
+    "whatmobile": {
+     "ois": false,
+     "zoom": false,
+     "video_lines": 1080
     }
    },
    "checked": "2026-12-28",
@@ -8967,11 +9147,11 @@
     "Only 64GB storage, and an HD+ screen",
     "Water protection not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You need a cheap phone for calls and WhatsApp.",
    "avoid_en": "You play games or keep many videos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "کم قیمت میں فنگر پرنٹ سینسر",
@@ -8981,11 +9161,11 @@
     "صرف 64GB اسٹوریج، اور HD+ اسکرین",
     "پانی سے بچاؤ کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کال اور واٹس ایپ کے لیے سستا فون چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت ویڈیوز رکھتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.shophive.com/honor-x5c-4gb-64gb/",
@@ -9010,13 +9190,23 @@
     {
      "size": "4GB + 64GB",
      "list_price": 36999,
-     "list_source": "https://www.whatmobile.com.pk/Honor_X5c"
+     "list_source": "https://www.whatmobile.com.pk/Honor_X5c",
+     "shop_price": 35995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
     "shophive": {
      "screen_type": "lcd",
      "memory_card": true
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "charge_watts": 15,
+     "video_lines": 1080
     }
    },
    "checked": "2026-12-28",
@@ -9038,11 +9228,11 @@
     "HD+ screen and a slow chip for games",
     "Water protection not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want 128GB storage for a low price.",
    "avoid_en": "You play games.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "کم قیمت میں 128GB اسٹوریج",
@@ -9052,11 +9242,11 @@
     "HD+ اسکرین اور گیمز کے لیے سست چپ",
     "پانی سے بچاؤ کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کم قیمت میں 128GB اسٹوریج چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://techroid.com/product/honor-x5c-plus-price-in-pakistan/",
@@ -9081,13 +9271,24 @@
     {
      "size": "4GB + 128GB",
      "list_price": 39999,
-     "list_source": "https://www.whatmobile.com.pk/Honor_X5c-Plus"
+     "list_source": "https://www.whatmobile.com.pk/Honor_X5c-Plus",
+     "shop_price": 36995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
     "notebookcheck": {
      "screen_type": "lcd",
      "memory_card": true
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "charge_watts": 15,
+     "video_lines": 1080,
+     "nfc": false
     }
    },
    "checked": "2026-12-28",
@@ -9107,13 +9308,13 @@
    ],
    "cons_en": [
     "Basic camera, and slow 15W charging",
-    "Water protection and update years not confirmed"
+    "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a cheap phone with enough storage.",
    "avoid_en": "You play games or take many photos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "کم قیمت میں 128GB اسٹوریج",
@@ -9121,22 +9322,23 @@
    ],
    "cons_ur": [
     "سادہ کیمرا، اور سست 15W چارجنگ",
-    "پانی سے بچاؤ اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کافی اسٹوریج والا سستا فون چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت تصاویر لیتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://techroid.com/product/itel-a200/",
-    "https://priceoye.pk/mobiles/itel/itel-a200"
+    "https://priceoye.pk/mobiles/itel/itel-a200",
+    "https://www.whatmobile.com.pk/itel_A200"
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
     "glass": "Not found",
-    "ip": "Not found",
+    "ip": "IP65 (dust and water jets)",
     "camera_en": "Basic 13MP camera",
     "camera_ur": "سادہ 13MP کیمرا",
     "battery_time_en": "5000 mAh battery. No lab test found",
@@ -9150,13 +9352,24 @@
     {
      "size": "4GB + 128GB",
      "list_price": 36999,
-     "list_source": "https://priceoye.pk/mobiles/itel/itel-a200"
+     "list_source": "https://priceoye.pk/mobiles/itel/itel-a200",
+     "shop_price": 32095,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
     "techroid": {
      "screen_type": "lcd",
      "charge_watts": 15
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "water_rating": 65,
+     "memory_card": true,
+     "nfc": false
     }
    },
    "checked": "2026-12-28",
@@ -9176,13 +9389,13 @@
    ],
    "cons_en": [
     "Only 3GB RAM, with the light Android Go version",
-    "Water protection and update years not confirmed"
+    "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want long battery for calls at the lowest price.",
    "avoid_en": "You use many apps together.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good phone at its price: 1 person on WhatMobile"
    ],
    "pros_ur": [
     "بہت کم قیمت میں 6000 mAh بیٹری",
@@ -9190,13 +9403,13 @@
    ],
    "cons_ur": [
     "صرف 3GB ریم، ہلکے Android Go کے ساتھ",
-    "پانی سے بچاؤ اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
+    "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو سب سے کم قیمت میں کال کے لیے لمبی بیٹری چاہیے۔",
    "avoid_ur": "آپ ایک ساتھ بہت ایپس چلاتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت کے لحاظ سے اچھا فون: واٹ موبائل پر 1 شخص"
    ],
    "sources": [
     "https://techroid.com/product/itel-a200-plus-price-in-pakistan/",
@@ -9206,7 +9419,7 @@
    "quick": {
     "screen": "LCD, HD+, 120Hz",
     "glass": "Not found",
-    "ip": "Not found",
+    "ip": "IP65 (dust and water jets)",
     "camera_en": "Basic 13MP camera",
     "camera_ur": "سادہ 13MP کیمرا",
     "battery_time_en": "6000 mAh battery. No lab test found",
@@ -9226,6 +9439,16 @@
    "facts": {
     "techroid": {
      "screen_type": "lcd"
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "water_rating": 65,
+     "charge_watts": 18,
+     "video_lines": 1080,
+     "memory_card": true,
+     "nfc": false
     }
    },
    "checked": "2026-12-28",
@@ -9247,11 +9470,11 @@
     "Slow chip, not for heavy games (reviews)",
     "No 5G, and an HD+ screen"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want about two days of battery at a low price.",
    "avoid_en": "You play heavy games or want a sharp screen.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "بہت بڑی 8000 mAh بیٹری اور 45W چارجنگ",
@@ -9261,11 +9484,11 @@
     "سست چپ، بھاری گیمز کے لیے نہیں (ریویوز)",
     "5G نہیں، اور HD+ اسکرین"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو کم قیمت میں تقریباً دو دن کی بیٹری چاہیے۔",
    "avoid_ur": "آپ بھاری گیمز کھیلتے ہیں یا شارپ اسکرین چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Realme-C100x-Reviews-and-Specs.1391633.0.html",
@@ -9275,7 +9498,7 @@
    ],
    "quick": {
     "screen": "IPS LCD, HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "ArmorShell glass",
     "ip": "IP64 (dust and splashes)",
     "camera_en": "50MP main camera. No lab camera test",
     "camera_ur": "50MP مین کیمرا۔ کیمرے کا لیب ٹیسٹ نہیں",
@@ -9290,7 +9513,18 @@
     {
      "size": "6GB + 128GB",
      "list_price": 74999,
-     "list_source": "https://www.whatmobile.com.pk/Realme_C100x"
+     "list_source": "https://www.whatmobile.com.pk/Realme_C100x",
+     "shop_price": 60495,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
+    },
+    {
+     "size": "8GB + 128GB",
+     "list_price": 84999,
+     "list_source": "https://www.whatmobile.com.pk/Realme_C100x-8GB",
+     "shop_price": 71995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -9299,6 +9533,13 @@
      "memory_card": true,
      "charge_watts": 45,
      "water_rating": 64
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "video_lines": 1080,
+     "storage_speed": "emmc5.1"
     }
    },
    "checked": "2026-12-28",
@@ -9320,11 +9561,11 @@
     "No 5G, no NFC and an HD+ screen",
     "No lab test yet, and update years not confirmed"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You work outside and need long battery.",
    "avoid_en": "You want a sharp screen or 5G.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Price too high or weak features: more than 10 people on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "بہت بڑی 8000 mAh بیٹری",
@@ -9334,11 +9575,11 @@
     "5G نہیں، NFC نہیں اور HD+ اسکرین",
     "ابھی لیب ٹیسٹ نہیں ہوا، اور اپ ڈیٹ کے سال کی تصدیق نہیں ہوئی"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ باہر کام کرتے ہیں اور لمبی بیٹری چاہیے۔",
    "avoid_ur": "آپ شارپ اسکرین یا 5G چاہتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت زیادہ یا کم خوبیاں: واٹ موبائل پر 10 سے زیادہ لوگ (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://www.vivo.com/pk/products/param/y32",
@@ -9348,7 +9589,7 @@
    ],
    "quick": {
     "screen": "LCD, HD+, 120Hz",
-    "glass": "Not found",
+    "glass": "Schott Xensation Up",
     "ip": "IP68/IP69 (under water and strong jets)",
     "camera_en": "50MP main camera. The 2MP camera adds little, and there is no wide lens",
     "camera_ur": "50MP مین کیمرا۔ 2MP کیمرا زیادہ کام کا نہیں، اور وائیڈ لینس نہیں",
@@ -9363,12 +9604,18 @@
     {
      "size": "6GB + 128GB",
      "list_price": 82999,
-     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32"
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32",
+     "shop_price": 74495,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     },
     {
      "size": "6GB + 256GB",
      "list_price": 99999,
-     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32-256GB"
+     "list_source": "https://www.whatmobile.com.pk/Vivo_Y32-256GB",
+     "shop_price": 89995,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -9379,6 +9626,12 @@
      "memory_card": true,
      "nfc": false,
      "ultrawide": false
+    },
+    "whatmobile": {
+     "ois": false,
+     "zoom": false,
+     "video_lines": 1080,
+     "storage_speed": "ufs2.2"
     }
    },
    "checked": "2026-12-28",
@@ -9400,11 +9653,11 @@
     "No zoom lens and no memory card slot",
     "Gets warm under heavy load: 45.3°C (lab)"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a new iPhone in a normal size.",
    "avoid_en": "You want a zoom camera or a lower price.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "No owner reports found on WhatMobile yet"
    ],
    "pros_ur": [
     "بہت تیز، روشن 120Hz اسکرین کے ساتھ (لیب)",
@@ -9414,11 +9667,11 @@
     "زوم لینس نہیں اور میموری کارڈ کی جگہ نہیں",
     "زیادہ بوجھ پر گرم: 45.3 ڈگری (لیب)"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو عام سائز کا نیا iPhone چاہیے۔",
    "avoid_ur": "آپ کو زوم کیمرا یا کم قیمت چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "واٹ موبائل پر ابھی کسی خریدار کی رائے نہیں ملی"
    ],
    "sources": [
     "https://www.notebookcheck.net/Apple-iPhone-17-smartphone-review-The-best-iPhone-of-the-year-is-unbelievably-close-to-an-iPhone-Pro.1129296.0.html",
@@ -9436,16 +9689,25 @@
     "battery_time_ur": "ویب براؤزنگ پر 20 گھنٹے 3 منٹ (لیب)۔ بہت اچھی",
     "heat_en": "Up to 45.3°C under full load (lab). Gets warm",
     "heat_ur": "زیادہ بوجھ پر 45.3 ڈگری تک (لیب)۔ گرم ہوتا ہے",
-    "budget_en": "Very expensive in the 512GB size",
-    "budget_ur": "512GB والے سائز میں بہت مہنگا"
+    "budget_en": "Very expensive. The 256GB size costs much less than the 512GB size",
+    "budget_ur": "بہت مہنگا۔ 256GB والا سائز 512GB سے کافی سستا ہے"
    },
    "variants": [
+    {
+     "size": "8GB + 256GB",
+     "list_price": 398999,
+     "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-17",
+     "shop_price": 380645,
+     "stock": "in stock",
+     "shop_checked": "2026-12-29"
+    },
     {
      "size": "8GB + 512GB",
      "list_price": 482499,
      "list_source": "https://www.whatmobile.com.pk/Apple_iPhone-17-512GB",
      "shop_price": 513695,
-     "stock": "out of stock"
+     "stock": "out of stock",
+     "shop_checked": "2026-12-29"
     }
    ],
    "facts": {
@@ -9463,6 +9725,9 @@
      "camera_review": 7.9,
      "wifi_hours": 20.1,
      "max_temp_c": 45.3
+    },
+    "whatmobile": {
+     "sensor_size": 0.641
     }
    },
    "checked": "2026-12-28",
@@ -9489,11 +9754,11 @@
     "No 5G and no memory card slot",
     "No lab test yet"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a thin phone with a sharp screen.",
    "avoid_en": "You need 5G or a memory card.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Price too high: 1 person on WhatMobile (opinions, not faults)"
    ],
    "pros_ur": [
     "بہت پتلا اور ہلکا (155 گرام)",
@@ -9503,15 +9768,16 @@
     "5G نہیں اور میموری کارڈ کی جگہ نہیں",
     "ابھی لیب ٹیسٹ نہیں ہوا"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو شارپ اسکرین والا پتلا فون چاہیے۔",
    "avoid_ur": "آپ کو 5G یا میموری کارڈ چاہیے۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "قیمت زیادہ: واٹ موبائل پر 1 شخص (رائے ہے، خرابی نہیں)"
    ],
    "sources": [
     "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro-plus",
-    "https://www.clair.pk/collections/infinix-hot-60-pro-plus"
+    "https://www.clair.pk/collections/infinix-hot-60-pro-plus",
+    "https://www.whatmobile.com.pk/Infinix_Hot-60-Pro-Plus"
    ],
    "quick": {
     "screen": "AMOLED, 1.5K, 144Hz",
@@ -9529,8 +9795,8 @@
    "variants": [
     {
      "size": "8GB + 256GB",
-     "list_price": 84999,
-     "list_source": "https://priceoye.pk/mobiles/infinix/infinix-hot-60-pro-plus",
+     "list_price": 74999,
+     "list_source": "https://www.whatmobile.com.pk/https://www.whatmobile.com.pk/Infinix_Hot-60-Pro-Plus",
      "shop_price": 86995,
      "stock": "in stock"
     }
@@ -9542,6 +9808,15 @@
      "nfc": true,
      "memory_card": false,
      "glass": "gorilla7i"
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false,
+     "sensor_size": 0.513,
+     "charge_watts": 45,
+     "video_lines": 1440,
+     "storage_speed": "ufs2.2"
     }
    },
    "checked": "2026-12-28",
@@ -9568,11 +9843,13 @@
     "Only 64GB storage, and slow 15W charging",
     "No 5G and no NFC"
    ],
-   "issues_en": "Not checked yet: owner comments come next.",
+   "issues_en": "No common issue found. Very few owner reports so far.",
    "buy_en": "You want a cheap phone with long battery.",
    "avoid_en": "You play games or keep many videos.",
    "reports_en": [
-    "Owner comments not checked yet"
+    "Good battery and bank apps work, but its own charger is slow: 1 owner on WhatMobile",
+    "Battery, power button and auto brightness problems: 1 owner on WhatMobile",
+    "Bank apps do not open and give a security alert: 1 owner on WhatMobile"
    ],
    "pros_ur": [
     "کم قیمت میں 6000 mAh بیٹری",
@@ -9582,11 +9859,13 @@
     "صرف 64GB اسٹوریج، اور سست 15W چارجنگ",
     "5G نہیں اور NFC نہیں"
    ],
-   "issues_ur": "ابھی نہیں دیکھا گیا: خریداروں کی رائے اگلے مرحلے میں دیکھی جائے گی۔",
+   "issues_ur": "کوئی عام مسئلہ نہیں ملا۔ ابھی بہت کم خریداروں کی رائے ملی ہے۔",
    "buy_ur": "آپ کو لمبی بیٹری والا سستا فون چاہیے۔",
    "avoid_ur": "آپ گیمز کھیلتے ہیں یا بہت ویڈیوز رکھتے ہیں۔",
    "reports_ur": [
-    "خریداروں کی رائے ابھی نہیں دیکھی گئی"
+    "اچھی بیٹری اور بینک ایپس چلتی ہیں، مگر اپنا چارجر سست ہے: واٹ موبائل پر 1 خریدار",
+    "بیٹری، پاور بٹن اور خودکار روشنی کے مسئلے: واٹ موبائل پر 1 خریدار",
+    "بینک ایپس نہیں کھلتیں اور سیکیورٹی کا پیغام آتا ہے: واٹ موبائل پر 1 خریدار"
    ],
    "sources": [
     "https://www.notebookcheck.net/Honor-confirms-smartphone-with-rear-display-for-global-market.1417217.0.html",
@@ -9595,7 +9874,7 @@
    ],
    "quick": {
     "screen": "LCD, HD+, 90Hz",
-    "glass": "Not found",
+    "glass": "Aluminosilicate glass",
     "ip": "IP52 (light splashes)",
     "camera_en": "Basic 13MP camera",
     "camera_ur": "سادہ 13MP کیمرا",
@@ -9625,6 +9904,11 @@
     "priceoye": {
      "video_lines": 1080,
      "nfc": false
+    },
+    "whatmobile": {
+     "ois": false,
+     "ultrawide": false,
+     "zoom": false
     }
    },
    "checked": "2026-12-28",

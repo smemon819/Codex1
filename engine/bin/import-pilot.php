@@ -26,7 +26,7 @@ foreach ($pilot['phones'] as $p) {
         $offers = [];
         if (isset($v['shop_price'])) {
             // PriceOye states "PTA Approved" on its product pages.
-            $offers[] = ['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $date];
+            $offers[] = ['shop' => 'priceoye', 'price' => $v['shop_price'], 'stock' => $stock[$v['stock']], 'pta' => true, 'url' => $from('priceoye'), 'checked' => $v['shop_checked'] ?? $date];
         }
         foreach ($shops['offers'][$p['id']][$v['size']] ?? [] as $offer) {
             $offers[] = $offer + ['checked' => $shops['checked']];

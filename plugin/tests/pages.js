@@ -13,8 +13,8 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   const listed = [...new Set([...list.matchAll(/\/phones\/([a-z0-9-]+)\//g)].map(m => m[1]))];
   const gone = ['redmi-14c', 'spark-40', 'galaxy-a26'];
   // In stock only at a shop that does not state PTA approval: they have a page but are not in the list.
-  const unstated = ['honor-x9e-pro', 'honor-x9e-s', 'oppo-a6s-pro', 'oppo-a7-pro', 'oppo-reno15-f', 'realme-c75x', 'spark-40-pro', 'vivo-v80-fe', 'vivo-y05e'];
-  ok('the list has only phones a shop has', listed.length === 98 && ![...gone, ...unstated].some(id => listed.includes(id)), listed.length);
+  const unstated = ['oppo-reno15-f', 'spark-40-pro'];
+  ok('the list has only phones a shop has', listed.length === 105 && ![...gone, ...unstated].some(id => listed.includes(id)), listed.length);
 
   const paths = ['phones/', 'find-a-phone/', 'find-a-phone/?budget=100000&need=battery', 'used-phone-checklist/', 'find-a-phone/?budget=80000&need=camera&used=1', 'compare-phones/', 'compare-phones/?a=galaxy-a57&b=honor-x9d&c=redmi-14c', 'phones/?ram=12&max=60000', 'phones/?f%5B%5D=nfc&sort=camera', ...[...listed, ...gone, ...unstated].map(id => `phones/${id}/`)];
   for (const path of paths) {
@@ -96,13 +96,13 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   ok('unconfirmed phones are counted, not hidden in silence', /\d+ more phones? may match/.test(await page.innerText('.pa-count')));
   for (const bad of ['min=abc', 'sort=x', 'f[]=x', 'brand=a', 'q[]=1', 'ram[]=8', 'ram=7', 'max=-5', 'brand[][]=a', 'q=%FF%FE']) {
     const status = await open(`en/phones/?${bad}`);
-    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 98, `${status} ${(await cards()).length}`);
+    ok(`bad filter ${bad} is dropped`, status === 200 && (await cards()).length === 105, `${status} ${(await cards()).length}`);
   }
   ok('search by name', (await names('en/phones/?q=redmi+note+15')).every(id => id.startsWith('redmi-note-15')) && (await cards()).length === 3);
-  ok('search "sasta mobile"', (await names('en/phones/?q=sasta+mobile'))[0] === 'itel-a100c' && (await cards()).length === 98);
+  ok('search "sasta mobile"', (await names('en/phones/?q=sasta+mobile'))[0] === 'itel-a100c' && (await cards()).length === 105);
   await open('en/phones/?q=achi+battery');
   const scores = await page.$$eval('.pa-list li b', l => l.map(b => +b.innerText));
-  ok('search "achi battery" puts the best battery first', scores.length === 98 && scores[0] > scores[5], scores);
+  ok('search "achi battery" puts the best battery first', scores.length === 105 && scores[0] > scores[5], scores);
   await open(`phones/?q=${encodeURIComponent('سام سنگ 80 ہزار')}`);
   found = await cards();
   ok('search in Urdu with a budget', found.length > 0 && found.every(c => c.id.startsWith('galaxy-') && c.price <= 80000), JSON.stringify(found));
@@ -113,7 +113,7 @@ const ok = (name, pass, detail = '') => { if (!pass) { failed++; console.log('FA
   await page.check('input[value=Honor]');
   await page.fill('[name=min]', '100,000');
   await page.click('details button');
-  ok('the form works', (await cards()).map(c => c.id).join() === 'honor-x9d' && (await page.innerText('summary')).includes('2 on'), page.url());
+  ok('the form works', (await cards()).map(c => c.id).sort().join() === 'honor-x9d,honor-x9e-pro,honor-x9e-s' && (await page.innerText('summary')).includes('2 on'), page.url());
   ok('filtered lists stay out of Google', (await page.$$('meta[name=robots][content*=noindex]')).length > 0);
   await open('en/phones/?fbclid=1');
   ok('a Facebook link stays in Google', (await page.$$('meta[name=robots][content*=noindex]')).length === 0);

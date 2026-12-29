@@ -21,7 +21,7 @@ final class SiteDataTest extends TestCase
             foreach (['en', 'ur'] as $lang) {
                 self::assertCount(15, array_filter($row['text'][$lang]), "{$row['id']} $lang");
             }
-            foreach (Phone::fromModel($row, new \DateTimeImmutable('2026-12-28')) as $phone) {
+            foreach (Phone::fromModel($row, new \DateTimeImmutable('2026-12-29')) as $phone) {
                 $sizes++;
                 self::assertNotSame('reject', Checker::check(null, $phone)['decision'], $phone->id);
                 self::assertContains($phone->get('screen_type'), ['amoled', 'lcd']);
@@ -32,6 +32,6 @@ final class SiteDataTest extends TestCase
                 self::assertSame([], array_merge(...array_map(Offers::errors(...), $phone->offers)));
             }
         }
-        self::assertSame(151, $sizes);
+        self::assertSame(155, $sizes);
     }
 }
